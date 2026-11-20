@@ -22,6 +22,8 @@ local RST_DIRECTIVES = set({
   -- Doctools
   'tab-set', 'tab-item', 'carousel', 'collapsible', 'card', 'grid', 'flex', 'video', 'svg', 'description',
   'hdl-parameters', 'hdl-interfaces', 'esd-warning',
+  -- Sphinx
+  'only',
 })
 
 -- Directives that inject other languages (skip for grammar checking)

@@ -32,7 +32,7 @@
 
 
 ; ==========
-; directives with nested rst content
+; directives with nested rst content, of Doctools and of Sphinx
 ; .. tab-set::
 ;
 ;    .. tab-item:: <title>
@@ -51,7 +51,9 @@
     (content) @injection.content))
  (#any-of? @_type
    "tab-set" "tab-item" "carousel" "collapsible" "card" "grid" "flex"
-   "video" "svg" "description" "hdl-parameters" "hdl-interfaces" "esd-warning")
+   "video" "svg" "description" "hdl-parameters" "hdl-interfaces" "esd-warning"
+   ; Sphinx
+   "only")
  (#set! injection.language "rst"))
 
 ; ==========
