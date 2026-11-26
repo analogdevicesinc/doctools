@@ -29,7 +29,7 @@ jobs:
       contents: read
 
     steps:
-    - uses: analogdevicesinc/doctools/gh-collect-annotations@action
+    - uses: analogdevicesinc/shared-actions/gh-collect-annotations@main
       id: get_annotations
       with:
         head-sha: ${{ github.event.pull_request.head.sha }}
@@ -43,7 +43,7 @@ jobs:
 With explicit run id:
 
 ```yaml
-- uses: analogdevicesinc/doctools/gh-collect-annotations@action
+- uses: analogdevicesinc/shared-actions/gh-collect-annotations@main
   id: get_annotations
   with:
     head-sha: ${{ github.sha }}
