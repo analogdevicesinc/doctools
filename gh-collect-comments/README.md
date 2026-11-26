@@ -32,7 +32,7 @@ jobs:
       pull-requests: read
 
     steps:
-    - uses: analogdevicesinc/doctools/gh-collect-comments@action
+    - uses: analogdevicesinc/shared-actions/gh-collect-comments@main
       id: get_comments
 
     - name: Display comments
@@ -43,7 +43,7 @@ jobs:
 With an explicit PR number from a separate workflow run:
 
 ```yaml
-- uses: analogdevicesinc/doctools/gh-collect-comments@action
+- uses: analogdevicesinc/shared-actions/gh-collect-comments@main
   id: get_comments
   with:
     ref: ${{ inputs.ref }}
