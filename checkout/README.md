@@ -12,7 +12,7 @@ jobs:
     runs-on: [self-hosted, v1]
 
     steps:
-    - uses: analogdevicesinc/doctools/checkout@action
+    - uses: analogdevicesinc/shared-actions/checkout@main
 ```
 
 Key-points:
