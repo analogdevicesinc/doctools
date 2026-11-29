@@ -458,6 +458,7 @@ export class HotReload {
       current_url.origin === request_url.origin &&
       current_url.pathname === request_url.pathname &&
       current_url.search === request_url.search
+    DispatchEvent('app:hot_reload:state_change')
     if (is_same_page && !track_changes) {
       const hash = request_url.hash || '#top-anchor'
       if (state === false)
