@@ -1037,16 +1037,15 @@ export class LLM {
     else
       this.set_open(false)
   }
-  /**
-   * Hot reload, before the page changes.
-   * Below $screen-0 and expanded the chat covers the page, so close it
-   */
-  deinit () {
+  retreat_panel () {
     this.models.close()
     if (window.matchMedia(SCREEN_0).matches)
       this.set_open(false)
     else if (this.expanded)
       this.set_expanded(false)
+  }
+  deinit () {
+    this.retreat_panel()
   }
   new_chat () {
     const $ = this.$
@@ -1208,6 +1207,7 @@ export class LLM {
         $.input.focus()
     }, {capture: true})
     this.set_expanded(this.parent.domain.get_settings().llm?.panel?.expanded === true)
+    window.addEventListener('app:hot_reload:state_change', () => this.retreat_panel())
     window.addEventListener('app:search:opened', () => this.set_open(false))
     window.addEventListener('pagehide', () => this.store.save())
 
