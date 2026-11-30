@@ -64,6 +64,15 @@ class Toolbox {
   static getDepth (_pathname) {
     return (_pathname.match(/\//g)||[]).length
   }
+  static doc_path (docname, builder) {
+    if (builder === 'html')
+      return `${docname}.html`
+    if (docname === 'index')
+      return ''
+    if (docname.endsWith('/index'))
+      return docname.slice(0, -5)
+    return `${docname}/`
+  }
   /*
    * Check if link exists, if not, redirect to second option.
    */
