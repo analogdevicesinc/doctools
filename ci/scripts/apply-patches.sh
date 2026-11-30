@@ -1,168 +1,251 @@
 #!/bin/bash
 
-cancel-patches ()
-{
-	trap - SIGINT
-	[[ -n "$GIT_APPLY_PATCHES_HEAD" ]] || git reset --hard $GIT_APPLY_PATCHES_HEAD
-	echo ""
-	echo "apply-patches cancelled, reset hard to previous HEAD ($GIT_APPLY_PATCHES_HEAD)"
-}
-
 apply-patches ()
-{
-	local help_usage="apply-patches <run_id> [options]
+(
+	usage="apply-patches <run_id|run_url> [options]
 
-	Examples:
-	    $ apply-patches 123456789 --repo=my-repo
-	    $ apply-patches 123456789 --repo=personal-account/my-repo
-	    $ apply-patches 123456789 --repo=my-repo --artifact=my-patches
+Examples:
+    $ apply-patches 123456789 --repo=my-repo
+    $ apply-patches 123456789 --repo=personal-account/my-repo
+    $ apply-patches 123456789 --repo=my-repo --artifact=my-patches
 
-	Options:
+Options:
 
-	--repo=<name>       GitHub repository name, may contain owner.
-	--artifact=<name>   Artifact name (default: llm-patches).
+    --repo=<name>       GitHub repository name, may contain owner.
+    --artifact=<name>   Artifact name (default: llm-patches).
 
-	Enviroment:
+Environment:
 
-	    GITHUB_TOKEN: Token to use.
-	    GITHUB_PROXY: Alternative gateway.
-	"
+    GITHUB_TOKEN: Token to use.
+    GITHUB_PROXY: Alternative gateway.
+"
+	history=1000
 
-	local repository=
-	local run_id=
-	local artifact="llm-patches"
-	local github_proxy="$GITHUB_PROXY"
-	local github_token="$GITHUB_TOKEN"
+	red= green= yellow= blue= bold= reset=
+	if [[ -t 1 && -z "$NO_COLOR" ]]; then
+		red=$'\e[31m' green=$'\e[32m' yellow=$'\e[33m' blue=$'\e[34m' bold=$'\e[1m' reset=$'\e[0m'
+	fi
+
+	die () { echo "${red}apply-patches: $*${reset}" >&2; exit 1; }
+	ask () {
+		local reply prompt="${1/\[/${blue}[}"
+		read -r -p "${prompt/\]/]${reset}}" reply || echo
+		printf '%s' "$reply"
+	}
+
+	repository=
+	run_id=
+	artifact="llm-patches"
+	api="${GITHUB_PROXY:-https://api.github.com}"
+	api="${api%/}"
+	token="$GITHUB_TOKEN"
 
 	for arg; do
-		if [[ "$arg" =~ ^-- ]]; then
-			if [[ "$arg" == "--help" ]]; then
-				printf "$help_usage" | sed -e 's/^\t//'
-				return
-			elif [[ "$arg" =~ ^--repo= ]]; then
-				repository="${arg#--repo=}"
-			elif [[ "$arg" == "--repo" ]]; then
-				echo "missing --repo= value (e.g. --repo=my-repo)"
-				return
-			elif [[ "$arg" =~ ^--artifact= ]]; then
-				artifact="${arg#--artifact=}"
-			elif [[ "$arg" == "--artifact" ]]; then
-				echo "missing --artifact= value (e.g. --artifact=llm-patches)"
-				return
-			else
-				echo "unknown option $arg"
-				return
-			fi
-		elif [[ -z "$run_id" ]]; then
-			run_id=$arg
-		fi
-	done
-
-	if [[ -z "$github_token" ]]; then
-		if github_token=$(printf 'protocol=https\nhost=github.com\n\n' | git credential fill); then
-			github_token=$(printf '%s\n' "$github_token" | awk '/^password=/{sub(/^password=/, ""); print; exit}')
-		else
-			github_token=
-		fi
-	fi
-
-	if [[ -z "$github_token" ]] && [[ -z "$github_proxy" ]]; then
-		echo "no token provided, usage:"
-		printf "$help_usage" | sed -e 's/^\t//'
-		return 1
-	fi
-	[[ -n "$github_proxy" ]] || github_proxy="https://api.github.com"
-
-	if [[ -z "$repository" ]]; then
-		echo "missing repository, usage:"
-		printf "$help_usage" | sed -e 's/^\t//'
-		return
-	fi
-
-	local org="analogdevicesinc"
-	if [[ "$repository" == */* ]]; then
-		org="${repository%%/*}"
-		repository="${repository#*/}"
-	fi
-
-	if [[ -z "$run_id" ]]; then
-		echo "missing run_id, usage:"
-		printf "$help_usage" | sed -e 's/^\t//'
-		return
-	fi
-
-	if [[ -n $(git status --porcelain) ]]; then
-		echo "Warning: git worktree contain changed files, enter to continue anyway"
-		read -p "" cont
-	fi
-
-	echo "Fetching '$artifact' at '$org/$repository' run '$run_id'"
-	artifact_id=$(curl -s \
-		-H "Authorization: Bearer $github_token" \
-		-H "Accept: application/vnd.github+json" \
-		"$github_proxy/repos/$org/$repository/actions/runs/$run_id/artifacts" \
-		| jq -r ".artifacts[] | select(.name == \"$artifact\") | .id ")
-
-	[ -n "$artifact_id" ] || { echo "Artifact '$artifact' at '$org/$repository' run '$run_id' not found." ;  return 1 ; }
-
-	local patches_zip=$(mktemp -t "$artifact.XXX.zip")
-	curl -sL \
-		-H "Authorization: Bearer $github_token" \
-		-H "Accept: application/vnd.github+json" \
-		-o "$patches_zip" \
-		"$github_proxy/repos/$org/$repository/actions/artifacts/$artifact_id/zip"
-
-	local patches_dir=$(mktemp -d -t "$artifact.XXX.zip")
-	unzip -q "$patches_zip" -d "$patches_dir"
-	rm "$patches_zip"
-
-	echo "Patches at '$patches_dir'":
-	ls "$patches_dir"
-	read -p "Review patches? [y/N]: " choice
-	case "$choice" in
-		[yY])
+		case "$arg" in
+		--help|-h)
+			printf '%s' "$usage"
+			exit 0
+			;;
+		--repo=*)
+			repository="${arg#--repo=}"
+			;;
+		--artifact=*)
+			artifact="${arg#--artifact=}"
+			;;
+		--repo|--artifact)
+			die "missing $arg= value (e.g. $arg=name)"
+			;;
+		-*)
+			die "unknown option $arg"
 			;;
 		*)
-			return 0
+			[[ -z "$run_id" ]] || die "unexpected argument $arg"
+			run_id="$arg"
 			;;
-	esac
-
-	export GIT_APPLY_PATCHES_HEAD=$(git rev-parse @)
-	trap cancel-patches SIGINT
-
-	for patch_file in "$patches_dir"/*.{patch,diff}; do
-		[ -e "$patch_file" ] || continue
-
-		git apply --check "$patch_file" 2>/dev/null &&
-			echo "  patch $(basename $patch_file) applies, enter to view diff)" ||
-			{ echo "  patch: $(basename $patch_file) does not apply" ; continue ; }
-
-		read -p "" cont
-
-		if ! git am "$patch_file"; then
-			git am --abort
-			echo "$(basename $patch_file) failed"
-			continue
-		fi
-		git show @
-
-		echo -e "\nKeep patch?"
-		echo "  k) Keep on working tree"
-		echo "  a) Apply commit"
-		echo "  s) Skip"
-		read -p "Select an option: " choice
-		case "$choice" in
-			k)
-				git reset --hard @~ 1>/dev/null
-				git apply "$patch_file"
-				;;
-			a)
-				;;
-			*)
-				git reset --hard @~ 1>/dev/null
-				;;
 		esac
 	done
 
-	echo "All patches viewed, done"
-}
+	if [[ "$run_id" =~ github\.com/([^/]+/[^/]+)/actions/runs/([0-9]+) ]]; then
+		[[ -n "$repository" ]] || repository="${BASH_REMATCH[1]}"
+		run_id="${BASH_REMATCH[2]}"
+	fi
+	[[ "$run_id" =~ ^[0-9]+$ ]] || die "missing run_id, see --help"
+	[[ -n "$repository" ]] || die "missing --repo, see --help"
+	[[ "$repository" == */* ]] || repository="analogdevicesinc/$repository"
+
+	for tool in git curl jq unzip; do
+		command -v "$tool" > /dev/null || die "$tool not found"
+	done
+	git rev-parse --is-inside-work-tree > /dev/null 2>&1 || die "not in a git worktree"
+	[[ ! -d $(git rev-parse --git-path rebase-apply) && ! -d $(git rev-parse --git-path rebase-merge) ]] ||
+		die "a git am/rebase is in progress, finish it first"
+
+	if [[ -z "$token" ]]; then
+		token=$(printf 'protocol=https\nhost=github.com\n\n' |
+			GIT_TERMINAL_PROMPT=0 git credential fill 2> /dev/null |
+			sed -n 's/^password=//p')
+	fi
+	[[ -n "$token" || -n "$GITHUB_PROXY" ]] || die "no token, set GITHUB_TOKEN or GITHUB_PROXY"
+	headers=(-H "Accept: application/vnd.github+json")
+	[[ -z "$token" ]] || headers+=(-H "Authorization: Bearer $token")
+
+	echo "Fetching '$artifact' at '$repository' run '$run_id'"
+	artifact_id=$(curl -fsSL "${headers[@]}" \
+		"$api/repos/$repository/actions/runs/$run_id/artifacts?per_page=100" |
+		jq -r --arg name "$artifact" \
+			'first(.artifacts[] | select(.name == $name and (.expired | not)) | .id) // empty')
+	[[ -n "$artifact_id" ]] || die "artifact '$artifact' at '$repository' run '$run_id' not found or expired"
+
+	patches_dir=$(mktemp -d -t "$artifact.XXXXXX") || die "mktemp failed"
+	if ! curl -fsSL "${headers[@]}" -o "$patches_dir/artifact.zip" \
+		"$api/repos/$repository/actions/artifacts/$artifact_id/zip" ||
+	   ! unzip -q "$patches_dir/artifact.zip" -d "$patches_dir"; then
+		rm -rf "$patches_dir"
+		die "failed to download artifact $artifact_id"
+	fi
+	rm "$patches_dir/artifact.zip"
+
+	shopt -s nullglob
+	patches=("$patches_dir"/*.patch "$patches_dir"/*.diff)
+	(( ${#patches[@]} )) || die "no patches at '$patches_dir'"
+
+	patch_subject () {
+		local subject
+		subject=$(git mailinfo /dev/null /dev/null < "$1" 2> /dev/null | sed -n 's/^Subject: //p')
+		printf '%s' "${subject:-$(basename "$1")}"
+	}
+
+	fixup_target () {
+		local subject="$1"
+		while [[ "$subject" =~ ^(fixup|squash|amend)!\ (.*) ]]; do
+			subject="${BASH_REMATCH[2]}"
+		done
+		git log -n "$history" --format='%H %s' "$start_head" |
+			subject="$subject" awk 'index(substr($0, 42), ENVIRON["subject"]) == 1 { print $1; exit }'
+	}
+
+	echo "Patches at '${blue}$patches_dir${reset}':"
+	for patch in "${patches[@]}"; do
+		echo "  $(patch_subject "$patch")"
+	done
+	echo
+	case "$(ask "Review patches? [Y/n]: ")" in
+		[nN]*) exit 0 ;;
+	esac
+
+	start_head=$(git rev-parse HEAD)
+	stashed=
+	pending=
+	applied=()
+	kept=()
+	skipped=()
+	failed=()
+
+	summary () {
+		local list
+		local -A titles=(
+			[applied]="Committed on top of HEAD"
+			[kept]="Left uncommitted on the working tree"
+			[skipped]="Skipped"
+			[failed]="Did not apply"
+		)
+		local -A colors=([applied]="$green" [kept]="$blue" [skipped]="$yellow" [failed]="$red")
+		for list in applied kept skipped failed; do
+			local -n subjects="$list"
+			(( ${#subjects[@]} )) || continue
+			echo
+			echo "${colors[$list]}${titles[$list]}:${reset}"
+			printf '  %s\n' "${subjects[@]}"
+		done
+	}
+
+	stash_pop () {
+		[[ -n "$stashed" ]] || return 0
+		stashed=
+		git stash pop -q && return 0
+		summary
+		die "uncommitted changes conflict with the applied patch, resolve them and run 'git stash drop'"
+	}
+
+	cancel () {
+		trap - INT
+		echo
+		[[ ! -d $(git rev-parse --git-path rebase-apply) ]] || git am --abort
+		[[ -z "$pending" ]] || git reset -q --hard HEAD~
+		stash_pop
+		summary
+		echo "${red}apply-patches cancelled${reset}"
+		exit 130
+	}
+	trap cancel INT
+
+	count=0
+	for patch in "${patches[@]}"; do
+		subject=$(patch_subject "$patch")
+		echo
+		echo "${bold}[$((++count))/${#patches[@]}] ${blue}$subject${reset}"
+
+		if [[ "$subject" =~ ^(fixup|squash|amend)!\  && -z $(fixup_target "$subject") ]]; then
+			echo "  ${yellow}warning:${reset} target commit not in the last $history commits, was the branch rewritten after the review?"
+		fi
+
+		if [[ -n $(git status --porcelain --untracked-files=no) ]]; then
+			git stash push -q -m "apply-patches" || die "git stash failed"
+			stashed=1
+		fi
+
+		if ! error=$(git am -q -3 "$patch" 2>&1); then
+			git am --abort 2> /dev/null
+			error=$(git apply --check "$patch" 2>&1) || true
+			stash_pop
+			echo "  ${red}does not apply:${reset}"
+			grep -v '^hint:' <<< "$error" | sed 's/^/    /'
+			failed+=("$subject")
+			continue
+		fi
+		pending=1
+
+		git show --stat --patch HEAD
+
+		echo
+		echo "Keep patch?"
+		echo "  a) Apply commit"
+		echo "  k) Keep on working tree"
+		echo "  s) Skip"
+		echo "  q) Quit"
+		echo
+		choice=$(ask "Select an option [a/k/s/q]: ")
+		case "$choice" in
+		a)
+			pending=
+			stash_pop
+			applied+=("$subject")
+			;;
+		k)
+			# Pop over the commit, a dirty file would block the pop.
+			pending=
+			applied+=("$subject")
+			stash_pop
+			unset 'applied[-1]'
+			git reset -q HEAD~
+			kept+=("$subject")
+			;;
+		*)
+			git reset -q --hard HEAD~
+			pending=
+			stash_pop
+			skipped+=("$subject")
+			[[ "$choice" != q ]] || break
+			;;
+		esac
+	done
+	trap - INT
+
+	summary
+
+	exit $(( ${#failed[@]} > 0 ))
+)
+
+if [[ "${BASH_SOURCE[0]}" == "$0" ]]; then
+	apply-patches "$@"
+fi
