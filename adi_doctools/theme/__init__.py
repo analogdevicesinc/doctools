@@ -75,7 +75,8 @@ def build_finished(app, exc):
                 'category': app.lut['repos'][key]['category'],
                 'visibility': app.lut['repos'][key]['visibility'],
                 'pathname': app.lut['repos'][key]['pathname'],
-                'branch': app.lut['repos'][key]['branch']
+                'branch': app.lut['repos'][key]['branch'],
+                'builder': app.lut['repos'][key].get('builder', 'dirhtml')
             }
             if 'alt' in app.lut['repos'][key]:
                 repos[key]['alt'] = app.lut['repos'][key]['alt']
