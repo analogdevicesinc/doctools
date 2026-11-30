@@ -403,10 +403,26 @@ export class Search {
     return h.slice(slice).join(' / ')
   }
 
-  _passage_getter (items) {
+  /* passages.json drops the builder suffix, e.g. page/index.html is page. */
+  _builder (key) {
+    return key === 'local' ? 'dirhtml' : this.parent.state.metadata?.repotoc?.[key]?.builder
+  }
+
+  _passage_url (key, url) {
+    const builder = this._builder(key)
+    if (!builder)
+      return url
+    const i = url.indexOf('#')
+    const page = i === -1 ? url : url.slice(0, i)
+    const docnames = (this.indexData[key]?.sphinxIndex || this.indexData[key]?.index)?.docnames
+    const index = page === '' || (docnames?.includes(`${page}/index`) && !docnames.includes(page))
+    return Toolbox.doc_path(index ? `${page}${page && '/'}index` : page, builder) + (i === -1 ? '' : url.slice(i))
+  }
+
+  _passage_getter (key, items) {
     return Array.isArray(items)
       ? (idx) => items[idx]
-      : (idx) => ({ text: items.text[idx], url: items.url[idx], hierarchy: items.hierarchy[idx] })
+      : (idx) => ({ text: items.text[idx], url: this._passage_url(key, items.url[idx]), hierarchy: items.hierarchy[idx] })
   }
 
   _ready_keys () {
@@ -417,11 +433,12 @@ export class Search {
     )
   }
 
-  _sphinx_search (query, index, passages) {
+  _sphinx_search (key, query, index, passages) {
     if (!index || typeof Stemmer === 'undefined') return null
     const parsed = Sphinx.parse_query(query)
     const results = Sphinx.perform_search(...parsed, index)
-    const { groups, items } = Sphinx.sphinx_results_to_groups(results, passages)
+    const builder = this._builder(key)
+    const { groups, items } = Sphinx.sphinx_results_to_groups(results, passages, builder)
     return { groups, items, searchTerms: passages ? null : parsed[1] }
   }
 
@@ -485,7 +502,7 @@ export class Search {
   }
 
   _render_group (key, group, items, searchTerms = null) {
-    const get_passage = this._passage_getter(items)
+    const get_passage = this._passage_getter(key, items)
 
     let li = new DOM('li', { className: 'group' })
 
@@ -567,7 +584,7 @@ export class Search {
 
           // Use Sphinx results while embedder is downloading
           const interim = this._sphinx_search(
-            query, this.indexData[key].sphinxIndex, this.indexData[key].passages
+            key, query, this.indexData[key].sphinxIndex, this.indexData[key].passages
           )
           if (interim) {
             this._render_results(key, interim.groups, interim.items, interim.searchTerms)
@@ -591,7 +608,7 @@ export class Search {
 
       } else if (backend === 'sphinx') {
         const data = this.indexData[key]
-        const found = this._sphinx_search(query, data.index, data.passages)
+        const found = this._sphinx_search(key, query, data.index, data.passages)
         if (found)
           this._render_results(key, found.groups, found.items, found.searchTerms)
       }
@@ -634,11 +651,11 @@ export class Search {
       const llm = this.indexBackend[key] === 'llm'
       const found = llm && LLM.isEmbedderReady()
         ? await this._llm_search(query, data)
-        : this._sphinx_search(query, llm ? data.sphinxIndex : data.index, data.passages)
+        : this._sphinx_search(key, query, llm ? data.sphinxIndex : data.index, data.passages)
       signal?.throwIfAborted()
       if (!found) continue
 
-      const passage = this._passage_getter(found.items)
+      const passage = this._passage_getter(key, found.items)
       lists.push(found.groups.flatMap(group => group.entries.slice(0, 3)).map(entry => {
         const p = passage(entry.idx)
         return {

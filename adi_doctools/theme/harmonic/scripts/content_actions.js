@@ -85,17 +85,13 @@ export class ContentActions {
 
     return `${repo_name} ${path}`
   }
-  dirhtml_url (docname, base) {
-    const path = docname.endsWith('/index') ? docname.slice(0, -5) : `${docname}/`
-    return new URL(path, base)
-  }
   add_collection_entry (ul, repo, entry, props, current) {
     const name = "name" in props ? props["name"] : this.auto_collection_name(repo, entry)
     const metadata = this.parent.state.metadata
     const use_alt = new URL(metadata.remote_alt).hostname === location.hostname
     const repository = use_alt ? metadata.repotoc[repo]?.alt || repo : repo
     const base = use_alt ? metadata.remote_alt : metadata.remote_doc
-    const url = this.dirhtml_url(`${repository}/${entry}`, base)
+    const url = new URL(`${repository}/${Toolbox.doc_path(entry, metadata.repotoc[repo]?.builder)}`, base)
     const m = new DOM('a', {'href': url})
     if (`${repo}/${entry}` === current)
       m.classList.add('current')
@@ -149,9 +145,9 @@ export class ContentActions {
       path_url = new URL("file://"+location.pathname)
     else
       path_url = new URL(location.pathname, location.origin)
-    path_url.pathname = path_url.pathname.replace(/\/index\.html$/, '/')
+    const base = new URL(state.content_root, path_url).href
     const path = path_url.href
-    const base = new URL(state.content_root, path).href
+    const directory_path = path.replace(/\/index\.html$/, '/')
 
     for (const key in obj["collection"]) {
       if (!("include" in obj["collection"][key]) ||
@@ -160,8 +156,11 @@ export class ContentActions {
 
       const pages = obj["collection"][key]['include'][repo]
       for (const page in pages) {
-        const collection_base = this.dirhtml_url(page, base).href
-        if (path.startsWith(collection_base)) {
+        const html_page = new URL(Toolbox.doc_path(page, 'html'), base).href
+        const directory_page = new URL(Toolbox.doc_path(page, 'dirhtml'), base).href
+        const directory = page === 'index' ? directory_path === directory_page :
+                                             directory_path.startsWith(directory_page)
+        if (path === html_page || directory) {
           this.add_collection(key, obj["collection"][key]['include'], `${repo}/${page}`)
           break
         }

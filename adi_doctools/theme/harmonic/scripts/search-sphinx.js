@@ -1,5 +1,7 @@
 "use strict";
 
+import {Toolbox} from './toolbox.js'
+
 /**
  * Sphinx keyword search backend.
  *
@@ -303,7 +305,7 @@ export function load_sphinx_index (url) {
  * lack the rich breadcrumb hierarchy that makes LLM grouping useful.
  * Text snippets are pulled from passages.json when available.
  */
-export function sphinx_results_to_groups (results, passages) {
+export function sphinx_results_to_groups (results, passages, builder) {
   const passages_url = new Map()
   if (passages) {
     for (let i = 0; i < passages.url.length; i++)
@@ -315,11 +317,11 @@ export function sphinx_results_to_groups (results, passages) {
 
   for (const result of results.reverse()) {
     const [docName, title, anchor, descr, score] = result
-    const url_page = docName.replace(/(?:\/|^)index$/, '');
-    const url_full = anchor ? `${url_page}${anchor}` : url_page
+    const legacy = docName.replace(/(?:\/|^)index$/, '')
+    const url_full = (builder ? Toolbox.doc_path(docName, builder) : legacy) + (anchor || '')
 
     let text = descr || ''
-    const passage = passages_url.get(url_full)
+    const passage = passages_url.get(url_full) ?? passages_url.get(legacy + (anchor || ''))
     if (passage !== undefined)
       text = passages.text[passage] || text
 
