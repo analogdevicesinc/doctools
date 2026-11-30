@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from typing import TypedDict
+from typing import Literal, TypedDict
 
 
 class Banner(TypedDict):
@@ -27,6 +27,7 @@ class Repo(TypedDict):
     extra: tuple[str, list[str], bool] | None
     parent: str | None
     proprietary: bool | None
+    builder: Literal['html', 'dirhtml']
 
 
 class LUT(TypedDict):
@@ -105,6 +106,7 @@ repos = {
         visibility='public'
     ),
     'linux-security-vulns': Repo(
+        builder='html',
         pathname='docs',
         name='Linux Security Vulns',
         description='Vulnerabilities monitoring workflow for the Linux kernel.',
@@ -138,6 +140,7 @@ repos = {
         visibility='public'
     ),
     'pyadi-iio': Repo(
+        builder='html',
         pathname='doc/source',
         name='pyadi-iio',
         longname='Python interfaces for hardware with Industrial I/O drivers',
@@ -190,6 +193,7 @@ repos = {
         visibility='public'
     ),
     'precision-converters-firmware': Repo(
+        builder='html',
         pathname='doc/sphinx',
         name='Precision Converters Firmware',
         description='Embedded firmware applications for precision converters on SDP-K1 and others.',
@@ -208,6 +212,7 @@ repos = {
     ),
     'adi_ros2': Repo(
         alt='adi-ros2',
+        builder='html',
         pathname='src/adi_ros2/doc',
         name='ROS2',
         description='Robotics SDK with ROS 2 packages and tools in pre-configured container images.',
@@ -216,6 +221,7 @@ repos = {
         visibility='public'
     ),
     'ad-r1m-ros2': Repo(
+        builder='html',
         pathname='ad_r1m/doc',
         name='AD-R1M ROS2',
         description='Open Mobile Robot Platform using ROS 2.',
@@ -232,6 +238,7 @@ repos = {
         visibility='public'
     ),
     'analog-attach': Repo(
+        builder='html',
         pathname='docs',
         name='Analog Attach',
         description='VS Code extension for configuring Device Tree files and overlays.',
