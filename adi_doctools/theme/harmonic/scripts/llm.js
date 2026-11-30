@@ -51,11 +51,10 @@ function docUrl (href) {
   const repo = Object.keys(repotoc).find(k => k === name || repotoc[k].alt === name)
   if (!repo)
     return url.href
-  const path = rest.join('/').replace(/(^|\/)index\.html$/, '$1').replace(/\.html$/, '').replace(/\/$/, '')
-  const suffix = path ? `/${path}` : '/'
+  const path = rest.join('/')
   const alt = location.hostname === new URL(metadata.remote_alt).hostname
-  const target = alt ? new URL(`${repotoc[repo].alt || repo}${suffix}`, metadata.remote_alt) :
-                       new URL(`${repo}${suffix}`, metadata.remote_doc)
+  const target = alt ? new URL(`${repotoc[repo].alt || repo}/${path}`, metadata.remote_alt) :
+                       new URL(`${repo}/${path}`, metadata.remote_doc)
   target.search = url.search
   target.hash = url.hash
   return target.href
