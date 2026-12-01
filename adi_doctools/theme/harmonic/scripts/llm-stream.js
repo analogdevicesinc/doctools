@@ -142,6 +142,18 @@ const statelessServers = new Set()
 const TOOL_ROUNDS = 4
 const INSTRUCTIONS = 'Reply in Markdown.'
 
+// Some chat templates accept only a single system message, first.
+// Known-Fixes: Qwen
+// Known-not-affected: Gemma
+const mergeInputs = input => {
+  const isDeveloper = item => item.type === 'message' && item.role === 'developer'
+  const developer = input.filter(isDeveloper)
+  if (developer.length < 2 && (!developer.length || isDeveloper(input[0])))
+    return input
+  const merged = {type: 'message', role: 'developer', content: developer.map(item => item.content).join('\n\n')}
+  return [merged, ...input.filter(item => !isDeveloper(item))]
+}
+
 const pageItem = page => ({
   type: 'message',
   role: 'developer',
@@ -180,7 +192,7 @@ export function responsesStream (turns, onEvent, onEnd, {thinking, endpoint, mod
     body: JSON.stringify({
       ...previous ? {previous_response_id: previous} : {},
       model,
-      input,
+      input: mergeInputs(input),
       stream: true,
       reasoning: {effort: thinking ? 'medium' : 'none'},
       ...toolDefs.length ? {tools: toolDefs, tool_choice: last ? 'none' : 'auto'} : {},
