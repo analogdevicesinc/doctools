@@ -1085,7 +1085,6 @@ $chat-resize: left .2s ease, width .2s ease, padding .2s ease;
   .chat-actions {
     display: flex;
     align-items: center;
-    flex-wrap: wrap;
     gap: .5rem;
     opacity: 0;
     pointer-events: none;
@@ -1121,6 +1120,7 @@ $chat-resize: left .2s ease, width .2s ease, padding .2s ease;
 
   .chat-effort {
     display: flex;
+    flex: none;
     align-items: center;
     gap: .35rem;
     height: 2rem;
@@ -1148,6 +1148,7 @@ $chat-resize: left .2s ease, width .2s ease, padding .2s ease;
   }
 
   .chat-send {
+    flex: none;
     margin-left: auto;
     padding: 0;
     display: flex;
@@ -1378,12 +1379,12 @@ body:has(> .chat[data-shown="true"]) .localtoc {
     &[aria-invalid="true"] {
       border-color: variable.$hmc-color-red-700;
     }
-  }
 
     &[type="password"] {
       flex: none;
       width: 5.5rem;
     }
+  }
 }
 
 .chat-model-set {
