@@ -408,14 +408,20 @@ export class Search {
     return key === 'local' ? 'dirhtml' : this.parent.state.metadata?.repotoc?.[key]?.builder
   }
 
+  _docnames (key) {
+    const data = this.indexData[key]
+    const names = (data?.sphinxIndex || data?.index)?.docnames
+    return names && (data.docnameSet ||= new Set(names))
+  }
+
   _passage_url (key, url) {
     const builder = this._builder(key)
     if (!builder)
       return url
     const i = url.indexOf('#')
     const page = i === -1 ? url : url.slice(0, i)
-    const docnames = (this.indexData[key]?.sphinxIndex || this.indexData[key]?.index)?.docnames
-    const index = page === '' || (docnames?.includes(`${page}/index`) && !docnames.includes(page))
+    const docnames = this._docnames(key)
+    const index = page === '' || (docnames?.has(`${page}/index`) && !docnames.has(page))
     return Toolbox.doc_path(index ? `${page}${page && '/'}index` : page, builder) + (i === -1 ? '' : url.slice(i))
   }
 
