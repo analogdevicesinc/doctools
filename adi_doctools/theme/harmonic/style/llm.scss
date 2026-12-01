@@ -712,6 +712,13 @@ $chat-resize: left .2s ease, width .2s ease, padding .2s ease;
     margin-top: .25rem;
   }
 
+  .activity-detail {
+    margin: .25rem 0 0;
+    color: var(--text-color3);
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+
   .link {
     color: var(--accent-color);
     border-bottom: 1px solid rgba(125, 125, 125, .25);

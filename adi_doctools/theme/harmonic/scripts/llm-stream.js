@@ -19,6 +19,11 @@ const words = n => Array.from({length: n}, () => WORDS[rand(0, WORDS.length - 1)
 const F = '```'
 const CONNECTION_ERROR = 'Connection error.'
 const TOO_MANY_REQUESTS = 'Too many requests, please try again in a minute.'
+const errorEvent = (message, err) => ({
+  type: 'error',
+  message,
+  ...err?.message && err.message !== message ? {detail: err.message} : {},
+})
 const DOT_SVG = 'data:image/svg+xml,' + encodeURIComponent(
   '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">' +
   '<circle cx="8" cy="8" r="6" fill="#1668b3"/></svg>').replace(/[()]/g, c => '%' + c.charCodeAt(0).toString(16))
@@ -244,8 +249,14 @@ export function responsesStream (turns, onEvent, onEnd, {thinking, endpoint, mod
   }
 
   const readRound = async response => {
-    if (!response.ok)
-      throw new Error(`HTTP ${response.status}: ${await response.text()}`)
+    if (!response.ok) {
+      const body = await response.text()
+      let reason = body
+      try {
+        reason = JSON.parse(body).error?.message ?? body
+      } catch {}
+      throw new Error(`HTTP ${response.status}: ${reason}`)
+    }
     const round = {id: null, text: '', calls: []}
     const reader = response.body.getReader()
     const decoder = new TextDecoder()
@@ -317,7 +328,7 @@ export function responsesStream (turns, onEvent, onEnd, {thinking, endpoint, mod
       stopped = true
       if (!controller.signal.aborted) {
         console.warn('llm: v1-responses', err)
-        onEvent({type: 'text', delta: `\n\n${CONNECTION_ERROR}`})
+        onEvent(errorEvent(CONNECTION_ERROR, err))
       }
     } finally {
       onEnd(stopped || controller.signal.aborted)
@@ -371,7 +382,7 @@ export function kapaStream (turns, onEvent, onEnd, {thinking} = {}) {
   const turn = turns[turns.length - 1]
   const thread = turns.slice(0, -1).flatMap(t => t.events)
     .findLast(e => e.type === 'thread')?.id
-  const fail = reason => onEvent({type: 'text', delta: `\n\n${reason}`})
+  const fail = (reason, err) => onEvent(errorEvent(reason, err))
 
   const consume = chunk => {
     const {type, content} = chunk
@@ -439,7 +450,7 @@ export function kapaStream (turns, onEvent, onEnd, {thinking} = {}) {
       stopped = true
       if (!controller.signal.aborted) {
         console.warn('llm: kapa', err)
-        fail(err.message === TOO_MANY_REQUESTS ? TOO_MANY_REQUESTS : CONNECTION_ERROR)
+        fail(err.message === TOO_MANY_REQUESTS ? TOO_MANY_REQUESTS : CONNECTION_ERROR, err)
       }
     } finally {
       if (reader) {

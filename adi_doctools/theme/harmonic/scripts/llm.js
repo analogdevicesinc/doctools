@@ -384,9 +384,9 @@ function createToolPart (parent, call) {
   }
 }
 
-/** Collapsible with the thinking and tool calls. */
-function createActivity (parent) {
-  const root = DOM.new('div', {className: 'activity', state: 'active'})
+/** Button toggling a collapsible body. */
+function createCollapsible (parent, state) {
+  const root = DOM.new('div', {className: 'activity', state})
   const status = DOM.new('button', {className: 'activity-status', type: 'button', ariaExpanded: 'false'})
   const wrap = DOM.new('div', {className: 'activity-wrap'})
   const body = DOM.new('div', {className: 'activity-body'})
@@ -399,6 +399,12 @@ function createActivity (parent) {
   }
   toggle(false)
   status.addEventListener('click', () => toggle(status.ariaExpanded !== 'true'))
+  return {root, status, body, toggle}
+}
+
+/** Collapsible with the thinking and tool calls. */
+function createActivity (parent) {
+  const {root, status, body, toggle} = createCollapsible(parent, 'active')
   let tools = 0
   const render = () => {
     const active = root.dataset.state === 'active'
@@ -418,6 +424,17 @@ function createActivity (parent) {
       render()
     }
   }
+}
+
+/** Error message, with the reason one click away. */
+function createError (parent, ev) {
+  if (!ev.detail) {
+    parent.append(DOM.new('div', {className: 'part', textContent: ev.message}))
+    return
+  }
+  const {status, body} = createCollapsible(parent, 'error')
+  status.textContent = ev.message
+  body.append(DOM.new('pre', {className: 'activity-detail', textContent: ev.detail}))
 }
 
 /**
@@ -502,6 +519,10 @@ function createOutputMessage (turn, sources, live) {
           break
         case 'source':
           sources.cite(ev.url, sourceTitle(ev.title))
+          break
+        case 'error':
+          closeActivity()
+          createError(msg.body, ev)
           break
       }
     },
