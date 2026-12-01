@@ -146,6 +146,7 @@ export function mockStream (turns, onEvent, onEnd, {thinking} = {}) {
 const statelessServers = new Set()
 const TOOL_ROUNDS = 4
 const INSTRUCTIONS = 'Reply in Markdown.'
+const FINAL_ROUND = {type: 'message', role: 'user', content: 'Answer now with what you found. Do not call tools.'}
 
 // Some chat templates accept only a single system message, first.
 // Known-Fixes: Qwen
@@ -197,7 +198,7 @@ export function responsesStream (turns, onEvent, onEnd, {thinking, endpoint, mod
     body: JSON.stringify({
       ...previous ? {previous_response_id: previous} : {},
       model,
-      input: mergeInputs(input),
+      input: mergeInputs(last ? [...input, FINAL_ROUND] : input),
       stream: true,
       reasoning: {effort: thinking ? 'medium' : 'none'},
       ...toolDefs.length ? {tools: toolDefs, tool_choice: last ? 'none' : 'auto'} : {},
