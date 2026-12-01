@@ -1,0 +1,264 @@
+{
+  "text": [
+    "> **Attention**\n>\n> Work-in-progress, not all content available at the\n> wiki\n> has been imported yet.\n\n\nSoftware, documentation and reference designs for Analog Devices\nproducts.\n\nThe System Level documentation provides developers using Analog Devices\nproducts with software and documentation, inclu",
+    "Reference Designs\n\nReference designs combining mixed signal hardware, software and\nalgorithms.\n\nProducts\n\nEvaluation boards, embedded processors and lab tools for hardware\ndevelopment.\n\nADC Platforms\n\nIntegrated evaluation and demonstration platforms for data converter\nsystems.\n\nApplication Software",
+    "Kuiper\n\nDebian-based Linux distribution with tools and drivers for evaluation\nhardware.\n\nKernel and devicetrees\n\nBuild guides for the Linux kernel and devicetrees across supported\nplatforms.\n\nLinux drivers\n\nLinux kernel drivers for connecting devices and accessing their\nfunctionality.\n\nSoftware\n\nLib",
+    "Tutorials & Workshops\n\nHands-on tutorials and workshops covering mixed signal basics and\nsystem design.\n\nUniversity Program\n\nLearning tools and practical courses for the next generation of design\nengineers.\n",
+    "The steps below are a walk-through to contribute to\nthis repository,\nIt ensures that GitHub Actions and GitHub Pages are enabled, so you can run\ncontinuous integration and see the pages live at *<your_user>.github.io/system-level*,\nand git-lfs artifacts are properly synced.\nTo learn about git LFS an",
+    "There are three options to contribute:\n\n- Branch: with write access to *analogdevicesinc* organization (recommended).\n- Fork: that want to use the GitHub flow.\n- Copy: that want to work privately first.\n\n\n> **Tip**\n>\n> If using Github Codespaces, just fork/create a branch/copy and follow\n> this sect",
+    "If you have write permission to the repository, you shall add your work to a\nbranch at mainland, then just:\n\nEnsure git-lfs is installed with:\n\n```bash\nsudo apt install git-lfs -y\n```\n\n\nInitialize it with skip-smudge during clone, so we can fetch on demand later:\n\n```shell\ngit lfs install --skip-smu",
+    "Fork the *analogdevicesinc/system-level* repo on your account.\n\n**Enable the workflows** on the forked repo at *github.com/<your_user>/system-level/actions*\nby clicking the green button \u201cI understand my workflows, go ahead and enable them\u201d.\n\n> **Caution**\n>\n> If you forked all branches, the green bu",
+    "GitHub Pages deployments from pull request runs are not allowed by default in\nforks. When opening a pull request against your fork, the deployment step will\nfail with:\n\n> **Error**\n>\n> The deployment was rejected or didn\u2019t satisfy other protection rules.\n\n\nTo allow these deployments, open your fork\u2019",
+    "Ensure git-lfs is installed with:\n\n```bash\nsudo apt install git-lfs -y\n```\n\n\nInitialize it with skip-smudge during clone, so we can fetch on demand later:\n\n```shell\ngit lfs install --skip-smudge\n```\n\n\nClone mainland:\n\n```bash\n~$ git clone https://github.com/analogdevicesinc/system-level \\\n    --orig",
+    "It is possible to contribute:\n\n- Using your local host (most freedom); or with\n- A GitHub Codespace.\n\n\nFollow either tutorial to bring up the environment.\n",
+    "To prepare your environment to work **locally**,\nclone and build the doc for the first time (working directory: repo root):\n\nSetup the virtual env at the repo root path:\n\n```bash\n~/system-level$ python -m venv ./venv\n```\n\n\nActivate the virtual env:\n\n```bash\n~/system-level$ source ./venv/scripts/acti",
+    "Instead of working locally, you can use a cloud virtual machine with\nGitHub Codespaces.\n\nGitHub Codespaces uses the .devcontainer.json file to\ninitialize a container in the cloud.\nThis container is pre-configured with all the tools required to build the\ndocumentation, including the live preview daem",
+    "Add a new topic and pages (working directory: docs).\n\nOn *index.rst*, add a new topic:\n\n```default\n.. toctree::\n   :caption: My new topic\n   :maxdepth: 2\n\n    my_topic/index\n```\n\n\nOr add to an existing, for example, in *eval/index.rst*.\n\n> **Tip**\n>\n> Don\u2019t overthink the location at this point, it c",
+    "The CI (.github/workflows/top-level.yml) builds the doc and pushes to the\n`gihub-pages` branch and is triggered on push to main and on pull request\n(every time):\n\n- On pull request, the build doc target is run, which builds the doc and stores it as an artifact.\n- On push to main, the build doc and d",
+    "Reactivate the virtual environment with:\n\n```bash\n~/system-level$ source ./venv/scripts/activate\n```\n\n\nEnsure the tools are up to data from time to time with:\n\n```bash\n~/system-level$ (cd docs ; pip install -r requirements.txt --upgrade)\n```\n\n\nEdit, build, commit, push as usual.\n",
+    "Since git LFS is not that common in the wild, it may be tricky to get the hang\nof it.\n\nFirst of all, the basics:\nGit LFS replaces binaries files with pointers, and stores the binaries outside the\ngit repository, in an external server.\n\nWhen you do `git clone/pull`, by default LFS will also download ",
+    "Git lfs simply follows the rules on the .gitattributes file.\nAnd some times you may encounter during clone and pull:\n\n```bash\n$ git pull\nEncountered <n> file(s) that should have been pointers\n```\n\n\nThat simply means that someone pushed files to remote that should have been\npointers (defined in the *",
+    "If you encounter SSL errors like:\n\n```bash\n~$ git push\n LFS: Put \"<url>\" : tls failed to verify certificate: x509: certificate signed by unknown authority\n```\n\n\nYou are likely in a managed network that injects SSL certificates (e.g, Netskope),\nif it is the case, seek support from your network admin,",
+    "If you encounter SSL errors like:\n\n```bash\n~$ git pull -I path/to/file\n batch request: me@github.com: Permission denied (publickey).: exit status 255\n```\n\n\nGit lfs is not picking-up the correct credentials automatically, which is\ncommon for multi-remotes setups, you can set explicitely to resolve.\n\n",
+    "Git LFS simply follows the rules on the .gitattributes file.\nAnd sometimes you may encounter during checkout:\n\n```bash\n$ git checkout other_branch\nerror: Your local changes to the following files would be overwritten by checkout:\n        path/to/file/that_should_be_a_pointer.pptx\nPlease commit your ",
+    "When a user creates a pull request, they temporarily grant write permission for\nthe removal of branches containing commits. However, this does not extend to\nLFS:\n\n```bash\n$ git push contributor\nerror: Authentication error: Authentication required: You must have push access to verify locks\nerror: fai",
+    "The first step on adding new content is to understand the\nDocumentation structure.\nThen, proceed with Adding content.\n",
+    "This repository hosts any type of content that is not\nversion controlled with a particular source code, or in other words,\n\u201cdon\u2019t deserve their own repository\u201d.\n\nDue to this, there are multiple topics,\nfor example, there is information from\nLinux drivers\nto\nEvaluation boards user guides.\n\nAs an anal",
+    "This structure enables to concatenate other documentations (\u201cvolumes\u201d) to this\none, allowing to generate an aggregated monolithic output, for example.\n\nSuppose we have a repository called `my-repo` with the following toctree:\n\n```rst\n.. toctree::\n   :glob:\n\n   */index\n```\n\n\n> **Tip**\n>\n> Notice the ",
+    "Templates and guidelines for specific types of content are available:\n",
+    "The documentation is highly hierarchical and contextual, that means a page\nabout \u201cPeeling Blue Bananas\u201d should be located at\n`fruits/banana/blue/peeling.rst`\nand **not** `eval/tutorial-peeling_blue_bananas.rst`.\n\nThe title should also be kept short, since it directly inherits the context from\nthe hi",
+    "As described in Forking and publishing, this repository leverages\ngit-lfs to keep clone time low and storage space\nin check.\nIt also recommends setting `--skip-smudge` globally and let Serve\nmanage them for you.\n\nWhen adding images and other binary files, if the extension matches the .gitattributes\n",
+    "To import content from dokuwiki, a script is available to help on this task:\nDokuWiki to Sphinx (bash.sh).\n\nIt requires you have `pandoc` and `sed` installed:\n\n```bash\nsudo apt install pandoc sed\n```\n\n\nIt will try its best to reduce the amount of manual work necessary, still,\nplease review the conte",
+    "This documentation is built with Sphinx and\nall source code is available at the path docs.\n\nTo contribute to it, first read Forking and publishing,\nread the guidelines\n(both the general **and** the\nadditional guidelines below)\nand also Creating new pages.\n\nWhen you are satisfied with your contributi",
+    "Any page can be used as a template.\n\nIn particular, for evaluation board user-guide, use the ADRV9009 & ADRV9008 pages\nas a template.\n\nFor (future) template pages with `:orphan:` on the first line, remove it.\nThis marker is used to hide the templates from the\nTOC tree.\n\nAlso, instructions using the ",
+    "For information on Analog Devices Inc. stance on AI usage, please see\nResponsible AI @ ADI.\n\nAI tools are most useful when they are connected to the same sources of truth\nand validation paths that engineers already use: documentation, command-line\ntools, tests, builds, hardware interfaces, and code ",
+    "A large language model can explain, draft, and connect ideas quickly, but it is\nnot a substitute for project knowledge or validation. The value comes from\nplacing the model in a workflow where it can inspect a code base, call the\nright tools, read the documentation, and report verified results.\n\nWe ",
+    "Our set of MCPs and Skills include:\n\n- doctools MCP:\n  Searches ADI public documentation under\n  https://analogdevicesinc.github.io and https://wiki.analog.com.\n- pyadi-iio MCP:\n  Interacts with hardware at runtime. It exposes tools for device discovery,\n  connection management, property configurati",
+    "The rendered documentation has an `Ask the docs` chat box. It answers with\nthe current page as context and can search the documentation. The default model\nis Kapa, a cloud model.\n\nTo use your own local model, open the `Model` menu, click `Add model\ngateway`, and enter the URL of a server that implem",
+    "A coding harness is the software layer that wraps a LLM. It interfaces the\nmodel, manages context usage and compaction, summarizes tools in the context,\nand employs observability and recovery strategies.\n\nTo ensure  quality, we build the coding harness to be:\n\n- **Honest**: the agent describes the v",
+    "LLMs are prediction models with attention: Attention constructs weighted graphs\nbetween tokens for every single forward pass. At scale, enables cognitive-like\nbehaviour emerges. However, models are incredible at creating perfectly\ncoherent narratives, which may be factually incorrect.\n\nLLMs perform ",
+    "The pull request reviewer is an AI-assisted reviewer integrated into CI/CD. It\nuses the tooling present in each workflow to provide contextual feedback on\npull requests: builds, static analysis, style validation, checks, and any other\nproject-specific tool that is meaningful for the code base.\n\nIt s",
+    "On dispatch, the agent runs in a read-only environment, compiles the code base,\nand validates issues and fixes against the actual build output. It then posts\nannotated feedback as a GitHub Summary with downloadable git patches and the\nagent session.\n\n![](../../_images/llm-run.svg)\n\n*Figure 1 LLM run",
+    "Access is available to any user with write access to the `analogdevicesinc`\nGitHub organization. For third-party pull requests, an ADI developer can\nrequest a review on your behalf.\n\nThe workflow is included in each repository.\n\n> **Tip**\n>\n> Adding the `llm review` label on the pull request also tr"
+  ],
+  "url": [
+    "",
+    "#apps-solutions",
+    "#firmware-software",
+    "#learning",
+    "contributing/forking_publishing",
+    "contributing/forking_publishing#preparing-your-origin",
+    "contributing/forking_publishing#branch",
+    "contributing/forking_publishing#fork",
+    "contributing/forking_publishing#pull-requests-against-your-own-fork",
+    "contributing/forking_publishing#copy",
+    "contributing/forking_publishing#preparing-your-environment",
+    "contributing/forking_publishing#using-your-local-host",
+    "contributing/forking_publishing#github-codespace",
+    "contributing/forking_publishing#adding-content",
+    "contributing/forking_publishing#pushing-and-triggering-the-ci",
+    "contributing/forking_publishing#resuming-work-at-a-later-time",
+    "contributing/forking_publishing#conquer-git-lfs",
+    "contributing/forking_publishing#files-that-should-have-been-pointers",
+    "contributing/forking_publishing#failed-to-verify-certificate",
+    "contributing/forking_publishing#permission-denied",
+    "contributing/forking_publishing#checking-out-branches-and-commits",
+    "contributing/forking_publishing#pull-request-permission",
+    "contributing/creating_new_pages",
+    "contributing/creating_new_pages#documentation-structure",
+    "contributing/creating_new_pages#use-case-for-the-structure",
+    "contributing/creating_new_pages#content-templates-and-guidelines",
+    "contributing/creating_new_pages#adding-content",
+    "contributing/creating_new_pages#adding-images-and-other-binary-files",
+    "contributing/creating_new_pages#importing-from-dokuwiki",
+    "contributing/docs_guidelines",
+    "contributing/docs_guidelines#templates",
+    "contributing/ai",
+    "contributing/ai#tooling-for-ai-assisted-work",
+    "contributing/ai#mcp-servers-and-skills",
+    "contributing/ai#ask-the-docs",
+    "contributing/ai#the-coding-harness",
+    "contributing/ai#jagged-frontier-and-context",
+    "contributing/ai#pull-request-reviewer",
+    "contributing/ai#how-it-works",
+    "contributing/ai#usage"
+  ],
+  "hierarchy": [
+    [
+      "System Level Documentation"
+    ],
+    [
+      "System Level Documentation",
+      "Apps & Solutions"
+    ],
+    [
+      "System Level Documentation",
+      "Firmware & Software"
+    ],
+    [
+      "System Level Documentation",
+      "Learning"
+    ],
+    [
+      "Forking and publishing"
+    ],
+    [
+      "Forking and publishing",
+      "Preparing your origin"
+    ],
+    [
+      "Forking and publishing",
+      "Preparing your origin",
+      "Branch"
+    ],
+    [
+      "Forking and publishing",
+      "Preparing your origin",
+      "Fork"
+    ],
+    [
+      "Forking and publishing",
+      "Preparing your origin",
+      "Fork",
+      "Pull requests against your own fork"
+    ],
+    [
+      "Forking and publishing",
+      "Preparing your origin",
+      "Copy"
+    ],
+    [
+      "Forking and publishing",
+      "Preparing your environment"
+    ],
+    [
+      "Forking and publishing",
+      "Preparing your environment",
+      "Using your local host"
+    ],
+    [
+      "Forking and publishing",
+      "Preparing your environment",
+      "GitHub Codespace"
+    ],
+    [
+      "Forking and publishing",
+      "Adding content"
+    ],
+    [
+      "Forking and publishing",
+      "Pushing and triggering the CI"
+    ],
+    [
+      "Forking and publishing",
+      "Resuming work at a later time"
+    ],
+    [
+      "Forking and publishing",
+      "Conquer git LFS"
+    ],
+    [
+      "Forking and publishing",
+      "Conquer git LFS",
+      "Files that should have been pointers"
+    ],
+    [
+      "Forking and publishing",
+      "Conquer git LFS",
+      "Failed to verify certificate"
+    ],
+    [
+      "Forking and publishing",
+      "Conquer git LFS",
+      "Permission denied"
+    ],
+    [
+      "Forking and publishing",
+      "Conquer git LFS",
+      "Checking out branches and commits"
+    ],
+    [
+      "Forking and publishing",
+      "Conquer git LFS",
+      "Pull request permission"
+    ],
+    [
+      "Creating new pages"
+    ],
+    [
+      "Creating new pages",
+      "Documentation structure"
+    ],
+    [
+      "Creating new pages",
+      "Documentation structure",
+      "Use case for the structure"
+    ],
+    [
+      "Creating new pages",
+      "Documentation structure",
+      "Content templates and guidelines"
+    ],
+    [
+      "Creating new pages",
+      "Adding content"
+    ],
+    [
+      "Creating new pages",
+      "Adding content",
+      "Adding images and other binary files"
+    ],
+    [
+      "Creating new pages",
+      "Adding content",
+      "Importing from DokuWiki"
+    ],
+    [
+      "Documentation guidelines"
+    ],
+    [
+      "Documentation guidelines",
+      "Templates"
+    ],
+    [
+      "AI Usage"
+    ],
+    [
+      "AI Usage",
+      "Tooling for AI-assisted work"
+    ],
+    [
+      "AI Usage",
+      "Tooling for AI-assisted work",
+      "MCP servers and skills"
+    ],
+    [
+      "AI Usage",
+      "Tooling for AI-assisted work",
+      "Ask the docs"
+    ],
+    [
+      "AI Usage",
+      "The coding harness"
+    ],
+    [
+      "AI Usage",
+      "The coding harness",
+      "Jagged frontier and context"
+    ],
+    [
+      "AI Usage",
+      "Pull request reviewer"
+    ],
+    [
+      "AI Usage",
+      "Pull request reviewer",
+      "How it works"
+    ],
+    [
+      "AI Usage",
+      "Pull request reviewer",
+      "Usage"
+    ]
+  ]
+}
