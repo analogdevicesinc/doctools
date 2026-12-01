@@ -1379,6 +1379,11 @@ body:has(> .chat[data-shown="true"]) .localtoc {
       border-color: variable.$hmc-color-red-700;
     }
   }
+
+    &[type="password"] {
+      flex: none;
+      width: 5.5rem;
+    }
 }
 
 .chat-model-set {

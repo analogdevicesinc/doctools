@@ -170,7 +170,7 @@ const pageItem = page => ({
   ].join('\n\n'),
 })
 
-export function responsesStream (turns, onEvent, onEnd, {thinking, endpoint, model, page, tools = []} = {}) {
+export function responsesStream (turns, onEvent, onEnd, {thinking, endpoint, apiKey, model, page, tools = []} = {}) {
   const controller = new AbortController()
   const past = turns.slice(0, -1)
   const turn = turns[turns.length - 1]
@@ -194,7 +194,7 @@ export function responsesStream (turns, onEvent, onEnd, {thinking, endpoint, mod
   const toolDefs = tools.map(({name, description, parameters}) => ({type: 'function', name, description, parameters}))
   const post = (previous, input, last) => fetch(`${endpoint}/v1/responses`, {
     method: 'POST',
-    headers: {'Content-Type': 'application/json'},
+    headers: {'Content-Type': 'application/json', ...apiKey ? {Authorization: `Bearer ${apiKey}`} : {}},
     body: JSON.stringify({
       ...previous ? {previous_response_id: previous} : {},
       model,

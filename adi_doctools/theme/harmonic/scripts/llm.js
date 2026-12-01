@@ -881,7 +881,7 @@ export class LLM {
       return backend(history, ev => {
         onEvent(ev.type === 'thread' ? {...ev, model: model.id} : ev)
       }, onEnd, {
-        thinking: this.effort, endpoint: model.endpoint, model: model.name, page: currentPage(),
+        thinking: this.effort, endpoint: model.endpoint, apiKey: this.models.apiKey(model.endpoint), model: model.name, page: currentPage(),
         tools: [searchTool(this.parent.search)],
       })
     }
