@@ -283,6 +283,7 @@ export function responsesStream (turns, onEvent, onEnd, {thinking, endpoint, mod
     } catch (err) {
       if (controller.signal.aborted)
         throw err
+      console.warn('llm: tool', call.name, err)
       result = {output: {error: err.message}}
     }
     onEvent({type: 'tool_result', id: call.call_id, output: result.display ?? result.output})

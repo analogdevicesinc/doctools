@@ -150,7 +150,8 @@ export function createModelSelector (domain) {
       closeEditor()
       render()
       list.querySelector('[aria-pressed="true"]')?.focus()
-    } catch {
+    } catch (err) {
+      console.warn('llm: model gateway', err)
       input.ariaInvalid = 'true'
     }
     set.disabled = input.disabled = false
