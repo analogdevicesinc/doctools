@@ -208,7 +208,7 @@ export function responsesStream (turns, onEvent, onEnd, {thinking, endpoint, api
   const request = async (previous, input, full, last) => {
     if (previous && !statelessServers.has(endpoint)) {
       const response = await post(previous, input, last)
-      if (response.status !== 400)
+      if (![400, 404].includes(response.status))
         return response
       statelessServers.add(endpoint)
     }
