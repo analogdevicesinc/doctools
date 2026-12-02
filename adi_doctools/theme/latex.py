@@ -192,7 +192,11 @@ latex_elements = {
   \begin{wrapstuff}[#1, type=figure, width=#2]%
   \let\sphinxincludegraphics\adi@orig@sphinxincludegraphics
   \capstart
-  \def\adi@wrap@end{\end{wrapstuff}}%
+  % Sphinx follows the figure with \mbox{}\par\vskip-\dimexpr\baselineskip+\parskip,
+  % a wrapfig workaround. The negative skip moves the text up without
+  % wrapstuff noticing, so the clear would end one line short: give it back.
+  \def\adi@wrap@end{\end{wrapstuff}%
+    \AddToHookNext{para/after}{\vskip\dimexpr\baselineskip+\parskip\relax}}%
 }
 \newcommand{\adi@wrapclear}{\ifinner\else\wrapstuffclear\fi}
 \IfFileExists{wrapstuff.sty}{%
