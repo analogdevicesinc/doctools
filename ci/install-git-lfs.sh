@@ -8,20 +8,21 @@ zypper install -y --no-recommends \
 GIT_LFS_VERSION=$1
 GIT_LFS_SHA=$2
 
-curl -o git-lfs.tar.gz -L https://github.com/git-lfs/git-lfs/archive/${GIT_LFS_VERSION}.tar.gz
+curl -f -o git-lfs.tar.gz -L https://github.com/git-lfs/git-lfs/archive/${GIT_LFS_VERSION}.tar.gz
 sha256sum git-lfs.tar.gz
 echo "$GIT_LFS_SHA git-lfs.tar.gz" | sha256sum -c
 
 tar xzf git-lfs.tar.gz
 
-cd git-lfs-${GIT_LFS_VERSION}
+GIT_LFS_DIR=$(tar tzf git-lfs.tar.gz | head -1)
+cd "$GIT_LFS_DIR"
 
 make
 
 install -m 755 bin/git-lfs /usr/local/bin/git-lfs
 
 cd ..
-rm -r git-lfs-${GIT_LFS_VERSION} git-lfs.tar.gz
+rm -r "$GIT_LFS_DIR" git-lfs.tar.gz
 
 zypper remove -yu go
 
