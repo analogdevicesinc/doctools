@@ -83,8 +83,7 @@ jobs:
     - name: Store the generated pdf
       uses: actions/upload-artifact@v7
       with:
-
-        name: pdf
+        archive: false
         path: ${{ steps.build.outputs.pdf }}
 
     - name: Store container
