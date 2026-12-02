@@ -18,7 +18,8 @@ RUN tlmgr install \
           adjustbox \
           collectbox \
           varwidth \
-          fvextra
+          fvextra \
+          wrapstuff
 
 RUN curl -sL -H "Authorization:${GITHUB_TOKEN:+Bearer $GITHUB_TOKEN}" \
    https://raw.githubusercontent.com/analogdevicesinc/doctools/refs/heads/main/ci/fetch-fonts.sh | \

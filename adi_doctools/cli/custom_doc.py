@@ -186,7 +186,7 @@ html_title = project
 #  -- Options for PDF output --------------------------------------------------
 
 latex_show_pagerefs = True
-latex_show_urls = 'footnote'
+latex_show_urls = 'no'
 
 # -- External docs configuration ----------------------------------------------
 
