@@ -115,9 +115,10 @@ repos = {
         visibility='public'
     ),
     'lnxdsp-adi-meta': Repo(
+        alt='meta-adi',
         pathname='docs',
-        name='ADSP Yocto',
-        description='Yocto support for ADI Digital Signal Processors (ADSP).',
+        name='Yocto',
+        description='Yocto layers for ADI devices, including Digital Signal Processors (ADSP).',
         category='system',
         branch='main',
         visibility='public'
@@ -273,7 +274,86 @@ repos = {
         visibility='public',
         proprietary=True
     ),
-
+    'HighSpeedConverterToolbox': Repo(
+        pathname='CI/gen_doc/docs',
+        name='High Speed Converter Toolbox',
+        description='MATLAB toolbox for ADI high speed converter products.',
+        category='tool',
+        branch='master',
+        visibility='hidden'
+    ),
+    'RFMicrowaveToolbox': Repo(
+        pathname='CI/gen_doc/source',
+        name='RF Microwave Toolbox',
+        description='MATLAB toolbox for ADI RF and microwave models and control interfaces.',
+        category='tool',
+        branch='main',
+        visibility='hidden'
+    ),
+    'ToF': Repo(
+        pathname='',
+        name='ToF',
+        description='Repository for the ADTF3175D evaluation kit.',
+        category='system',
+        branch='main',
+        visibility='hidden'
+    ),
+    'TransceiverToolbox': Repo(
+        pathname='CI/doc/source',
+        name='Transceiver Toolbox',
+        description='MATLAB toolbox for ADI transceiver products.',
+        category='tool',
+        branch='main',
+        visibility='hidden'
+    ),
+    'cim': Repo(
+        pathname='',
+        name='Code in Motion',
+        description='Tool for managing multi-repository projects in reproducible workspaces.',
+        category='tool',
+        branch='main',
+        visibility='hidden'
+    ),
+    'iio_ros2': Repo(
+        pathname='doc',
+        name='IIO ROS2',
+        description='ROS 2 package for interfacing with IIO devices.',
+        category='sdk',
+        branch='lyrical',
+        visibility='hidden'
+    ),
+    'imu_ros2': Repo(
+        pathname='doc',
+        name='IMU ROS2',
+        description='ROS 2 driver package for ADI IMU devices with IIO driver support.',
+        category='sdk',
+        branch='lyrical',
+        visibility='hidden'
+    ),
+    'libadrv9002-iio': Repo(
+        pathname='',
+        name='libadrv9002-iio',
+        description='Profile generation library for ADRV9002/3/4 transceivers.',
+        category='library',
+        branch='main',
+        visibility='hidden'
+    ),
+    'libm2k': Repo(
+        pathname='',
+        name='libm2k',
+        description='Library for interfacing with the ADALM2000.',
+        category='library',
+        branch='main',
+        visibility='hidden'
+    ),
+    'msdk': Repo(
+        pathname='',
+        name='MSDK',
+        description='Software development kit for ADI MAX-series microcontrollers.',
+        category='sdk',
+        branch='main',
+        visibility='hidden'
+    ),
     'doctools': Repo(
         pathname='docs',
         name='Doctools',
