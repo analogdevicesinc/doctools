@@ -92,7 +92,7 @@
 }
 
 .chat, .chat-composer {
-  @include mixin_icons.icons(("sparks", "plus", "close", "sources", "link", "arrow-up", "arrow-right", "stop", "effort", "maximize", "minimize", "follow-up"));
+  @include mixin_icons.icons(("sparks", "plus", "close", "sources", "link", "arrow-up", "arrow-right", "stop", "effort", "maximize", "minimize", "follow-up", "page", "attachment"));
 
   color: var(--text-color1);
 
@@ -593,12 +593,33 @@ $chat-resize: left .2s ease, width .2s ease, padding .2s ease;
   }
 
   .msg[data-role="user"] {
+    position: relative;
     width: fit-content;
     max-width: 85%;
     margin-left: auto;
     padding: .5rem .75rem;
     border-radius: variable.$border-radius-extra;
     background: var(--bg-color2);
+  }
+
+  /* Left of the sent question. */
+  .msg-files {
+    position: absolute;
+    top: 50%;
+    right: calc(100% + .5rem);
+    display: flex;
+    width: 1.75rem;
+    height: 1.75rem;
+    transform: translateY(-50%);
+    border: variable.$border-panel2;
+    border-radius: 50%;
+    opacity: .6;
+
+    &::before {
+      @include icon("attachment", .9rem);
+
+      margin: auto;
+    }
   }
 
   .msg[data-role="output"] {
@@ -1092,6 +1113,30 @@ $chat-resize: left .2s ease, width .2s ease, padding .2s ease;
     transition: opacity .2s ease;
   }
 
+  .chat-attachments {
+    display: none;
+    gap: .375rem;
+    margin: 0 calc(-1 * var(--chat-composer-pad));
+    padding: 0 var(--chat-composer-pad);
+    overflow-x: auto;
+    scrollbar-width: none;
+    mask-image: linear-gradient(to right, transparent, #000 var(--chat-composer-pad),
+                                #000 calc(100% - var(--chat-composer-pad)), transparent);
+  }
+
+  .chat-attach {
+    @include icon-button("attachment");
+
+    border: variable.$border-panel2;
+    border-radius: 50%;
+
+    &::before {
+      width: 1.25rem;
+      height: 1.25rem;
+      margin: .375rem;
+    }
+  }
+
   .chat-model {
     min-width: 0;
     max-width: 12rem;
@@ -1463,6 +1508,55 @@ body:has(> .chat[data-shown="true"]) .localtoc {
     opacity: 1;
     pointer-events: auto;
     visibility: visible;
+  }
+
+  .chat-attachments:not([hidden]) {
+    display: flex;
+  }
+}
+
+/* In the composer and over the sent question. */
+.chat-attachment {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: .375rem;
+  max-width: 12rem;
+  height: 2rem;
+  padding: 0 .625rem 0 .5rem;
+  font-size: .8em;
+  border: variable.$border-panel2;
+  border-radius: 1rem;
+
+  &::before {
+    @include icon("page", 1rem);
+  }
+
+  &.image::before {
+    mask-image: var(--icon-attachment);
+  }
+
+  &:has(.chat-attachment-remove) {
+    padding-right: .125rem;
+  }
+}
+
+.chat-attachment-label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.chat-attachment-remove {
+  @include icon-button("close");
+
+  color: inherit;
+  border-radius: 50%;
+
+  &::before {
+    width: .875rem;
+    height: .875rem;
+    margin: .3125rem;
   }
 }
 

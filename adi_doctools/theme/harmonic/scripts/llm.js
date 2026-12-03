@@ -25,6 +25,52 @@ function currentPage () {
   return {title: document.title, url: location.href, markdown: markdown.slice(0, PAGE_MAX)}
 }
 
+/* An attachment chip, removable when onRemove is given. */
+function createChip (kind, label, title, onRemove) {
+  const el = DOM.new('span', {className: `chat-attachment ${kind}`, title})
+  el.append(DOM.new('span', {className: 'chat-attachment-label', textContent: label}))
+  if (onRemove) {
+    const remove = createButton('chat-attachment-remove', `Remove ${label}`)
+    remove.addEventListener('click', onRemove)
+    el.append(remove)
+  }
+  return el
+}
+
+/**
+ * Composer attachments: the current page, dismissible until the next page
+ * load, and pictures picked or pasted, sent with the next question.
+ */
+function createAttachments (container) {
+  let page = true
+  let images = []
+  const render = () => {
+    container.replaceChildren(
+      ...page ? [createChip('page', 'This page', `${document.title}\n${location.href}`, () => { page = false; render() })] : [],
+      ...images.map(image => createChip('image', image.name, image.name, () => {
+        images = images.filter(i => i !== image)
+        render()
+      })))
+    container.hidden = !container.childElementCount
+  }
+  render()
+  return {
+    page: () => page,
+    add: files => {
+      images.push(...[...files].filter(f => f.type.startsWith('image/'))
+        .map(file => ({file, name: file.name || 'Pasted image'})))
+      render()
+    },
+    restorePage: () => { page = true; render() },
+    take: () => {
+      const taken = images
+      images = []
+      render()
+      return taken
+    },
+  }
+}
+
 let state = null // app.state, for the metadata
 
 /**
@@ -302,8 +348,12 @@ function createStreamPart (parent, kind, renderer, options) {
   }
 }
 
-function createUserMessage (turn, text) {
+function createUserMessage (turn, text, files = []) {
   const msg = createMessage(turn, 'user')
+  if (files.length) {
+    const names = files.map(f => f.name).join('\n')
+    msg.el.append(DOM.new('div', {className: 'msg-files', role: 'img', title: names, ariaLabel: `Attached: ${names}`}))
+  }
   const part = createStreamPart(msg.body, 'text', createPlainRenderer)
   part.write(text)
   part.end()
@@ -718,7 +768,7 @@ function createSessionView (session, hooks) {
   const addTurn = (turn, live) => {
     const container = DOM.new('div', {className: 'turn'})
     root.append(container)
-    const user = createUserMessage(container, turn.user)
+    const user = createUserMessage(container, turn.user, turn.files)
     const output = createOutputMessage(container, sources, live)
     if (live) {
       animateIn(user.el)
@@ -747,6 +797,9 @@ function createSessionView (session, hooks) {
     },
     send (text) {
       const turn = {user: text, events: [], state: 'streaming'}
+      const images = hooks.images() // only their names are stored
+      if (images.length)
+        turn.files = images.map(({name}) => ({name}))
       session.turns.push(turn)
       if (!session.title)
         session.title = text.replace(/\s+/g, ' ').slice(0, TITLE_MAX)
@@ -765,7 +818,7 @@ function createSessionView (session, hooks) {
         if (!stopped && queued)
           this.send(this.unqueue())
       }
-      const stop = hooks.stream()(session.turns, onEvent, onEnd)
+      const stop = hooks.stream()(session.turns, onEvent, onEnd, images)
       if (!ended) {
         abort = stop
         hooks.onState()
@@ -873,7 +926,7 @@ export class LLM {
   stream () {
     const model = this.models.selected()
     const backend = model.id === 'kapa' ? kapaStream : model.id === 'mock' ? mockStream : responsesStream
-    return (turns, onEvent, onEnd) => {
+    return (turns, onEvent, onEnd, images = []) => {
       const thread = turns.slice(0, -1).flatMap(t => t.events).findLast(e => e.type === 'thread')
       const history = thread?.model === model.id ? turns : turns.map(t => ({
         ...t, events: t.events.filter(e => e.type !== 'thread'),
@@ -881,7 +934,8 @@ export class LLM {
       return backend(history, ev => {
         onEvent(ev.type === 'thread' ? {...ev, model: model.id} : ev)
       }, onEnd, {
-        thinking: this.effort, endpoint: model.endpoint, apiKey: this.models.apiKey(model.endpoint), model: model.name, page: currentPage(),
+        thinking: this.effort, endpoint: model.endpoint, apiKey: this.models.apiKey(model.endpoint), model: model.name,
+        page: this.attachments.page() ? currentPage() : null, images,
         tools: [searchTool(this.parent.search)],
       })
     }
@@ -906,6 +960,7 @@ export class LLM {
           this.refresh()
         },
         stream: () => this.stream(),
+        images: () => this.attachments.take(),
       })
       this.views.set(session.id, view)
     }
@@ -1128,12 +1183,16 @@ export class LLM {
       textContent: 'Effort',
     })
     $.send = createButton('chat-send', 'Send', {type: 'submit'})
+    $.attach = createButton('chat-attach', 'Attach pictures')
+    $.file = DOM.new('input', {type: 'file', accept: 'image/*', multiple: true, hidden: true})
     $.field = DOM.new('div', {className: 'chat-field'})
     $.field.append($.input)
     const actions = DOM.new('div', {className: 'chat-actions'})
     this.models = createModelSelector(this.parent.domain)
-    actions.append(this.models.button, $.effort, $.send)
-    $.composer.append($.field, actions)
+    actions.append($.attach, this.models.button, $.effort, $.send)
+    const attachments = DOM.new('div', {className: 'chat-attachments', role: 'group', ariaLabel: 'Attachments'})
+    $.composer.append(attachments, $.field, actions, $.file)
+    this.attachments = createAttachments(attachments)
   }
   construct () {
     const $ = this.$ = {}
@@ -1181,6 +1240,18 @@ export class LLM {
         this.send_message()
     })
     $.input.addEventListener('input', () => this.refresh_send())
+    $.attach.addEventListener('click', () => $.file.click())
+    $.file.addEventListener('change', () => {
+      this.attachments.add($.file.files)
+      $.file.value = ''
+    })
+    $.input.addEventListener('paste', e => {
+      const files = [...e.clipboardData.files].filter(f => f.type.startsWith('image/'))
+      if (files.length) {
+        e.preventDefault()
+        this.attachments.add(files)
+      }
+    })
     $.input.addEventListener('keydown', e => {
       if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) {
         e.preventDefault()
@@ -1228,6 +1299,7 @@ export class LLM {
     }, {capture: true})
     this.set_expanded(this.parent.domain.get_settings().llm?.panel?.expanded === true)
     window.addEventListener('app:hot_reload:state_change', () => this.retreat_panel())
+    window.addEventListener('app:hot_reload:page_loaded', () => this.attachments.restorePage())
     window.addEventListener('app:search:opened', () => this.set_open(false))
     window.addEventListener('pagehide', () => this.store.save())
 
