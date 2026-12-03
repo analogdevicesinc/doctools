@@ -943,7 +943,9 @@ export class LLM {
   }
   set_effort (effort) {
     this.effort = effort
-    this.$.effort.ariaPressed = String(effort)
+    for (const level of this.$.effort.querySelectorAll('button'))
+      level.ariaPressed = String(level.dataset.effort === String(effort))
+    this.models.button.dataset.effort = effort
   }
   is_active (session) {
     return session.id === this.store.activeId
@@ -1179,10 +1181,11 @@ export class LLM {
       placeholder: 'Ask the docs',
       ariaLabel: 'Ask the docs',
     })
-    $.effort = createButton('chat-effort', 'Think deeper, slower', {
-      ariaPressed: 'false',
-      textContent: 'Effort',
-    })
+    $.effort = DOM.new('div', {className: 'chat-effort', role: 'group', ariaLabel: 'Thinking effort', title: 'Think deeper, slower'})
+    const levels = DOM.new('div', {className: 'chat-effort-levels'})
+    levels.append(...[['Low', false], ['High', true]].map(([textContent, effort]) =>
+      DOM.new('button', {type: 'button', textContent, effort, ariaPressed: String(effort === this.effort)})))
+    $.effort.append(DOM.new('span', {textContent: 'Thinking effort'}), levels)
     $.send = createButton('chat-send', 'Send', {type: 'submit'})
     $.attach = createButton('chat-attach', 'Attach pictures')
     $.file = DOM.new('input', {type: 'file', accept: 'image/*', multiple: true, hidden: true})
@@ -1190,7 +1193,8 @@ export class LLM {
     $.field.append($.input)
     const actions = DOM.new('div', {className: 'chat-actions'})
     this.models = createModelSelector(this.parent.domain)
-    actions.append($.attach, this.models.button, $.effort, $.send)
+    this.models.popup.append($.effort)
+    actions.append($.attach, this.models.button, $.send)
     const attachments = DOM.new('div', {className: 'chat-attachments', role: 'group', ariaLabel: 'Attachments'})
     $.composer.append(attachments, $.field, actions, $.file)
     this.attachments = createAttachments(attachments)
@@ -1273,7 +1277,11 @@ export class LLM {
         $.input.focus()
     })
     $.expand.addEventListener('click', () => this.set_expanded(!this.expanded, true))
-    $.effort.addEventListener('click', () => this.set_effort(!this.effort))
+    $.effort.addEventListener('click', e => {
+      const level = e.target.closest('button')
+      if (level)
+        this.set_effort(level.dataset.effort === 'true')
+    })
     $.close.addEventListener('click', () => this.set_open(false))
     $.cancel.addEventListener('click', () => this.set_open(false))
     const own_key = e => {
