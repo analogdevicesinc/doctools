@@ -144,7 +144,7 @@ export function mockStream (turns, onEvent, onEnd, {thinking} = {}) {
 }
 
 const statelessServers = new Set()
-const TOOL_ROUNDS = 4
+const TOOL_ROUNDS = 8
 const INSTRUCTIONS = 'Reply in Markdown.'
 const FINAL_ROUND = {type: 'message', role: 'user', content: 'Answer now with what you found. Do not call tools.'}
 
