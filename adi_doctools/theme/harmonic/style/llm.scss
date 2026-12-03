@@ -1103,18 +1103,21 @@ $chat-resize: left .2s ease, width .2s ease, padding .2s ease;
     }
   }
 
-  .chat-actions {
-    display: flex;
-    align-items: center;
-    gap: .5rem;
+  .chat-actions, .chat-attachments {
     opacity: 0;
     pointer-events: none;
     visibility: hidden;
     transition: opacity .2s ease;
   }
 
+  .chat-actions {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+  }
+
   .chat-attachments {
-    display: none;
+    display: flex;
     gap: .375rem;
     margin: 0 calc(-1 * var(--chat-composer-pad));
     padding: 0 var(--chat-composer-pad);
@@ -1122,6 +1125,10 @@ $chat-resize: left .2s ease, width .2s ease, padding .2s ease;
     scrollbar-width: none;
     mask-image: linear-gradient(to right, transparent, #000 var(--chat-composer-pad),
                                 #000 calc(100% - var(--chat-composer-pad)), transparent);
+
+    &[hidden] {
+      display: none;
+    }
   }
 
   .chat-attach {
@@ -1504,14 +1511,10 @@ body:has(> .chat[data-shown="true"]) .localtoc {
     margin-left: 0;
   }
 
-  .chat-actions {
+  .chat-actions, .chat-attachments {
     opacity: 1;
     pointer-events: auto;
     visibility: visible;
-  }
-
-  .chat-attachments:not([hidden]) {
-    display: flex;
   }
 }
 
