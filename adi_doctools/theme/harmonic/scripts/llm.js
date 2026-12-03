@@ -6,6 +6,7 @@ import {animateIn, createPresence, createLink, createLineStream,
         createPlainRenderer, createMarkdownRenderer} from './llm-markdown.js'
 import {responsesStream, mockStream, kapaStream} from './llm-stream.js'
 import {createModelSelector} from './llm-model.js'
+import {githubTools} from './llm-github.js'
 import {hasKapaConsent, requestKapaConsent} from './llm-cookie.js'
 
 /**
@@ -361,6 +362,22 @@ function createUserMessage (turn, text, files = []) {
   return msg
 }
 
+function githubViews () {
+  const target = label => (input, output) => output?.url ? createLink(output.url, label(input, output)) :
+    DOM.new('span', {textContent: label(input, output)})
+  const query = kind => (input, output) => `GitHub ${kind} “${input.query}”` + (output ? `, ${output.count} results` : '')
+  const path = input => `${input.repo}/${input.path ?? ''}`
+  const item = (input, output) => `${input.repo}#${input.number}` + (output ? ` ${output.title}` : '')
+  return {
+    search_issues: {running: 'Searching', done: 'Searched', target: target(query('issues'))},
+    search_repos: {running: 'Searching', done: 'Searched', target: target(query('repositories'))},
+    list_dir: {running: 'Listing', done: 'Listed', target: target(path)},
+    read_file: {running: 'Reading', done: 'Read', target: target(path)},
+    get_issue: {running: 'Reading', done: 'Read', target: target(item)},
+    get_pull: {running: 'Reading', done: 'Read', target: target(item)},
+  }
+}
+
 const TOOL_VIEWS = {
   read: {
     running: 'Reading',
@@ -374,6 +391,7 @@ const TOOL_VIEWS = {
       textContent: output ? `“${input.query}”, ${output.results?.length ?? 0} results` : `“${input.query}”`,
     }),
   },
+  ...githubViews(),
 }
 const DEFAULT_TOOL_VIEW = {running: 'Calling', done: 'Called', target: () => null}
 
@@ -937,7 +955,7 @@ export class LLM {
       }, onEnd, {
         thinking: this.effort, endpoint: model.endpoint, apiKey: this.models.apiKey(model.endpoint), model: model.name,
         page: page ? currentPage() : null, images,
-        tools: [searchTool(this.parent.search)],
+        tools: [searchTool(this.parent.search), ...githubTools()],
       })
     }
   }
