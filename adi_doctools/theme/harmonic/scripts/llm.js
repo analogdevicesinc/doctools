@@ -38,8 +38,8 @@ function createChip (kind, label, title, onRemove) {
 }
 
 /**
- * Composer attachments: the current page, dismissible until the next page
- * load, and pictures picked or pasted, sent with the next question.
+ * Composer attachments, sent with the next question: the current page,
+ * attached again on the next page load, and pictures picked or pasted.
  */
 function createAttachments (container) {
   let page = true
@@ -55,7 +55,6 @@ function createAttachments (container) {
   }
   render()
   return {
-    page: () => page,
     add: files => {
       images.push(...[...files].filter(f => f.type.startsWith('image/'))
         .map(file => ({file, name: file.name || 'Pasted image'})))
@@ -63,7 +62,8 @@ function createAttachments (container) {
     },
     restorePage: () => { page = true; render() },
     take: () => {
-      const taken = images
+      const taken = {page, images}
+      page = false
       images = []
       render()
       return taken
@@ -797,9 +797,10 @@ function createSessionView (session, hooks) {
     },
     send (text) {
       const turn = {user: text, events: [], state: 'streaming'}
-      const images = hooks.images() // only their names are stored
-      if (images.length)
-        turn.files = images.map(({name}) => ({name}))
+      const annexes = hooks.take()
+      const files = [...annexes.page ? [{name: document.title, page: true}] : [], ...annexes.images]
+      if (files.length)
+        turn.files = files.map(({name, page}) => ({name, ...page && {page}})) // the pictures are not stored
       session.turns.push(turn)
       if (!session.title)
         session.title = text.replace(/\s+/g, ' ').slice(0, TITLE_MAX)
@@ -818,7 +819,7 @@ function createSessionView (session, hooks) {
         if (!stopped && queued)
           this.send(this.unqueue())
       }
-      const stop = hooks.stream()(session.turns, onEvent, onEnd, images)
+      const stop = hooks.stream()(session.turns, onEvent, onEnd, annexes)
       if (!ended) {
         abort = stop
         hooks.onState()
@@ -926,7 +927,7 @@ export class LLM {
   stream () {
     const model = this.models.selected()
     const backend = model.id === 'kapa' ? kapaStream : model.id === 'mock' ? mockStream : responsesStream
-    return (turns, onEvent, onEnd, images = []) => {
+    return (turns, onEvent, onEnd, {page, images}) => {
       const thread = turns.slice(0, -1).flatMap(t => t.events).findLast(e => e.type === 'thread')
       const history = thread?.model === model.id ? turns : turns.map(t => ({
         ...t, events: t.events.filter(e => e.type !== 'thread'),
@@ -935,7 +936,7 @@ export class LLM {
         onEvent(ev.type === 'thread' ? {...ev, model: model.id} : ev)
       }, onEnd, {
         thinking: this.effort, endpoint: model.endpoint, apiKey: this.models.apiKey(model.endpoint), model: model.name,
-        page: this.attachments.page() ? currentPage() : null, images,
+        page: page ? currentPage() : null, images,
         tools: [searchTool(this.parent.search)],
       })
     }
@@ -960,7 +961,7 @@ export class LLM {
           this.refresh()
         },
         stream: () => this.stream(),
-        images: () => this.attachments.take(),
+        take: () => this.attachments.take(),
       })
       this.views.set(session.id, view)
     }

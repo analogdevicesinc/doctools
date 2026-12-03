@@ -168,8 +168,10 @@ const dataUrl = file => new Promise((resolve, reject) => {
 })
 
 /* Past pictures are not kept, only their names. */
-const filesNote = files => files?.length ?
-  `\n\n(Attached earlier, no longer available: ${files.map(f => f.name).join(', ')})` : ''
+const filesNote = (files = []) => {
+  const names = files.filter(f => !f.page).map(f => f.name)
+  return names.length ? `\n\n(Attached earlier, no longer available: ${names.join(', ')})` : ''
+}
 
 const pageItem = page => ({
   type: 'message',
