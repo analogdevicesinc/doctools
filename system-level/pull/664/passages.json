@@ -1,0 +1,168 @@
+{
+  "text": [
+    "- DEMO ADI DataX: RF Data Offload to HPC Systems via PCIe\n  Modern signal intelligence, spectrum monitoring and AI-at-the-edge\n  applications need raw, wideband RF data inside the compute platform, not just\n  pre-processed results. Moving hundreds of megasamples per second from a\n  transceiver into ",
+    "> **Attention**\n>\n> Work-in-progress, not all content available at the\n> wiki\n> has been imported yet.\n\n\nSoftware, documentation and reference designs for Analog Devices\nproducts.\n\nThe System Level documentation provides developers using Analog Devices\nproducts with software and documentation, inclu",
+    "Reference Designs\n\nReference designs combining mixed signal hardware, software and\nalgorithms.\n\nProducts\n\nEvaluation boards, embedded processors and lab tools for hardware\ndevelopment.\n\nADC Platforms\n\nIntegrated evaluation and demonstration platforms for data converter\nsystems.\n\nApplication Software",
+    "Kuiper\n\nDebian-based Linux distribution with tools and drivers for evaluation\nhardware.\n\nKernel and devicetrees\n\nBuild guides for the Linux kernel and devicetrees across supported\nplatforms.\n\nLinux drivers\n\nLinux kernel drivers for connecting devices and accessing their\nfunctionality.\n\nSoftware\n\nLib",
+    "Tutorials & Workshops\n\nHands-on tutorials and workshops covering mixed signal basics and\nsystem design.\n\nUniversity Program\n\nLearning tools and practical courses for the next generation of design\nengineers.\n",
+    "Modern signal intelligence, spectrum monitoring and AI-at-the-edge\napplications need raw, wideband RF data inside the compute platform, not just\npre-processed results. Moving hundreds of megasamples per second from a\ntransceiver into GPU memory, reliably and with a standard software stack, is\nusuall",
+    "- HDL branch:   pcie_xdma_direct_streaming_pr\n  (project projects/adrv9009zu11eg/adrv2crr_fmc,\n  built with `PCIE=1`)\n- Linux branch: staging/main-pcie-axi\n- libiio:       Libiio (v0.25)\n",
+    "![](../../_images/demo_block_diagram.svg)\n\n*Figure 1 Data path of the demo*\n",
+    "An AD-JUPITER-EBZ software-defined radio transmits\ntwo signals at 2.4 GHz, cabled to the two receive inputs of chip A of the ADRV9009-ZU11EG:\n\n- **TX1A \u2192 RX1A**: a specially crafted waveform whose spectrum, seen in a\n  waterfall, *writes the words \u201cADI\u201d and \u201cDATAX\u201d*.\n- **TX2A \u2192 RX2A**: one of six mo",
+    "1. Direct RF-to-GPU data path over PCIe\n  PCIe Gen3 x8 endpoint in the FPGA (Xilinx XDMA in AXI bridge mode): the\n  ADI AXI DMAC writes the samples straight into host memory.\n  Sustained 100 % of 245.76 MSPS per channel (about 983 MB/s per channel,\n  up to 3.9 GB/s measured with four channels on the",
+    "|Component|Role|Quantity|Notes|\n|ADRV9009-ZU11EG RF-SOM|RF System-on-Module with two ADRV9009 wideband transceivers and a Zynq UltraScale+ MPSoC. Digitizes the RF signals and streams them over PCIe.|1|Mounted on the ADRV2CRR-FMC carrier.|\n|ADRV2CRR-FMC carrier board|Carrier for the RF-SOM; provides ",
+    "The ADRV9009-ZU11EG boots from its SD card a design with the PCIe endpoint:\n\n- HDL: check out the HDL branch and build the\n  **adrv9009zu11eg/adrv2crr_fmc** project with PCIe support:\n  ~/hdl/projects/adrv9009zu11eg/adrv2crr_fmc$\n  make PCIE=1\n- Linux on the SoM: the device tree\n  zynqmp-adrv9009-zu",
+    "The Jetson acts as PCIe root complex. The ADRV9009 and FPGA devices are not\non-board devices of the Jetson, so they are described by a **device-tree\noverlay** that is applied when the PCIe endpoint is bound to the\n`adi-pcie-of-overlay` driver.\n",
+    "The Jetson needs a kernel with the ADI PCIe and IIO drivers (AXI DMAC, AXI\nJESD204, ADXCVR, HMC7044, ADRV9009, `adi-pcie-of-overlay`) from the Linux\nbranch, together with NVIDIA\u2019s out-of-tree modules (GPU, display):\n|Platform|JetPack / Jetson Linux|Kernel|\n|Jetson AGX Xavier|JetPack 5 (L4T 35.x), Ub",
+    "The overlay source is\nzynqmp-adrv9009-zu11eg-revb-adrv2crr-fmc-revb-jesd204-fsm-pcie.dtso.\nCompile it with the kernel headers and copy it, together with the ADRV9009\n(Talise) firmware, to `/lib/firmware` on the Jetson:\n\n```bash\n~$ sudo cp adrv9009-pcie.dtbo /lib/firmware/\n~$ sudo cp TaliseTDDArmFirm",
+    "The `adi-pcie-of-overlay` driver has no PCI ID table, so after every boot of\nthe Jetson the ADRV9009-ZU11EG endpoint is bound to it by hand:\n\n1. Find the Xilinx PCIe endpoint (vendor ID `10ee`) with `lspci`.\n2. Load `adi-pcie-of-overlay`, passing the name of the overlay in\n  `/lib/firmware` as modul",
+    "- libiio and iiod **v0.25** (Ubuntu 24.04 ships it; on Ubuntu 20.04 build it\n  from source, the packaged 0.19 is too old for pylibiio).\n- NVIDIA JetPack (CUDA) and PyTorch with CUDA support for the Jetson.\n- Python libraries:\n  Library\n  Version tested\n  Used for\n  `torch` (PyTorch, CUDA build)\n  2.",
+    "The Jupiter is configured from a laptop with Scopy, over USB-C:\n\n- LO frequency 2400 MHz for TX1 and TX2 (same as the ADRV9009 LO), sample\n  rate 15.36 MSPS (default profile).\n- TX1 and TX2 attenuation -40 dB.\n- DAC plugin, buffer mode, buffer size at least the length of the file\n  (about 4 M sample",
+    "The demo application runs on the Jetson as two processes, so the GUI never\nslows down the data acquisition:\n\n- **Worker process**: one thread refills the IIO buffer (220\n  samples per channel and block, about 4.27 ms of data at 245.76 MSPS) into a\n  pool of pinned host buffers; a second thread copie",
+    "GPU processing of **every** block:\n\n1. int16 I/Q to complex, Hann window, batched FFT (cuFFT through PyTorch).\n2. Selection of the displayed span (zoom), max-pooled to the screen width.\n3. Power in dBFS, persistence histogram and waterfall lines.\n4. Peak level (max-hold) and a counter for clipped bl",
+    "- **Classes**: BPSK, QPSK, 16QAM, GMSK, FM, AM and \u201cno signal\u201d.\n- **Signals**: 15.36 MSPS, 1.92 Msym/s (8 samples per symbol),\n  root-raised-cosine filter (roll-off 0.35), placed at -3 MHz from the LO.\n- **Pre-processing** on the GPU: shift to baseband, FFT brick-wall filter of\n  \u00b11.5 MHz, decimatio",
+    "|Measurement|Jetson AGX Xavier|Jetson AGX Orin|\n|PCIe link|(to confirm)|Gen3 x8 (8 GT/s)|\n|RX throughput, 1 channel (245.76 MSPS, int16 IQ)|983 MB/s, 100 %|983 MB/s, 100 %|\n|Maximum measured throughput (4 channels)|3.9 GB/s|not measured|\n|Demo application (2 channels, spectrum + CNN)|98-100 % of RX1",
+    "![](https://media.githubusercontent.com/media/analogdevicesinc/system-level/adrv9009zu11eg_pcie_demo/docs/learning/demo_adi_datax_rf_data_offload_to_hpc_systems_via_pcie/media/demo_app.jpeg)\n\n*Figure 4 The demo running on the Jetson AGX Xavier: GPU spectrum analyzer with the\n\u201cADI\u201d / \u201cDATAX\u201d waterfal"
+  ],
+  "url": [
+    "learning",
+    "",
+    "#apps-solutions",
+    "#firmware-software",
+    "#learning",
+    "learning/demo_adi_datax_rf_data_offload_to_hpc_systems_via_pcie",
+    "learning/demo_adi_datax_rf_data_offload_to_hpc_systems_via_pcie#resources",
+    "learning/demo_adi_datax_rf_data_offload_to_hpc_systems_via_pcie#block-diagram",
+    "learning/demo_adi_datax_rf_data_offload_to_hpc_systems_via_pcie#demo-description",
+    "learning/demo_adi_datax_rf_data_offload_to_hpc_systems_via_pcie#system-capabilities",
+    "learning/demo_adi_datax_rf_data_offload_to_hpc_systems_via_pcie#required-hardware",
+    "learning/demo_adi_datax_rf_data_offload_to_hpc_systems_via_pcie#adrv9009-zu11eg-configuration",
+    "learning/demo_adi_datax_rf_data_offload_to_hpc_systems_via_pcie#jetson-configuration",
+    "learning/demo_adi_datax_rf_data_offload_to_hpc_systems_via_pcie#kernel",
+    "learning/demo_adi_datax_rf_data_offload_to_hpc_systems_via_pcie#device-tree-overlay-and-firmware",
+    "learning/demo_adi_datax_rf_data_offload_to_hpc_systems_via_pcie#loading-the-adrv9009",
+    "learning/demo_adi_datax_rf_data_offload_to_hpc_systems_via_pcie#software-packages",
+    "learning/demo_adi_datax_rf_data_offload_to_hpc_systems_via_pcie#jupiter-sdr-configuration",
+    "learning/demo_adi_datax_rf_data_offload_to_hpc_systems_via_pcie#acquisition",
+    "learning/demo_adi_datax_rf_data_offload_to_hpc_systems_via_pcie#spectrum-analyzer-rx1a",
+    "learning/demo_adi_datax_rf_data_offload_to_hpc_systems_via_pcie#modulation-classifier-rx2a",
+    "learning/demo_adi_datax_rf_data_offload_to_hpc_systems_via_pcie#measured-performance",
+    "learning/demo_adi_datax_rf_data_offload_to_hpc_systems_via_pcie#demo-in-action"
+  ],
+  "hierarchy": [
+    [
+      "Learning! Tutorials, Workshops, Etc"
+    ],
+    [
+      "System Level Documentation"
+    ],
+    [
+      "System Level Documentation",
+      "Apps & Solutions"
+    ],
+    [
+      "System Level Documentation",
+      "Firmware & Software"
+    ],
+    [
+      "System Level Documentation",
+      "Learning"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "DEMO ADI DataX: RF Data Offload to HPC Systems via PCIe"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "DEMO ADI DataX: RF Data Offload to HPC Systems via PCIe",
+      "Resources"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "DEMO ADI DataX: RF Data Offload to HPC Systems via PCIe",
+      "Block diagram"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "DEMO ADI DataX: RF Data Offload to HPC Systems via PCIe",
+      "Demo description"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "DEMO ADI DataX: RF Data Offload to HPC Systems via PCIe",
+      "System Capabilities"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "DEMO ADI DataX: RF Data Offload to HPC Systems via PCIe",
+      "Required Hardware"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "DEMO ADI DataX: RF Data Offload to HPC Systems via PCIe",
+      "ADRV9009-ZU11EG Configuration"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "DEMO ADI DataX: RF Data Offload to HPC Systems via PCIe",
+      "Jetson Configuration"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "DEMO ADI DataX: RF Data Offload to HPC Systems via PCIe",
+      "Jetson Configuration",
+      "Kernel"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "DEMO ADI DataX: RF Data Offload to HPC Systems via PCIe",
+      "Jetson Configuration",
+      "Device-tree overlay and firmware"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "DEMO ADI DataX: RF Data Offload to HPC Systems via PCIe",
+      "Jetson Configuration",
+      "Loading the ADRV9009"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "DEMO ADI DataX: RF Data Offload to HPC Systems via PCIe",
+      "Jetson Configuration",
+      "Software packages"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "DEMO ADI DataX: RF Data Offload to HPC Systems via PCIe",
+      "Jupiter SDR Configuration"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "DEMO ADI DataX: RF Data Offload to HPC Systems via PCIe",
+      "How the Demo Works",
+      "Acquisition"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "DEMO ADI DataX: RF Data Offload to HPC Systems via PCIe",
+      "How the Demo Works",
+      "Spectrum analyzer (RX1A)"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "DEMO ADI DataX: RF Data Offload to HPC Systems via PCIe",
+      "How the Demo Works",
+      "Modulation classifier (RX2A)"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "DEMO ADI DataX: RF Data Offload to HPC Systems via PCIe",
+      "Measured Performance"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "DEMO ADI DataX: RF Data Offload to HPC Systems via PCIe",
+      "Demo in Action"
+    ]
+  ]
+}
