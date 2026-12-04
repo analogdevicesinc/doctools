@@ -27,6 +27,7 @@ dft_url = {
     'adi': 'https://www.analog.com',
     'xilinx': 'https://www.xilinx.com',
     'intel': 'https://www.intel.com',
+    'altera': 'https://www.altera.com',
     'digilent': 'https://digilent.com',
 }
 
@@ -48,7 +49,7 @@ git_repos = {
     'highspeedconvertertoolbox': ['HighSpeedConverterToolbox', "High Speed Converter Toolbox"],
     'transceivertoolbox':        ['TransceiverToolbox',        "Transceiver Toolbox"]
 }
-vendors = ['xilinx', 'intel', 'mw', 'digilent']
+vendors = ['xilinx', 'intel', 'altera', 'mw', 'digilent']
 suppliers = ['digikey', 'mouser', 'arrow']
 
 
