@@ -1,0 +1,1851 @@
+{
+  "text": [
+    "The AD-R1M and its variants require first- and third-party software to run on multiple layers to ultimately support a ROS 2 app:\n\n- **Linux system and kernel**\n- **Docker containers**\n- **ROS 2 application layer**\n\n\nThis is an explanatory overview for each of these layers, what purpose they serve, w",
+    "The AD-R1M runs ADI Kuiper Linux, a Debian-based\ndistribution with built-in support for a large number of Analog Devices products.\n\nThe AD-R1M linux system layer provides:\n\n- User utilities through the `ad-r1m` command\n- systemd units for robot bringup after boot\n- Udev rules\n- Default robot configu",
+    "Automatic robot software startup is defined by the systemd unit `ad-r1m.target`. Other units relate to it, and they can be split in two categories:\n\n1. Units for setting up peripherals. In systemd terms, these are all `PartOf`, `WantedBy` and `Before` `ad-r1m.target`. That makes it so that all must ",
+    "Runtime configurations are managed as docker compose folders, which by default contain:\n\n- `ad-r1m.env` \u2013 Environment variables\n- `compose.yaml` \u2013 Docker compose file describing which containers to start up\n- `ros_data/` \u2013 Directory with data to pass to containers and persist across runs: logs, conf",
+    "Because ROS is \u201cpicky\u201d about its environment, we use Docker containers for environment isolation.\n\nIn the default configuration, all robot nodes are brought up in a single container with `ros2 launch ad_r1m_robot bringup.launch.py`. Other containers may start up RMW servers (e.g. Zenoh daemon, DDS d",
+    "This tutorial covers how to create, edit, and manage multiple runtime configuration folders for the AD-R1M.\n\nRight after installation, the AD-R1M software only starts up a basic teleoperation application, with no advanced functions active, such as mapping, navigation, etc. **Runtime configuration fo",
+    "As an illustrative example, we will create a runtime configuration that uses **keyboard teleoperation** instead of the default **hardware remote control teleoperation**.\n\nYou need to be connected to the robot for all of the following steps.\n\nTo get started, create the config folder from the default:",
+    "`compose.yaml` is a standard docker compose file describing what containers to start.\n\nThe default file contains three services: `zenoh_router`, `robot`, and `teleop_crsf`.\nWe will remove `teleop_crsf` and replace it with a service running the `teleop_twist_keyboard` node.\n\nEdit `compose.yaml` and m",
+    "With everything set up, use `docker compose` to start this configuration. Enter the configuration folder and run:\n\n```bash\n~$ cd keyboard-teleop-config\n~/keyboard-teleop-config$ docker compose --env-file ad-r1m.env up -d\n```\n\n\nFor this example, because the keyboard teleop node requires interaction i",
+    "Now that we have a working configuration, we can also point the startup service to launch this one instead of the default using `ad-r1m enable`. Keep in mind that this requires elevated privileges because we\u2019re editing a system service:\n\n```bash\n~$ ad-r1m enable keyboard-teleop-config\n```\n\n\nAt the n",
+    "Very commonly, you will need to provide parameters to custom nodes, or other kinds of data files (e.g. maps). For this, we just place any files we want to pass to the container in the `ros_data` folder, and they will appear in `/ros_data` inside the container.\n\nAs an example, let\u2019s create a file tha",
+    "ROS 2 logs will be present both in the docker container logs, as well as stored in the `ros_data/log/` folder.\n",
+    "You can download a complete robot assembly STEP model: `/res/ad_r1m_assembly.step`.\n",
+    "|Ref|Qty|P/N|Description|\n|3D1|4|N/A|16 mm caster raiser|\n|3D2|2|N/A|Motor mounts|\n|3D3|2|N/A|3D printed camera mount brackets|\n|3D4|1|N/A|3D printed camera housing|\n|3D5|2|N/A|Wheel assembly|\n|3D6|1|N/A|Electronics sub-assemblies mounting plate|\n|3D7|1|N/A|3D Printed Front Panel|\n|ADI1|2|QSH5718-51",
+    "|Item|Description|\n|Tape measure|For measuring frame dimensions and diagonals|\n|Allen Key set|For tightening hex screws|\n|Pliers|For general assembly|\n|Crimping tools|For wire harness assembly|\n",
+    "Assemble the frame using the aluminum profiles and the angle brackets.\n\nMake sure it results in a rectangular shape by measuring the diagonals.\n\nUse 2 angle brackets to connect two K2040 profiles.\n\nPlace 4 \u201cM2\u201d holders 30mm away from the interior of the profile and 2 in the middle of the 530mm profi",
+    "Place the wheels using the 3D printed 15mm caster raiser \u201c3D1\u201d.\n|Ref|Qty|P/N|Description|\n|M8|4|JDPE-0501-1001|casters|\n|3D1|4|N/A|16 mm caster raiser|\n|M7|8|FA-096215|M5 profile nut|\n|M9|8|B5X25/BN3|M5 25mm screw|\n|M10|8|B5/BN715|5mm washer|\n",
+    "Install the motor mounts \u201c3D2\u201d. The motor mounts need to be placed in the center\nof the 530mm longitudinal profiles.\n|Ref|Qty|P/N|Description|\n|3D2|2|N/A|Motor mounts|\n|M7|8|FA-096215|M5 profile nut|\n|M11|8|B5X10/BN3|M5 10mm screw|\n",
+    "|Ref|Qty|P/N|Description|\n|M20|8|B5X16/BN3|M5 x 16 screw|\n|M12|8|B5/BN161|M5 nut lock|\n|ADI1|2|QSH5718-51-28-101-10K|NEMA 23 stepper motor 55Ncm, 2.8A|\n\n\nInstall the motors.\n",
+    "Install camera mounts 116.5 mm from the side 135.5 from camera.\n\nCamera mounts and camera housing are 3D printed.\n|Ref|Qty|P/N|Description|\n|M13|2|B4X8/BN3|M4 x 8 HEX|\n|M14|2|B4/BN1074|M4 Washer|\n|3D3|2|NA|3D printed camera mount brackets|\n|3D4|1|NA|3D printed camera housing|\n|ADI2|1|EVAL-ADTF3175|T",
+    "Install the wheel assembly on the motor\n|Ref|Qty|P/N|Description|\n|3D5|2|N/A|Wheel assembly|\n",
+    "Place board spacers.\n|Ref|Qty|P/N|Description|\n|3D6|1|N/A|Electronics sub-assemblies mounting plate|\n|M15|8|M3X15/DR213|Standoff TFF|\n|M16|4|M3X20/DR113|Standoff TFM|\n|M17|4|M3X25/DR213|Standoff TFF|\n|M18|16|M3X5/D7985|Screw|\n",
+    "Place PCB sub-assemblies.\n\nThe BMS board goes above the battery holder on 4 M3X25 standoffs.\n|Ref|Qty|P/N|Description|\n|M19|16|B3X5/BN610|HEX Screw|\n|M17|4|M3X25/DR213|Standoff TFF|\n|ADI3|1|ADRD3161|Motor Control PCB|\n|ADI4|1|ADRD5161|BMS|\n|ADI5|1|ADRD4161|Compute Carrier|\n|ADI6|1|N/A|Battery Holder",
+    "|Ref|Qty|P/N|Description|\n|E2|1|IND16-12B-C|Status LED|\n|E3|1|82-4151.1000|SPDT Button|\n|E4|1|82-4151.1123|SPDT Button|\n|3D7|1|N/A|3D Printed Front Panel|\n",
+    "Main wiring diagram:\n\nWiring steps:\n\nWire assemblies:\n",
+    "Twisted pair + GND with Molex Micro-Fit 3.0 **43025-0400** connectors on\nboth sides.\n",
+    "Wire assembly with Molex Micro-Fit 3.0 **43025-0800** connector on the\nmotor control board side. For more details check ADRD3161 documentation.\n",
+    "Wire assembly, 4 wires with JST **XHP-4** connectors on both sides.\n",
+    "- 2.5mm wires with bootlace ferrule.\n- 450 mm length from the BMS to the motor control board, 2 pairs.\n",
+    "Once you have the hardware assembled, the next step is setting up the OS on the Raspberry Pi. You may choose among the following installation variants:\n\n1. Use a pre-made SD card image\n2. Install on top of Kuiper Linux\n",
+    "> **Warning**\n>\n> We only provide SD card images for major releases. Since the AD-R1M is currently in pre-release state, **there are no SD card images.**\n",
+    "For this setup variant, you will first install Kuiper Linux on the Pi, configure the OS, then add the AD-R1M system package.\n",
+    "Download the latest Kuiper Linux release SD card image for arm64 from the ADI Kuiper Linux release page.\n\nWrite the image to an SD card (suggested software: Raspberry Pi Imager, Balena Etcher, *Kuiper Imager (coming soon)*).\n\nLoad the SD card into the AD-R1M\u2019s Raspberry Pi and power the robot on.\n\nW",
+    "The default hostname in ADI Kuiper Linux is `analog`. Choose an appropriate hostname and edit the `/etc/hosts` and `/etc/hostname` files to replace `analog` with your chosen hostname:\n\n```bash\n~$ sudo nano /etc/hosts\n... replace \"analog\" with your hostname\n~$ sudo nano /etc/hostname\n... replace \"ana",
+    "To connect the Raspberry Pi to your Wi-Fi network, use the graphical interface or run:\n\n```bash\n~$ sudo nmtui\n```\n",
+    "With networking set up, install the `ad-r1m-system-rpi5` package to set everything else up:\n\n```bash\n~$ sudo apt-get update\n~$ sudo apt-get install ad-r1m-system-rpi5\n```\n\n\nThis will install the latest released version. After this command finishes, restart the Raspberry Pi:\n\n```bash\n~$ sudo reboot\n`",
+    "To get the latest system-level updates, just use the usual apt-get upgrade combo:\n\n```bash\n~$ sudo apt-get update\n~$ sudo apt-get upgrade\n```\n",
+    "Up to this point, the NVIDIA Docker container has been configured with all required dependencies for running Isaac ROS Visual SLAM with a Intel\u00ae RealSense\u2122 camera. To enable full integration of Isaac ROS Visual SLAM on the AD-R1M platform, a few additional configuration steps are necessary.\n\nThe fol",
+    "The AGX Orin and the AD-R1M Raspberry Pi communicate using Zenoh as the ROS 2\nmiddleware. Connectivity can be established either wirelessly (if both the RPi and\nJetson are on the same WLAN) or via a direct Ethernet cable for a more reliable,\nlow-latency link.\n\n**Wireless (WLAN)**\n\nIf both devices ar",
+    "Check the locale settings:\n\n```bash\nlocale\n```\n\n\nSet the UTF-8 locale:\n\n```bash\nsudo apt update\nsudo apt install locales\nsudo locale-gen en_US en_US.UTF-8\nsudo update-locale LC_ALL=en_US.UTF-8 LANG=en_US.UTF-8\nexport LANG=en_US.UTF-8\n```\n",
+    "```bash\nsudo add-apt-repository universe\n```\n",
+    "```bash\nwget -qO - https://isaac.download.nvidia.com/isaac-ros/repos.key | sudo apt-key add -\ngrep -qxF \"deb https://isaac.download.nvidia.com/isaac-ros/release-3 $(lsb_release -cs) release-3.0\" /etc/apt/sources.list || \\\necho \"deb https://isaac.download.nvidia.com/isaac-ros/release-3 $(lsb_release ",
+    "```bash\nsudo apt update\nsudo apt install ros-humble-desktop-full\nsudo apt install ros-dev-tools\n\nsudo apt install ros-humble-urdf-launch\nsudo apt install ros-humble-ackermann-msgs\nsudo apt install ros-humble-moveit\nsudo apt install ros-humble-moveit-resources\nsudo apt install ros-humble-controller-m",
+    "If the steps given in these sections are run multiple times, it may happen to have at the end of  /etc/apt/sources.list  the next two lines\n\n```bash\ndeb https://isaac.download.nvidia.com/isaac-ros/release-3 jammy universe release-3.0\ndeb https://isaac.download.nvidia.com/isaac-ros/release-3 jammy re",
+    "Verify that nvidia-container-toolkit has been installed:\n\n```bash\nnvidia-container-toolkit -version\n```\n\n\nIt should display:\n\n```bash\nNVIDIA Container Runtime Hook version 1.16.2\ncommit: a5a5833c14a15fd9c86bcece85d5ec6621b65652\n```\n\n\nConfigure Docker to use NVIDIA container runtime:\n\n```bash\nsudo nv",
+    "```bash\nsudo apt-get install git-lfs\ngit lfs install --skip-repo\n```\n",
+    "```bash\nmkdir -p  ~/workspaces/isaac_ros-dev/src\necho \"export ISAAC_ROS_WS=${HOME}/workspaces/isaac_ros-dev/\" >> ~/.bashrc\nsource ~/.bashrc\n```\n",
+    "```bash\ncd $ISAAC_ROS_WS\ngit clone https://github.com/isaac-sim/IsaacSim-ros_workspaces.git\n```\n\n\nWe need only Humble from this list, so remove any other before setting up ROS dependencies and building colcon.\n\n```bash\ncd IsaacSim-ros_workspaces\nrm -r jazzy_ws\ncd ..\n```\n\n\nInstall required packages:\n",
+    "```bash\nsource /opt/ros/humble/setup.bash\ncd $ISAAC_ROS_WS\ncd IsaacSim-ros_workspaces/humble_ws\ncolcon build\n```\n",
+    "> **Warning**\n>\n> It is recommended to use **colcon clean** command to clean workspace/packages. Manually deleting generated ROS folders - such as builds, installs, and logs - may break dependencies!\n> colcon clean workspace\n> colcon clean packages\n",
+    "This section covers integration of the AD-R1M robot with NVIDIA Jetson AGX Orin\nand Isaac\u2122 ROS Visual SLAM for advanced localization and mapping capabilities.\n",
+    "The NVIDIA Jetson AGX Orin integration extends the AD-R1M platform with GPU-accelerated\nvisual SLAM capabilities using Isaac ROS Visual SLAM. This enables:\n\n- Real-time visual-inertial odometry\n- GPU-accelerated point cloud processing\n- Enhanced localization accuracy\n- Integration with Nav2 navigati",
+    "- NVIDIA\u00ae Jetson\u2122 AGX Orin Developer Kit\n- NVIDIA\u00ae JetPack\u2122 6.2.1 or later\n- Intel\u00ae RealSense\u2122 D455 Camera\n- AD-R1M Robot Platform\n",
+    "Follow the setup guides in order:\n\n- 1) Linux installation on NVIDIA\u00ae Jetson\u2122 AGX Orin\n- 2) Setup required packages on NVIDIA\u00ae Jetson\u2122 AGX Orin\n- 3) Setup NVIDIA\u00ae Isaac\u2122 ROS on AGX Orin\n- 4) Setup NVIDIA\u00ae Isaac\u2122 ROS Visual SLAM\n- 5) NVIDIA\u00ae Isaac\u2122 ROS Visual SLAM and Intel\u00ae RealSense\u2122 setup and usag",
+    "To perform autonomous navigation, you can either build a 2D occupancy grid using the ToF camera mounted on the robot, or use the **ad_r1m_pointcloud_to_occupancygrid** package to convert the 3D pointcloud generated by NVIDIA\u00ae Isaac\u2122 ROS Visual SLAM into a 2D occupancy grid required by NAV2.\n\nTo conv",
+    "Once the occupancy grid has been built, save it using the Nav2 map saver. The `-t` flag specifies the topic to subscribe to, and `save_map_timeout` sets how long to wait for a map message:\n\n```bash\nros2 run nav2_map_server map_saver_cli -f /ros_data/cuvslam_map_grid -t intensity_grid --ros-args -p s",
+    "The `.pgm` file generated from visual SLAM landmarks is rotated by approximately 180 degrees. Before using the map with Nav2, rotate the image:\n\n```bash\nconvert /ros_data/cuvslam_map_grid.pgm -rotate 180 /ros_data/cuvslam_map_grid.pgm\n```\n\n\nThe map `.yaml` file may also need adjustments. Because Isa",
+    "The `intensity_factor` parameter is critical when building occupancy grids from Isaac ROS Visual SLAM landmarks. A lower value (e.g. 0.3) prevents the sparse pointcloud from saturating the grid with noisy points, while a higher value (e.g. 1.0) is more appropriate for dense LiDAR data.\n\n```python\n{'",
+    "> **Warning**\n>\n> This documentation page is not up to date to the latest robot software. The robot architecture is largely the same, but specific names of ROS nodes, packages, user-facing scripts may have changed.\n\n\nConfigure **robot_localization** to use Isaac ROS Visual SLAM odometry feedback.\n\nO",
+    "Connect the camera to any USB-A connector on the AGX Orin (USB-A 3.2 are recommended).\n",
+    "**Check how the camera is detected**\n\nList only the USB devices with VID **0x8086** (Intel).\n\n```bash\nlsusb -d 8086:\n```\n\n\nThe output should be similar to:\n\n```bash\nBus 002 Device 005: ID 8086:0b3a Intel Corp. Intel(R) RealSense(TM) Depth Camera 435i\n```\n\n\nwhere **0x0B3A** is the PID of RealSense D4",
+    "**This section describes the required steps for having a bootable device, with latest L4T and required toolkits. The Jetson AGX Orin DevKit supports the following three types of mass storage:**\n:   NVMe (fastest access)\n:   onboard 64GB eMMC\n:   uSDHC (slowest access)\n\n\n\nThe following steps imply th",
+    "Table below contains the requirements for the notebook or desktop computer.\n|Component|Version|Remarks|\n|OS|Ubuntu 22.04 LTS|X86_64|\n|NVIDIA SDK Manager|> 2.3.0|Should Support NVIDIA\u00ae JetPack\u2122 6.2.1|\n",
+    "- Remove the power supply and disconnect all cables from the device.\n- If a uSDHC is inserted, it can be now removed.\n- Carefully install the NVMe where L4T should be installed.  All content from this mass storage will be deleted.\n- Install a USB-C to USB-C cable between the connector near the 40-pi",
+    "****On** **NVIDIA** **Jetson** **AGX Orin:****\n:   start the device in Forced Recovery mode\n\n****On the Linux host:****\n:   Launch NVIDIA SDK Manager\n:   based on what devices are detected in forced recovery mode, the following list is displayed:\n:   select **Jetson** **AGX Orin [64GB developer kit ",
+    "Rebot the device from terminal:\n\n```bash\nsudo reboot\n```\n\n\n**Jetson L4T and bootloader version**\n\n> **Tip**\n>\n> Depending on the existing bootloader version, an update may take place and a progress bar will be visible for several seconds.\n\n\nThe Jetson L4T version (36.4.4) and the timestamp (2025-06-",
+    "> **Warning**\n>\n> This step is required only if camera is of Intel\u00ae RealSense\u2122 type.\n> It should not be run for other types of cameras.\n\n\n```bash\ncd $ISAAC_ROS_WS/src\ngit clone -b release-3.2 https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_common.git isaac_ros_common\n```\n\n\nConfigure the container to i",
+    "```bash\nsudo apt install curl jq tar\n```\n\n\nDownload the asset from NGC\n\n```bash\nNGC_ORG=\"nvidia\"\nNGC_TEAM=\"isaac\"\nPACKAGE_NAME=\"isaac_ros_visual_slam\"\nNGC_RESOURCE=\"isaac_ros_visual_slam_assets\"\nNGC_FILENAME=\"quickstart.tar.gz\"\nMAJOR_VERSION=3\nMINOR_VERSION=2\nVERSION_REQ_URL=\"https://catalog.ngc.nvi",
+    "**Check the CDI (Container Device Interface)**\n\nList the content of CDI:\n\n```bash\nsudo nvidia-ctk cdi list\n```\n\n\n> **Important**\n>\n> If the output looks like:\n> INFO[0000] Found 2 CDI devices\n> nvidia.com/gpu=0\n> nvidia.com/gpu=all\n> **OR**\n> INFO[0000] Found 4 CDI devices\n> nvidia.com/gpu=0\n> nvidi",
+    "Connect a DC power jack with a 5.5 mm outer diameter and 2.5 mm inner diameter (male connector) to the AD-R1M external power supply, and the ethernet cable to the port in front of the robot. Ensure that the center pin is wired with positive polarity:\n\n![Barrel connection to robot battery](../../_ima",
+    "This section deals with prerequisites for accessing and building applications on target.\n\n```bash\nsudo apt update\nsudo apt install apt-utils\nsudo apt install ssh putty\nsudo apt install git-gui cmake-gui kdiff3\nsudo apt install curl gnupg software-properties-common wget\nsudo apt install v4l-utils qv4",
+    "This simulation also includes a Intel\u00ae RealSense\u2122 D435i gazebo plugin which is mounted in front of the AD-R1M platform.\n\n**Running gazebo simulation**\n\n```bash\nros2 launch ad_r1m_cuvslam robot_realsense_sim.launch.py local_models_path:=<path_to_your_models> world_name=<your_world_name.world>\n```\n\n\nT",
+    "Table of Contents\n\n- Mapping with SLAM Toolbox\n  Starting the Mapping Session\n  Mapping Process\n  Saving the Map\n  SLAM Configuration\n\n  - Starting the Mapping Session\n  - Mapping Process\n  - Saving the Map\n  - SLAM Configuration\n- Localization\n  Starting Localization\n  Setting Initial Pose (AMCL on",
+    "Create a map of your environment using SLAM Toolbox for real-time mapping.\n",
+    "On the robot (via SSH), generate the SLAM configuration and start the services:\n\n```bash\nad-r1m mkconfig slam\ncd slam\n\n# Check if base services are running\ndocker ps\n\n# If not running, start base services (robot, tof, teleop, zenoh)\ndocker compose --env-file ad-r1m.env up -d\n\n# Start the SLAM node f",
+    "1. **Start RViz** on your host computer (see AD-R1M ROS 2 Getting Started):\n  cd pixiws\n  pixi run rviz2\n2. **Change the Fixed Frame** in RViz to `map`\n3. **Drive the robot around** using one of these methods:\n  **Remote Control**: Arm the robot using the killswitch on the RC handset (switch SA to \u201c",
+    "After mapping is complete, save the map:\n\n```bash\ndocker compose --env-file ad-r1m.env run save_map\n```\n\n\nThis creates two files in `ros_data/maps/` with a timestamped filename (e.g., `map_2024-01-15T10:30:00+00:00`):\n\n- `map_<timestamp>.png` - Grayscale image (white=free, black=occupied, gray=unkno",
+    "SLAM Toolbox parameters: `/ros_data/mapper_params_online_async.yaml`\n\nKey parameters:\n\n```yaml\nslam_toolbox:\n  ros__parameters:\n    resolution: 0.05            # Map resolution (meters/pixel)\n    max_laser_range: 5.0        # Maximum laser range to use\n    minimum_travel_distance: 0.3  # Min distanc",
+    "The robot supports two localization modes: AMCL (using a saved map) or blind/dead-reckoning (no map required).\n",
+    "On the robot (via SSH), generate the navigation configuration and start the services:\n\n```bash\nad-r1m mkconfig nav\ncd nav\n\n# Check if base services are running\ndocker ps\n\n# If not running, start base services\ndocker compose --env-file ad-r1m.env up -d\n```\n\n\nChoose one of the localization modes:\n\n**O",
+    "When using AMCL localization, set the robot\u2019s initial pose in RViz:\n\n1. Click **2D Pose Estimate** in the toolbar\n2. Click on the map where the robot is located\n3. Drag to set the orientation (direction robot is facing)\n\n\n![](../_images/locate.gif)\n\n*Setting initial pose for AMCL localization*\n\n\nThe",
+    "- Publishes: `/amcl_pose` (geometry_msgs/PoseWithCovarianceStamped)\n- Publishes: TF transform (`map` \u2192 `odom`)\n- Subscribes: `/scan` (laser scan)\n- Subscribes: `/odom` (odometry)\n",
+    "Use the Nav2 navigation stack for autonomous point-to-point navigation.\n",
+    "Navigation requires localization to be running. Start localization first (see above), then add the navigation service:\n\n```bash\n# Start Nav2 navigation (requires localization to be running)\ndocker compose --env-file ad-r1m.env up -d nav\n```\n",
+    "In RViz:\n\n1. Click **2D Nav Goal** in the toolbar\n2. Click on the desired destination on the map\n3. Drag to set the goal orientation\n4. The robot will plan a path and navigate autonomously\n\n\n![Navigation View](../_images/nav_view.png)\n\n*RViz navigation view showing global path and costmaps*\n\n\n![](..",
+    "- Subscribes: `/goal_pose` (geometry_msgs/PoseStamped)\n- Publishes: `/cmd_vel_nav` (velocity commands to twist_mux)\n- Publishes: `/plan` (global path)\n- Publishes: `/local_costmap/costmap`, `/global_costmap/costmap`\n",
+    "Navigation parameters: `/ros_data/navigation_params.yaml`\n\nKey parameters:\n\n```yaml\ncontroller_server:\n  ros__parameters:\n    controller_frequency: 20.0\n    FollowPath:\n      max_vel_x: 0.5          # Maximum forward velocity\n      max_vel_theta: 1.0      # Maximum angular velocity\n      xy_goal_tol",
+    "Core sensor and control topics used by the AD-R1M:\n\n**Sensor Data**\n\n- `/scan` - 2D laser scan (from ToF depth-to-laserscan)\n- `/cam1/depth_image` - Raw depth image from ToF camera\n- `/imu` - IMU data (angular velocities, linear accelerations)\n\n\n**Odometry and Localization**\n\n- `/diff_drive_controll",
+    "For multi-waypoint missions, use the waypoint follower action.\n",
+    "```python\nfrom nav2_simple_commander.robot_navigator import BasicNavigator\nfrom geometry_msgs.msg import PoseStamped\n\nnavigator = BasicNavigator()\n\n# Define waypoints\nwaypoints = []\n\nwaypoint1 = PoseStamped()\nwaypoint1.header.frame_id = 'map'\nwaypoint1.pose.position.x = 1.0\nwaypoint1.pose.position.y",
+    "Send a single goal via command line:\n\n```bash\nros2 action send_goal /navigate_to_pose nav2_msgs/action/NavigateToPose \\\n  \"{pose: {header: {frame_id: 'map'}, pose: {position: {x: 1.0, y: 0.0, z: 0.0}, orientation: {w: 1.0}}}}\"\n```\n",
+    "Create custom Nav2 action plugins for specialized behaviors.\n",
+    "```cpp\n#include \"nav2_behavior_tree/bt_action_node.hpp\"\n\nclass MyCustomAction : public nav2_behavior_tree::BtActionNode<my_msgs::action::MyAction>\n{\npublic:\n  MyCustomAction(\n    const std::string & xml_tag_name,\n    const std::string & action_name,\n    const BT::NodeConfiguration & conf)\n  : BtActi",
+    "The AD-R1M includes a lift mechanism controlled via ROS2 services:\n\n```python\nimport rclpy\nfrom rclpy.node import Node\nfrom adrd_demo_ros2.srv import LiftGPIO\n\nclass LiftController(Node):\n    def __init__(self):\n        super().__init__('lift_controller')\n        self.client = self.create_client(Lif",
+    "For multi-robot scenarios, use namespaces to separate robot topics and frames.\n",
+    "Each robot should have a unique namespace configured. See Manage AD-R1M runtime configurations for details on setting up robot namespaces.\n",
+    "Configure the Zenoh connection to each robot by updating the `ZENOH_CONFIG_OVERRIDE` environment variable with the appropriate robot hostname.\n\nEach robot\u2019s topics will be prefixed with its namespace (e.g., `/ad_r1m_0/cmd_vel`, `/ad_r1m_1/cmd_vel`).\n",
+    "To stop all services in the current configuration:\n\n```bash\ndocker compose --env-file ad-r1m.env down\n```\n\n\nTo stop specific services:\n\n```bash\ndocker compose --env-file ad-r1m.env stop nav localization_amcl\n```\n\n\nTo stop all running Docker containers (regardless of compose project):\n\n```bash\ndocker",
+    "This document provides an overview of the AD-R1M\u2019s components, capabilities, and design parameters.\n",
+    "The base AD-R1M variant consists of:\n\n- 1x Raspberry Pi 5 \u2013 **main compute**\n- 1x ADRD4161-01Z robotics connectivity carrier for rpi, providing connectivity options for: ADIS IMUs, CAN bus, GPIOs\n- 1x ADIS16470 IMU\n- 1x EVAL-ADTF3175 ToF camera\n- 1x ADRD5161-01Z BMS module, on a LiPo 3S2P battery pa",
+    "The AD-R1M supports connecting extra hardware for enhanced function, via:\n\n- Wired 1Gbps Ethernet \u2013 for other compute platforms with network\n- 1x USB 3.0, 2x USB 2.0 ports available on the Pi\n- GPIOs, broken out on the carrier board\n\n\nWe provide reference designs for the following add-on hardware co",
+    "The **Raspberry Pi 5 main compute** platform powering the robot runs a software stack composed of:\n\n- ADI Kuiper Linux, ADI\u2019s Debian-based distribution\n- Docker\n- ROS 2 Humble\n\n\nThe default robot runtime has ROS 2 functionalities for:\n\n- Motion control\n- Full robot sensing: motor feedback, IMU, came",
+    "|Parameter|Value|Notes|\n|Construction|T-slot Aluminium extrusion, metric 20-series||\n|Dimensions (L x W x H)|585 x 360 x 150 mm|Chassis only, without payload|\n|Weight|~ 10 kg|Base configuration, battery included|\n|Payload capacity|N/A|Not rated for payload carrying. Capacity heavily influenced by dr",
+    "|Parameter|Value|Notes|\n|Kinematics|Differential drive|2 driven wheels on left-right axis through geometric center|\n|Drive wheel diameter|100 mm|Not including wear, dynamic deformation|\n|Drive wheel width|25 mm|Not including wear, dynamic deformation|\n|Drive wheel track (base width)|220 mm|Wheel con",
+    "|Parameter|Value|Notes|\n|Battery cell|NCR18650GA||\n|Battery configuration|3S2P (3 series pairs of 2 parallel cells each)||\n|Battery voltage|9.0 - 12.6 V|Range|\n|Battery voltage|10.8 V (3 x 3.6 V)|Nominal|\n|Battery capacity|6600 mAh (2 x 3300 mAh)|Nominal|\n|Charge time|2 h|Robot powered on but idle.|",
+    "|Parameter|Value|Notes|\n|ToF camera range|0.4 - 4.0 m||\n|ToF camera FOV|75\u00b0 horizontal / 90\u00b0 diagonal||\n|ToF camera resolution|512 x 512 px|Each pixel has: one depth value (mm from sensor origin), one infrared albedo value|\n|IMU sampling frequency|200 Hz (default) / 2000 Hz (max)|Configurable via li",
+    "|Parameter|Value|Notes|\n|CAN Bus Speed|500 kbps||\n",
+    "The following pages are step-by-step guides for accomplishing specific tasks.\n",
+    "Instructions for running various AD-R1M application-level activities, starting from a working base system:\n\n- AD-R1M use-cases\n- Troubleshooting\n",
+    "Instructions for setting up various hardware/software configurations directly on the AD-R1M, or for connected devices.\n",
+    "- Build an AD-R1M from scratch\n  1. Assemble the hardware\n  2. Set up the internal computer\n\n  - 1. Assemble the hardware\n  - 2. Set up the internal computer\n",
+    "The NVIDIA Jetson AGX Orin integration adds NVIDIA Isaac\u2122 ROS Visual SLAM capabilities for advanced visual-inertial odometry and enhanced navigation performance.\n\n![](../_images/simulation_demo.gif)\n\n*AD-R1M with Isaac ROS Visual SLAM in Gazebo simulation*\n\n\nFor complete NVIDIA Jetson AGX Orin setup",
+    "Hands-on introduction materials for new users of the AD-R1M.\n\n- Getting started\n- Manage runtime configurations\n- Write your own ROS 2 nodes\n- AD-R1M ROS2 Examples\n- AD-R1M ROS 2 Getting Started\n- Gazebo simulation with Docker\n",
+    "Table of Contents\n\n- Overview\n- System Architecture\n- Components\n  Drive System and Odometry\n  IMU (Inertial Measurement Unit)\n  Time-of-Flight Camera\n  Remote Control Interface\n  Command Multiplexer\n  Mapping and Localization\n  Autonomous Navigation\n  High-Level Control (Example Scripts)\n\n  - Drive",
+    "The AD-R1M ROS2 architecture enables the autonomous robot system, integrating CANOpen motor control, ADI Time-of-Flight (ToF) camera, IMU, and the ROS2 Navigation2 stack for 2D localization and navigation.\n",
+    "```mermaid\n\n        %%{init: {'theme': 'base', 'themeVariables': { 'primaryColor': '#4a90d9', 'primaryTextColor': '#000000', 'primaryBorderColor': '#2d5a8a', 'secondaryColor': '#82c341', 'tertiaryColor': '#f5a623', 'background': '#ffffff', 'mainBkg': '#4a90d9', 'nodeBorder': '#2d5a8a', 'clusterBkg':",
+    "**The robot uses multiple data sources for accurate positioning:**\n:   Motor encoders \u2192 /diff_drive_controller/odom\n:   IMU measurements \u2192 /imu\n:   Fused data \u2192 /odom (via robot_localization)\n\n\n\n```bash\n# Start the drive system (specify CAN interface)\nros2 launch ad_r1m_control drive_control.launch.",
+    "If you want to use the odometry published directly by the diff_drive_controller (without fusing with IMU data via the EKF), use the `sensor_fusion` launch argument:\n\n```bash\nros2 launch ad_r1m_control drive_control.launch.py sensor_fusion:=false\n```\n\n\nThis uses `controllers_no_ekf.yaml` which sets `",
+    "The EVAL-ADRD3161 motor control platform uses CANOpen for robust, real-time motor and device communication. The CANOpen configuration is managed through YAML files in the `config/motors` directory. Device Configuration Files (DCFs) are generated using the `cogen_dcf` tool, which processes EDS files ",
+    "The ADI IMU node publishes sensor data to the /imu topic using the following configuration:\n\n```bash\n# Launch the IMU node\nros2 launch ad_r1m_bringup imu.launch.py\n```\n\n\n**Launch arguments:**\n:   `namespace`: Robot namespace for multi-robot systems (default: \u2018\u2019, examples: robot1, robot2)\n:   `frame_",
+    "ADI\u2019s EVAL-ADTF3175D-NXZ ToF sensor is used in this AMR setup to provide depth perception. The ToF system runs as a distributed architecture:\n\n- **Camera Node**: Runs on a dedicated ToF compute module (NXP i.MX8), captures depth frames using the ADI ToF SDK and publishes them as ROS topics\n- **Depth",
+    "The CRSF Node is a ROS 2 node designed to interface with an CRSF transceiver, enabling remote control capabilities for robotic platforms. It integrates joystick input handling, battery telemetry, and safety killswitch logic.\n\n```bash\n# Start remote control interface\nros2 launch ad_r1m_bringup teleop",
+    "The command multiplexer node (twist_mux) combines multiple velocity command sources into a single output. It subscribes to:\n\n- /cmd_vel_joy (from the CRSF node)\n- /cmd_vel_nav (from the Navigation2 stack)\n- /cmd_vel_keyboard (from the Keyboard teleop - optional)\n\n\nIt publishes the selected command t",
+    "The SLAM Toolbox provides both mapping and localization capabilities, while AMCL (Adaptive Monte Carlo Localization) offers particle filter-based localization for pre-existing maps.\n\n**SLAM Toolbox for Mapping and Localization**\n\n```bash\n# Start SLAM for mapping or localization\nros2 launch ad_r1m_na",
+    "```bash\n# Start Navigation2 stack\nros2 launch ad_r1m_navigation navigation_launch.py\n```\n\n\n**Launch arguments:**\n:   `namespace`: Robot namespace for multi-robot systems (default: \u2018\u2019, examples: robot1, robot2)\n:   `use_sim_time`: Use simulation clock (default: false)\n:   `params_file`: Path to Nav2 ",
+    "The `ad_r1m_examples` package provides example scripts demonstrating various control patterns:\n\n**Commander Nodes (Navigation + Services)**\n\n```bash\n# Run commander nodes\nros2 run ad_r1m_examples demo_run.py\nros2 run ad_r1m_examples waypoint_follower.py\n```\n\n\nAvailable commander nodes:\n\n- **demo_run",
+    "Launch RViz with the preconfigured layout. The `ad_r1m_description` package provides three RViz configurations:\n\n```bash\n# For real robot (single robot, no namespace)\nros2 run rviz2 rviz2 -d src/ad_r1m_description/rviz/main.rviz\n\n# For simulation (Gazebo)\nros2 run rviz2 rviz2 -d src/ad_r1m_descripti",
+    "**Real Robot - Advanced Keyboard Teleop**\n\nFor real robot control with motor service integration and killswitch support:\n\n```bash\n# Run the integrated keyboard teleop\nros2 run ad_r1m_bringup teleop_keyboard.py\n```\n\n\nThis custom teleop node (`ad_r1m_bringup/scripts/crsf/teleop_keyboard.py`) provides:",
+    "See the next ROS2 Examples section for more details on how to interact with the system, refer to the ROS2 Examples documentation, which provides examples of how to interact with the robot using the available commander nodes and other ROS2 features.\nFor more information on the AD-R1M ROS2 architectur",
+    "![AD-R1M Robot Platform](_images/ad-r1m.png)\n\n*AD-R1M Open Mobile Robot Platform*\n\n\nThe AD-R1M Open Mobile Robot Platform Reference Design is a modular, extensible, and fully open-source framework developed to accelerate the design, prototyping, and deployment of autonomous mobile robots.\n\nThis refe",
+    "Tutorials\n\n**Get started** with hands-on introductions for the AD-R1M\n\nHow-to guides\n\n**Step-by-step guides** covering key operations and common tasks\n\nExplanation\n\n**Discussion and clarification** of key topics\n\nReference\n\n**Technical information**: specifications, APIs, architecture\n",
+    "- Open-source hardware and software design\n- Support for ROS 2 Humble, Jazzy\n- Differential drive mobile base with encoder feedback\n- Support for NVIDIA\u00ae Jetson\u2122 AGX Orin for GPU-accelerated workloads\n- Gazebo simulation environment included\n",
+    "Wide Dynamic Range, six axis IMU\n\nADIS16470\n\nFront-facing ToF camera\n\nEVAL-ADTF3175D-NXZ\n\nFOC motor drives\n\nADRD3161-01Z\n\nRobotics carrier for Raspberry Pi\n\nADRD4161-01Z\n\n3S Li-ion battery pack and BMS\n\nADRD5161-01Z\n",
+    "- Mobile robotics research and development\n- Autonomous navigation and SLAM algorithm development\n- Warehouse and logistics automation prototyping\n- Educational robotics platforms\n- Multi-robot setup management research\n",
+    "The AD-R1M platform consists of the following major subsystems:\n\n- **Processing Unit**: Raspberry Pi 5 (base) or NVIDIA\u00ae Jetson\u2122 AGX Orin (advanced)\n- **Motion Control**: Dual ADRD3161 motor driver boards with CAN interface\n- **Power Management**: ADRD5161 BMS board (3S or 12S battery variants)\n- **",
+    "- GitHub: ad-r1m-ros2\n- ROS2 Packages: See the package list\n",
+    "For questions and technical support, please visit the EngineerZone community forum.\n",
+    "See built documentation at https://analogdevicesinc.github.io/ad-r1m-ros2/\n",
+    "Table of Contents\n\n- Remote Control Issues\n  Radio Connection Problems\n  Telemetry Status Interpretation\n\n  - Radio Connection Problems\n  - Telemetry Status Interpretation\n- CAN Interface Issues\n  Common CAN Error Messages\n\n  - Common CAN Error Messages\n- IMU Issues\n  IMU Not Publishing\n  Common IMU",
+    "|Problem|Solution|\n|No bars on RC screen|Check robot is powered on and services are running: `docker ps`|\n|\u201cNO DATA\u201d on telemetry|Verify CRSF transceiver power (GPIO 24), check `/dev/ttyCRSF` device|\n|RxBt blinking|Wait for ROS2 stack to fully initialize (~30 seconds)|\n|Robot doesn\u2019t move when armed",
+    "|Status|RxBt Display|Description|\n|Radio not connected|\u201cNO DATA\u201d message|No communication with robot|\n|Connected, no ROS 2 data yet|RxBt blank or blinking|Connection established but ROS2 stack not publishing|\n|Fully functional|RxBt shows robot system voltage|Full telemetry operational (e.g., \u201c12.3V\u201d",
+    "If motor control fails, check the CAN interface:\n\n```bash\nip link show can0\ncandump can0\n```\n\n\nReset CAN interface:\n\n```bash\nsudo systemctl restart ad-r1m-slcan.service\n```\n",
+    "|Error|Solution|\n|`can0: link is not ready`|Run `sudo systemctl restart ad-r1m-slcan.service` to reinitialize CAN interface|\n|`No CAN devices found`|Check USB-CAN adapter connection, verify `slcand` service is running|\n|CANopen initialization timeout|Restart the robot service: `docker compose --env-",
+    "Verify IIO device is accessible:\n\n```bash\niio_info -u ip:localhost | grep adis16470\n```\n\n\nCheck sampling frequency:\n\n```bash\niio_attr -u ip:localhost -d adis16470 sampling_frequency\n```\n",
+    "|Problem|Solution|\n|No `adis16470` device found|Check SPI connection, verify kernel module is loaded: `lsmod | grep adis`|\n|IMU data frozen|Restart iiod service: `sudo systemctl restart iiod`|\n|High noise in IMU readings|Check mounting, ensure IMU is securely attached to chassis|\n",
+    "Ensure media configuration script has run:\n\n```bash\nsudo systemctl status media-config.service\n```\n\n\nCheck depth image topic (from inside a container):\n\n```bash\ndocker exec -it ad-r1m-tof-1 bash -c \"ros2 topic hz /cam1/depth_image\"\n```\n",
+    "|Problem|Solution|\n|No depth image published|Run `~/Workspace/media_config_16D_16AB_8C.sh` and restart tof container|\n|Camera shows all zeros|Check USB connection, verify camera is powered|\n|Low frame rate|Check CPU usage, reduce resolution if needed|\n|`/scan` empty|Verify `depthimage_to_laserscan` ",
+    "Check container logs:\n\n```bash\ndocker logs ad-r1m-robot-1\n```\n\n\nVerify services are running:\n\n```bash\ndocker ps\n```\n",
+    "|Problem|Solution|\n|Container exits immediately|Check logs for error messages, verify device permissions|\n|`Permission denied` errors|Ensure proper Docker flags (`--privileged`, `--cap-add`)|\n|Network issues between containers|Verify `--network=host` is set|\n|Container can\u2019t access devices|Check `--",
+    "```bash\n# Restart specific service\ndocker compose --env-file ad-r1m.env restart robot\n\n# Restart all services\ndocker compose --env-file ad-r1m.env down && docker compose --env-file ad-r1m.env up -d\n\n# Stop all containers\ndocker stop $(docker ps -q)\n\n# Full system restart\nsudo reboot\n```\n",
+    "Verify map is loaded (from inside a container):\n\n```bash\ndocker exec -it ad-r1m-nav-1 ros2 topic echo --once /map\n```\n\n\nCheck AMCL pose estimate:\n\n```bash\ndocker exec -it ad-r1m-nav-1 ros2 topic echo /amcl_pose\n```\n\n\nEnsure costmaps are being published:\n\n```bash\ndocker exec -it ad-r1m-nav-1 ros2 top",
+    "|Problem|Solution|\n|Robot doesn\u2019t move to goal|Check `/cmd_vel_nav` is being published, verify twist_mux priority|\n|Path planning fails|Ensure goal is in free space on the costmap|\n|Robot oscillates near goal|Tune DWB controller `xy_goal_tolerance` and `yaw_goal_tolerance`|\n|AMCL not converging|Set ",
+    "If AMCL localization is poor:\n\n1. **Set a good initial pose** using RViz\u2019s \u201c2D Pose Estimate\u201d tool\n2. **Drive the robot** to help particles converge\n3. **Check the map** matches the current environment\n4. **Verify LaserScan** data is being received correctly\n",
+    "```bash\ndocker exec -it ad-r1m-robot-1 ros2 run tf2_tools view_frames\n```\n\n\nThis generates a PDF showing the complete transform tree. Copy it from the container:\n\n```bash\ndocker cp ad-r1m-robot-1:/ros2_ws/frames.pdf .\n```\n",
+    "|Error|Solution|\n|`Could not transform...`|Check if the publishing node is running|\n|`Lookup would require extrapolation into the past`|Time synchronization issue, check NTP or use `use_sim_time` parameter|\n|`map` frame not found|Start localization or mapping node|\n|Duplicate TF publishers|Ensure on",
+    "1. **Check network connectivity**:\n  ping ad-r1m-0.local\n2. **Verify Zenoh router is running**:\n  docker logs ad-r1m-zenoh_router-1\n3. **Check RMW implementation**:\n  echo $RMW_IMPLEMENTATION\n",
+    "Run ROS2 commands from inside a container on the robot:\n\n```bash\n# List all topics\ndocker exec -it ad-r1m-robot-1 ros2 topic list\n\n# Check if node is publishing\ndocker exec -it ad-r1m-robot-1 ros2 topic info /topic_name\n\n# Check topic frequency\ndocker exec -it ad-r1m-robot-1 ros2 topic hz /topic_nam",
+    "|Problem|Solution|\n|Robot won\u2019t power on|Press silver button to enable battery, then press green button to start|\n|Robot shuts down unexpectedly|Battery voltage too low (below 9V), charge immediately|\n|LED not blinking|Check battery connection, verify BMS is functioning|\n|Motors not responding after",
+    "If the robot is unresponsive:\n\n1. **SSH into the robot** (if possible):\n  ssh analog@ad-r1m.local\n  sudo reboot\n2. **If SSH fails**, power cycle the robot:\n  Press silver button to cut battery power\n  Wait 10 seconds\n  Press silver button again to enable battery\n  Press green button to restart\n\n  - ",
+    "If the system is corrupted:\n\n1. Download the latest AD-R1M image\n2. Flash to SD card using Raspberry Pi Imager or `dd`\n3. Boot the robot with the new SD card\n4. Reconfigure WiFi and hostname as needed\n",
+    "If you cannot resolve an issue:\n\n1. **Collect logs**:\n  docker compose --env-file ad-r1m.env logs > robot_logs.txt\n2. **Capture system state**:\n  docker exec -it ad-r1m-robot-1 ros2 topic list > topics.txt\n  docker exec -it ad-r1m-robot-1 ros2 node list > nodes.txt\n3. **Post on Engineer Zone**: Visi",
+    "Table of Contents\n\n- IMU Data Logging\n  Real-Time IMU Recording\n  Playback and Analysis\n  Python IMU Analysis Script\n\n  - Real-Time IMU Recording\n  - Playback and Analysis\n  - Python IMU Analysis Script\n- Multi-Camera Recording Setup\n  Recording ToF Camera Data\n  Recording LaserScan Data\n  Multi-Sen",
+    "Capture and log IMU data for analysis, calibration, or offline processing.\n",
+    "Record IMU data to a ROS2 bag file:\n\n```bash\n# Start recording IMU data\nros2 bag record /imu -o imu_recording\n\n# Record with timestamp in filename\nros2 bag record /imu -o imu_$(date +%Y%m%d_%H%M%S)\n\n# Record multiple topics\nros2 bag record /imu /odom /scan -o sensor_data\n```\n",
+    "```bash\n# List bag contents\nros2 bag info imu_recording\n\n# Playback bag file\nros2 bag play imu_recording\n\n# Playback at slower speed for analysis\nros2 bag play imu_recording --rate 0.5\n```\n",
+    "```python\nimport rclpy\nfrom rclpy.node import Node\nfrom sensor_msgs.msg import Imu\nimport csv\n\nclass ImuLogger(Node):\n    def __init__(self):\n        super().__init__('imu_logger')\n        self.subscription = self.create_subscription(\n            Imu, '/imu', self.imu_callback, 10)\n        self.csv_",
+    "Configure and record from multiple camera sources for perception development.\n",
+    "```bash\n# Record depth images\nros2 bag record /cam1/depth_image /cam1/camera_info -o tof_recording\n\n# Record with compression\nros2 bag record /cam1/depth_image --compression-mode file -o tof_compressed\n```\n",
+    "```bash\n# Record converted laser scan\nros2 bag record /scan -o laserscan_recording\n\n# Record all camera-related topics\nros2 bag record /cam1/depth_image /scan /cam1/camera_info -o camera_full\n```\n",
+    "```bash\n# Record all sensor data for full system capture\nros2 bag record \\\n    /imu \\\n    /cam1/depth_image \\\n    /scan \\\n    /cam1/camera_info \\\n    /odom \\\n    /tf \\\n    /tf_static \\\n    -o full_sensor_recording\n```\n",
+    "Create a patrol mission where the robot visits multiple waypoints repeatedly.\n",
+    "```python\n#!/usr/bin/env python3\nimport rclpy\nfrom rclpy.node import Node\nfrom nav2_simple_commander.robot_navigator import BasicNavigator\nfrom geometry_msgs.msg import PoseStamped\nimport time\n\nclass PatrolMission(Node):\n    def __init__(self):\n        super().__init__('patrol_mission')\n        self",
+    "Implement a simple follow behavior using sensor data.\n",
+    "```python\n#!/usr/bin/env python3\nimport rclpy\nfrom rclpy.node import Node\nfrom sensor_msgs.msg import LaserScan\nfrom geometry_msgs.msg import Twist\nimport math\n\nclass FollowClosest(Node):\n    def __init__(self):\n        super().__init__('follow_closest')\n        self.subscription = self.create_subsc",
+    "Compare wheel odometry with fused odometry to evaluate sensor fusion performance.\n",
+    "```python\n#!/usr/bin/env python3\nimport rclpy\nfrom rclpy.node import Node\nfrom nav_msgs.msg import Odometry\nimport math\n\nclass OdometryComparator(Node):\n    def __init__(self):\n        super().__init__('odom_comparator')\n\n        self.wheel_odom = None\n        self.fused_odom = None\n\n        self.su",
+    "For direct motor control without the ROS2 stack, use Python CANopen.\n",
+    "```python\nimport canopen\nfrom canopen.profiles.p402 import BaseNode402\nimport time\n\n# Initialize motor node\nnode = BaseNode402(0x16, 'ardagvmotor.eds')\nnetwork = canopen.Network()\nnetwork.connect(channel='can0', interface='socketcan', bitrate=500000)\nnetwork.add_node(node)\n\n# Start sync messages\nnet",
+    "Monitor battery status and implement low-battery behavior.\n",
+    "```python\n#!/usr/bin/env python3\nimport rclpy\nfrom rclpy.node import Node\nfrom std_msgs.msg import Float32\nfrom geometry_msgs.msg import Twist\n\nclass BatteryMonitor(Node):\n    def __init__(self):\n        super().__init__('battery_monitor')\n\n        self.battery_voltage = 12.0\n        self.low_voltag",
+    "Run the AD-R1M Gazebo Classic simulation in a container on Linux or Windows.\n\nTable of Contents\n\n- Prerequisites\n- Get the image\n- Run the simulation\n- Troubleshooting\n- See also\n",
+    "Install Docker Engine and Buildx:\n\n```bash\n# Add Docker's official GPG key and repository\nsudo apt update\nsudo apt install -y ca-certificates curl\nsudo install -m 0755 -d /etc/apt/keyrings\nsudo curl -fsSL https://download.docker.com/linux/ubuntu/gpg -o /etc/apt/keyrings/docker.asc\nsudo chmod a+r /et",
+    "**Option A: Pull from Cloudsmith**\n\nRequires Cloudsmith credentials. Log in first:\n\n```bash\ndocker login docker.cloudsmith.io\ndocker pull docker.cloudsmith.io/adi/adrd-common/ad-r1m:sim-humble-nightly\n```\n\n\n**Option B: Build locally**\n\n```bash\ngit clone https://github.com/analogdevicesinc/ad-r1m-ros",
+    "**Step 1: Set image variable**\n\n```bash\n# If using Cloudsmith image:\nIMAGE=docker.cloudsmith.io/adi/adrd-common/ad-r1m:sim-humble-nightly\n# If built locally with xterm:\nIMAGE=ad-r1m:sim-humble\n```\n\n\n**Step 2: Allow X11 access (Linux only, skip on WSL)**\n\n```bash\nxhost +local:docker\n```\n\n\n**Step 3: L",
+    "****\u201cBuildKit is enabled but the buildx component is missing\u201d****\n:   You have `docker.io` instead of `docker-ce`. Reinstall from the\n:   official Docker repository.\n\n****Gazebo/RViz blank or \u201cCopy mode\u201d (Windows/WSL)****\n:   Run `wsl --update && wsl --shutdown` from PowerShell, then retry.\n:   If s",
+    "- 10) AD-R1M Gazebo simulation \u2014 NVIDIA\u00ae Jetson\u2122 AGX Orin Gazebo simulation\n  (requires NVIDIA\u00ae Jetson\u2122 AGX Orin and NVIDIA\u00ae Isaac\u2122 ROS Visual SLAM Integration)\n- AD-R1M ROS2 Documentation\n- AD-R1M ROS2 GitHub Repository\n",
+    "This guide will help you power on, connect to, and operate the AD-R1M robot for the first time.\n\nTable of Contents\n\n- Power On\n- Remote Control\n- Connect to the robot using SSH\n- Connect the robot to your WiFi network\n- Prepare software on your computer\n- Visualize the robot using Rviz\n- Control the",
+    "![Robot side panel](../_images/robot-buttons.png)\n\n*Robot Control Panel*\n\n\n1. **Press the gray latching button** to engage the battery cut-off relay\n2. **Press and hold the gray momentary button** (~1s) to start the robot electronics\n3. **Wait for the LED ring** to turn solid green (~60 seconds)\n",
+    "![RC Interface](../_images/rc.png)\n\n*Radio controller showing buttons, switches, and joysticks*\n\n\n**Step 1: Verify Connection**\n\nPress **[RTN]** to return to the home screen. Look for the wireless \u201cbars\u201d icon indicating connection.\n\n![RC Connection Status](../_images/radio_connect.png)\n\n*Radio conne",
+    "Connecting to the robot using SSH allows you to:\n\n- Configure a WiFi connection\n- Reconfigure ROS 2 runtime\n- Debug and troubleshoot robot software\n- Deploy your own code to the robot\n\n\nIf you haven\u2019t yet configured WiFi, you must connect to the AD-R1M through the wired Ethernet port in the back. On",
+    "1. Connect to the AD-R1M using SSH\n2. Run `sudo nmtui` (password `analog`)\n3. Enter the \u201cActivate a connection\u201d menu\n4. Select your WiFi network from the list\n5. Enter the WiFi password\n6. Verify the connection \u2013 does your network have an `*` (asterisk) next to it?\n7. Press Escape 3 times to exit `n",
+    "The robot stack runs standalone and doesn\u2019t depend on any external software. You may install extra software on your computer for:\n\n- Remotely visualizing the robot\u2019s perceived environment\n- Sending commands to the autonomous navigation function\n- Running ROS 2 code that communicates with the robot\n\n",
+    "Rviz is the standard ROS tool for listening to live data from a robot and displaying it in a 3D environment.\n\nIn the AD-R1M repository folder, run:\n\n```bash\n~/pixiws$ pixi run rviz2\n```\n\n\nOut of the box, rviz doesn\u2019t display much:\n\n![RViz with default empty configuration](../_images/rviz_empty.png)\n",
+    "In development, it is often useful to quickly teleoperate the robot without using the physical remote control. The best practice is to use two terminals: one SSH\u2019d into the robot for teleop, and one on your host for visualization.\n\nSSH into the robot and run the keyboard teleop:\n\n```bash\n~$ ssh anal",
+    "Now that your robot is operational, explore these capabilities:\n\n**Mapping** \u2013 Create maps of your environment\n\n![](../_images/do_mapping.gif)\n\n\n**Navigation** \u2013 Autonomous navigation to goals\n\n![](../_images/navigate.gif)\n\n\n- **Create a map**: See Mapping with SLAM Toolbox\n- **Navigate autonomously",
+    "These documents provide tightly-scoped technical information such as specifications, APIs, command lists, etc.\n\n- AD-R1M Specifications\n- Software guide\n",
+    "This guide covers software installation, configuration, and operation for the AD-R1M Open Mobile Robot Platform.\n\nTable of Contents\n\n- Overview\n- Software Downloads\n  AD-R1M Software Package\n  Prerequisites\n\n  - AD-R1M Software Package\n  - Prerequisites\n- Installation\n  SD Card Setup\n  First Boot Co",
+    "The AD-R1M software stack is built on **ROS 2 Humble** running on ADI Kuiper2 Linux. The architecture includes:\n\n- **ROS 2 Nodes** for motor control, sensor integration, localization, and navigation\n- **ros2_control** framework for hardware abstraction\n- **Nav2** navigation stack for autonomous oper",
+    "The AD-R1M ROS 2 packages are available on GitHub:\n\n- ad-r1m-ros2\n",
+    "**On the Robot (Raspberry Pi 5):**\n\n- ADI Kuiper2 Linux (pre-installed on SD card)\n- ROS 2 Humble (pre-installed)\n- Docker and Docker Compose (pre-installed)\n\n\n**On the Host PC (for development/visualization):**\n\n- Ubuntu 22.04 LTS\n- ROS 2 Humble Desktop\n- RViz2 for visualization\n\n\nFor host PC setup",
+    "For instructions on setting up the SD card and installing the AD-R1M system software, see How to set up the AD-R1M internal computer.\n",
+    "The AD-R1M robot is pre-configured and starts automatically on boot.\n\n1. Login with default credentials:\n  Username: `analog`\n  Password: `analog`\n\n  - Username: `analog`\n  - Password: `analog`\n2. The robot automatically initializes hardware via systemd services:\n  `ad-r1m-slcan.service` - CAN adapt",
+    "The AD-R1M software runs in Docker containers for isolation and reproducibility.\n\nVerify Docker is running:\n\n```bash\nsudo systemctl status docker\ndocker ps\n```\n\n\nPull the latest AD-R1M container:\n\n```bash\ndocker pull docker.cloudsmith.io/adi/adrd-common/ad-r1m:robot-humble-nightly\n```\n",
+    "For basic operation (power on, SSH, bringup), see the AD-R1M Quick Start Guide.\n",
+    "The `ad-r1m` command-line tool manages robot configurations:\n\n**ad-r1m mkconfig <folder>**\n\nCreates a new configuration folder from the default template:\n\n```bash\nad-r1m mkconfig nav\ncd nav\nls\n# ad-r1m.env  compose.yaml  ros_data/\n```\n\n\n**ad-r1m enable <folder>**\n\nSets a configuration folder to auto",
+    "Use `ad-r1m mkconfig` to generate a configuration folder, then start services with Docker Compose:\n\n```bash\n# Generate configuration\nad-r1m mkconfig nav\ncd nav\n\n# Start base services (robot, tof, teleop, zenoh)\ndocker compose --env-file ad-r1m.env up -d\n\n# Start SLAM for mapping\ndocker compose --env",
+    "Check running containers:\n\n```bash\ndocker ps\n```\n\n\nAccess a running container:\n\n```bash\ndocker exec -it ad-r1m-motors-1 bash\nsource /opt/ros/humble/setup.bash\nsource /ros2_ws/install/setup.bash\n```\n\n\nVerify ROS 2 nodes:\n\n```bash\nros2 node list\n```\n\n\nExpected nodes include:\n\n- `/<namespace>/controlle",
+    "For RViz setup on your host PC, see RViz Visualization.\n",
+    "The system uses Docker Compose with services and profiles for modular service management.\n",
+    "These services start with `docker compose --env-file ad-r1m.env up -d`:\n|Service|Function|Key Details|\n|`zenoh_router`|Zenoh middleware router|Profile: `rmw_zenoh_cpp`|\n|`robot`|Motor control, IMU, odometry, sensor fusion|Launches `bringup.launch.py`|\n|`tof`|Depth to LaserScan conversion|Receives de",
+    "Start with `docker compose --env-file ad-r1m.env up -d <service>`:\n|Service|Profile|Function|\n|`slam`|`slam`|SLAM Toolbox for mapping|\n|`localization_amcl`|`loc_amcl`|AMCL localization (requires map)|\n|`localization_blind`|`loc_blind`|Dead reckoning (static TF)|\n|`map_server`|`loc_blind`|Serves empt",
+    "Run with `docker compose --env-file ad-r1m.env run <service>`:\n|Service|Function|\n|`teleop_keyboard`|Interactive keyboard teleop with killswitch control|\n|`save_map`|Save current map to `ros_data/maps/`|\n|`shell`|Interactive shell inside container|\n",
+    "Configuration and data stored in `ros_data/`:\n\n- `ros_data/maps/` - Saved maps\n- `ros_data/navigation_params.yaml` - Nav2 parameters\n- `ros_data/mapper_params_online_async.yaml` - SLAM parameters\n- `ros_data/teleop_parameters.yaml` - Teleop parameters\n- `ros_data/ekf.yaml` - EKF sensor fusion parame",
+    "For detailed ROS 2 architecture documentation, see AD-R1M ROS2 Architecture.\n",
+    "- **Topics**: `/${NAMESPACE}/imu` (sensor_msgs/Imu)\n- **Interface**: IIO (Industrial I/O)\n- **Frequency**: 200 Hz (default), configurable up to 2000 Hz\n\n\n![IMU Link Position](../_images/imu_link.png)\n\n*IMU coordinate frame on the robot*\n",
+    "- **Topics**: `/cam1/depth_image` (16UC1), `/scan` (LaserScan)\n- **Interface**: Runs on dedicated ToF compute module, communicates via Zenoh\n- **Function**: Depth images converted to 2D LaserScan on robot for navigation\n\n\n![ToF Camera Transform](../_images/fig_tof_tf.png)\n\n*ToF camera coordinate fra",
+    "- **Topics**: Subscribes to `cmd_vel`, publishes `odom`\n- **Interface**: CANopen via `slcan0`\n- **Framework**: ros2_control with differential drive controller\n",
+    "- **Topics**: `/${NAMESPACE}/cmd_vel_joy`, `/${NAMESPACE}/killswitch`\n- **Device**: `/dev/ttyCRSF`\n- **Channels**: Right stick for motion, SA switch for killswitch\n",
+    "```bash\n# All services\ndocker compose --env-file ad-r1m.env logs -f\n\n# Specific service\ndocker compose --env-file ad-r1m.env logs -f robot\n\n# With timestamps\ndocker compose --env-file ad-r1m.env logs -f --timestamps robot\n\n# Docker logs directly\ndocker logs ad-r1m-robot-1\n```\n",
+    "```bash\ndocker compose --env-file ad-r1m.env restart robot\ndocker compose --env-file ad-r1m.env restart tof\n```\n",
+    "```bash\n# Stop compose services\ndocker compose --env-file ad-r1m.env down\n\n# Stop all running containers\ndocker stop $(docker ps -q)\n```\n",
+    "```bash\n# Start interactive shell\ndocker compose --env-file ad-r1m.env run --rm shell bash\n\n# Access running container\ndocker exec -it ad-r1m-robot-1 bash\n```\n\n\nFor troubleshooting common issues, see AD-R1M Troubleshooting.\n",
+    "> **See also**\n>\n> AD-R1M ROS 2 Getting Started - Getting started with ROS 2 on the AD-R1M\n> AD-R1M ROS2 Examples - ROS 2 example applications\n> AD-R1M ROS2 Architecture - ROS 2 software architecture\n",
+    "This guide covers setting up ROS 2 on your development PC to communicate with and visualize the AD-R1M robot.\n\nTable of Contents\n\n- Host PC ROS 2 Installation\n- Communicating with the Robot\n- RViz Visualization\n- Tips and Best Practices\n\n\n> **Note**\n>\n> In the following sections, `ad-r1m-123` repres",
+    "Pixi provides a quick, cross-platform way to install ROS 2 without modifying your system.\n\n**Install Pixi**\n\nIn a terminal window, run:\n\n```bash\ncurl -fsSL https://pixi.sh/install.sh | sh\n```\n\n\nClose and reopen the terminal window, or run `source ~/.bashrc` (or the rc of your shell of choice).\n\nIn a",
+    "The AD-R1M uses Zenoh middleware for efficient, multi-robot ROS 2 communication.\n\n**Configure Connection**\n\nIf you followed the Pixi installation, the connection is already configured. To change the robot you\u2019re connecting to:\n\n```bash\ncd pixiws\npixi workspace activation env set ZENOH_CONFIG_OVERRID",
+    "**Launch RViz**\n\nIn the AD-R1M repository folder, run:\n\n```bash\ncd pixiws\npixi run rviz2\n```\n\n\n**Load RViz Configuration**\n\nOut of the box, RViz doesn\u2019t display much. You can either:\n\n1. **Add displays manually:**\n  **RobotModel**: Set to `/robot_description`\n  **TF**: Enable to see transform tree\n ",
+    "All commands below use `pixi run` from the `pixiws` directory.\n\n**Multi-Robot Setup**\n\nWhen working with multiple robots, each robot uses a namespace (e.g., `ad_r1m_0`, `ad_r1m_1`):\n\n```bash\n# View topics for specific robot\npixi run ros2 topic list | grep ad_r1m_0\n\n# Echo namespaced topic\npixi run r",
+    "- conf module\n",
+    "> **Warning**\n>\n> This documentation page is not up to date to the latest robot software. The robot architecture is largely the same, but specific names of ROS nodes, packages, user-facing scripts may have changed.\n\n\nTable of Contents\n\n- Development Environment Setup\n  Setting Up Your Workspace\n  Pa",
+    "1. **Access the development container**:\n  docker run -it \\\n    --network=host \\\n    --ipc=host \\\n    --pid=host \\\n    --privileged \\\n    -v /home/analog/ros_data:/ros_data \\\n    -e RMW_IMPLEMENTATION=rmw_zenoh_cpp \\\n    -e ROBOT_NAMESPACE=ad_r1m_0 \\\n    working bash\n2. **Source the ROS 2 workspace*",
+    "A typical ROS 2 Python package structure:\n\n```text\nmy_robot_nodes/\n\u251c\u2500\u2500 my_robot_nodes/\n\u2502   \u251c\u2500\u2500 __init__.py\n\u2502   \u251c\u2500\u2500 my_node.py\n\u2502   \u2514\u2500\u2500 my_service.py\n\u251c\u2500\u2500 resource/\n\u2502   \u2514\u2500\u2500 my_robot_nodes\n\u251c\u2500\u2500 test/\n\u251c\u2500\u2500 package.xml\n\u2514\u2500\u2500 setup.py\n```\n",
+    "The AD-R1M includes a lift mechanism that can be controlled via ROS 2. This example demonstrates creating a service client and server for lift control.\n",
+    "First, define the service interface. In the `adrd_demo_ros2` package, the lift service is defined as:\n\n```text\n# LiftGPIO.srv\nint32 command\n---\nbool success\nstring message\n```\n\n\nCommands:\n\n- `0` = Hold position\n- `1` = Lift up\n- `2` = Lift down\n",
+    "```python\n#!/usr/bin/env python3\n\"\"\"\nLift control server node for AD-R1M.\nReceives lift commands and controls GPIO.\n\"\"\"\nimport rclpy\nfrom rclpy.node import Node\nfrom adrd_demo_ros2.srv import LiftGPIO\nimport RPi.GPIO as GPIO\n\nclass LiftServer(Node):\n    def __init__(self):\n        super().__init__('",
+    "```python\n#!/usr/bin/env python3\n\"\"\"\nAsync lift control client for AD-R1M.\n\"\"\"\nimport rclpy\nfrom rclpy.node import Node\nfrom adrd_demo_ros2.srv import LiftGPIO\n\nclass LiftClientAsync(Node):\n    def __init__(self):\n        super().__init__('lift_client')\n        self.client = self.create_client(LiftG",
+    "```python\n#!/usr/bin/env python3\n\"\"\"\nPublishes custom robot status messages.\n\"\"\"\nimport rclpy\nfrom rclpy.node import Node\nfrom std_msgs.msg import String\nimport json\n\nclass StatusPublisher(Node):\n    def __init__(self):\n        super().__init__('status_publisher')\n\n        self.publisher = self.crea",
+    "```python\n#!/usr/bin/env python3\n\"\"\"\nMonitors velocity commands and logs statistics.\n\"\"\"\nimport rclpy\nfrom rclpy.node import Node\nfrom geometry_msgs.msg import Twist\nimport math\n\nclass VelocityMonitor(Node):\n    def __init__(self):\n        super().__init__('velocity_monitor')\n\n        self.subscript",
+    "For long-running tasks, use ROS 2 actions.\n",
+    "```python\n#!/usr/bin/env python3\n\"\"\"\nAction server for docking behavior.\n\"\"\"\nimport rclpy\nfrom rclpy.action import ActionServer\nfrom rclpy.node import Node\nfrom nav2_msgs.action import NavigateToPose\nfrom geometry_msgs.msg import Twist\nimport time\n\nclass DockActionServer(Node):\n    def __init__(self",
+    "```python\n#!/usr/bin/env python3\n\"\"\"\nHigh-level navigation using Nav2's BasicNavigator.\n\"\"\"\nfrom nav2_simple_commander.robot_navigator import BasicNavigator\nfrom geometry_msgs.msg import PoseStamped\nimport rclpy\n\ndef main():\n    rclpy.init()\n    navigator = BasicNavigator()\n\n    # Wait for Nav2 to b",
+    "1. **Update setup.py** with your entry points:\n  entry_points={\n      'console_scripts': [\n          'lift_server = my_robot_nodes.lift_server:main',\n          'lift_client = my_robot_nodes.lift_client:main',\n          'status_publisher = my_robot_nodes.status_publisher:main',\n      ],\n  },\n2. **Bui",
+    "```python\n# launch/my_nodes.launch.py\nfrom launch import LaunchDescription\nfrom launch_ros.actions import Node\n\ndef generate_launch_description():\n    return LaunchDescription([\n        Node(\n            package='my_robot_nodes',\n            executable='lift_server',\n            name='lift_server',\n",
+    "1. **Use namespaces** for multi-robot compatibility:\n  self.create_publisher(Twist, 'cmd_vel', 10)  # Relative topic\n2. **Handle exceptions** gracefully:\n  try:\n      rclpy.spin(node)\n  except KeyboardInterrupt:\n      pass\n  finally:\n      node.destroy_node()\n      rclpy.shutdown()\n3. **Use paramete",
+    "This how-to series covers setting a fully functional AD-R1M from absolute zero.\n\nWe recommend following the guides in order:\n\n- 1. Assemble the hardware\n- 2. Set up the internal computer\n",
+    "The following articles explain various aspects of the AD-R1M design and should help you better understand underlying engineering patterns.\n\n- AD-R1M ROS2 Architecture\n- AD-R1M software system architecture\n"
+  ],
+  "url": [
+    "explanation/software-system-architecture",
+    "explanation/software-system-architecture#linux-system",
+    "explanation/software-system-architecture#bringup-at-boot",
+    "explanation/software-system-architecture#ros-2-reconfiguration",
+    "explanation/software-system-architecture#docker-containers",
+    "tutorial/manage-configurations",
+    "tutorial/manage-configurations#create-a-runtime-configuration",
+    "tutorial/manage-configurations#edit-a-runtime-configuration",
+    "tutorial/manage-configurations#start-a-runtime-configuration",
+    "tutorial/manage-configurations#set-the-runtime-configuration-to-use-at-startup",
+    "tutorial/manage-configurations#providing-parameter-or-data-files",
+    "tutorial/manage-configurations#reading-logs",
+    "how-to/build-from-scratch/assemble-hardware#robot-3d-model-step",
+    "how-to/build-from-scratch/assemble-hardware#bill-of-materials",
+    "how-to/build-from-scratch/assemble-hardware#tools-needed",
+    "how-to/build-from-scratch/assemble-hardware#step-1",
+    "how-to/build-from-scratch/assemble-hardware#step-2",
+    "how-to/build-from-scratch/assemble-hardware#step-3",
+    "how-to/build-from-scratch/assemble-hardware#step-4",
+    "how-to/build-from-scratch/assemble-hardware#step-5",
+    "how-to/build-from-scratch/assemble-hardware#step-6",
+    "how-to/build-from-scratch/assemble-hardware#id1",
+    "how-to/build-from-scratch/assemble-hardware#id2",
+    "how-to/build-from-scratch/assemble-hardware#control-panel",
+    "how-to/build-from-scratch/assemble-hardware#wiring-harness",
+    "how-to/build-from-scratch/assemble-hardware#can",
+    "how-to/build-from-scratch/assemble-hardware#motor-encoder",
+    "how-to/build-from-scratch/assemble-hardware#battery-balancing",
+    "how-to/build-from-scratch/assemble-hardware#power-wires",
+    "how-to/build-from-scratch/setup-rpi",
+    "how-to/build-from-scratch/setup-rpi#use-a-pre-made-sd-card-image",
+    "how-to/build-from-scratch/setup-rpi#install-on-top-of-kuiper-linux",
+    "how-to/build-from-scratch/setup-rpi#install-base-kuiper-image",
+    "how-to/build-from-scratch/setup-rpi#set-hostname",
+    "how-to/build-from-scratch/setup-rpi#connect-to-wi-fi",
+    "how-to/build-from-scratch/setup-rpi#install-system-package",
+    "how-to/build-from-scratch/setup-rpi#keeping-up-to-date",
+    "how-to/jetson/ad-r1m-cuvslam-setup",
+    "how-to/jetson/ad-r1m-cuvslam-setup#network-configuration",
+    "how-to/jetson/setup-isaac-ros-agx-orin#set-locale",
+    "how-to/jetson/setup-isaac-ros-agx-orin#add-the-universe-repository",
+    "how-to/jetson/setup-isaac-ros-agx-orin#setup-ros2-source",
+    "how-to/jetson/setup-isaac-ros-agx-orin#install-ros2-packages",
+    "how-to/jetson/setup-isaac-ros-agx-orin#check-apt-sources-list",
+    "how-to/jetson/setup-isaac-ros-agx-orin#configure-nvidia-container-toolkit",
+    "how-to/jetson/setup-isaac-ros-agx-orin#install-large-file-storage-for-git",
+    "how-to/jetson/setup-isaac-ros-agx-orin#create-a-isaac-ros-workspace",
+    "how-to/jetson/setup-isaac-ros-agx-orin#setup-the-isaac-ros-workspace",
+    "how-to/jetson/setup-isaac-ros-agx-orin#build-the-isaac-ros-workspace",
+    "how-to/jetson/setup-isaac-ros-agx-orin#cleanup",
+    "how-to/jetson",
+    "how-to/jetson#overview",
+    "how-to/jetson#requirements",
+    "how-to/jetson#getting-started",
+    "how-to/jetson/map-building-for-nav2",
+    "how-to/jetson/map-building-for-nav2#saving-the-occupancy-grid",
+    "how-to/jetson/map-building-for-nav2#post-processing-the-saved-map",
+    "how-to/jetson/map-building-for-nav2#key-parameters-for-isaac-ros-visual-slam-based-maps",
+    "how-to/jetson/ad-r1m-and-nvidia-cuvslam",
+    "how-to/jetson/vslam-setup-and-usage",
+    "how-to/jetson/vslam-setup-and-usage#intel-realsense-cameras",
+    "how-to/jetson/agx-orin-setup",
+    "how-to/jetson/agx-orin-setup#linux-host-preparation",
+    "how-to/jetson/agx-orin-setup#nvidia-jetson-agx-orin-devkit-preparation",
+    "how-to/jetson/agx-orin-setup#installation-procedure-with-nvidia-sdk-manager",
+    "how-to/jetson/agx-orin-setup#nvidia-jetson-agx-orin-setup",
+    "how-to/jetson/setup-isaac-ros-vslam#clone-isaac-ros-common",
+    "how-to/jetson/setup-isaac-ros-vslam#download-quickstart-data-from-ngc-nvidia-gpu-cloud",
+    "how-to/jetson/setup-isaac-ros-vslam#build-isaac-ros-visual-slam",
+    "how-to/jetson/ad-r1m-jetson-orin-hardware-setup",
+    "how-to/jetson/setup-req-pkg-agx-orin",
+    "how-to/jetson/ad-r1m-realsense-gazebo",
+    "tutorial/ros2-examples",
+    "tutorial/ros2-examples#mapping-with-slam-toolbox",
+    "tutorial/ros2-examples#starting-the-mapping-session",
+    "tutorial/ros2-examples#mapping-process",
+    "tutorial/ros2-examples#saving-the-map",
+    "tutorial/ros2-examples#slam-configuration",
+    "tutorial/ros2-examples#localization",
+    "tutorial/ros2-examples#starting-localization",
+    "tutorial/ros2-examples#setting-initial-pose-amcl-only",
+    "tutorial/ros2-examples#amcl-topics",
+    "tutorial/ros2-examples#autonomous-navigation-with-nav2",
+    "tutorial/ros2-examples#starting-navigation",
+    "tutorial/ros2-examples#sending-navigation-goals",
+    "tutorial/ros2-examples#navigation-topics",
+    "tutorial/ros2-examples#nav2-configuration",
+    "tutorial/ros2-examples#ros-2-topics-reference",
+    "tutorial/ros2-examples#waypoint-following",
+    "tutorial/ros2-examples#python-waypoint-example",
+    "tutorial/ros2-examples#command-line-waypoint-navigation",
+    "tutorial/ros2-examples#nav2-custom-actions",
+    "tutorial/ros2-examples#custom-action-plugin-structure",
+    "tutorial/ros2-examples#lift-control-integration",
+    "tutorial/ros2-examples#multi-robot-setup",
+    "tutorial/ros2-examples#launching-multiple-robots",
+    "tutorial/ros2-examples#rviz-for-multiple-robots",
+    "tutorial/ros2-examples#stopping-services",
+    "reference/specs",
+    "reference/specs#hardware-components",
+    "reference/specs#hardware-add-ons",
+    "reference/specs#software-stack",
+    "reference/specs#mechanical-specifications",
+    "reference/specs#drive-system-specifications",
+    "reference/specs#battery-power-specifications",
+    "reference/specs#sensor-specifications",
+    "reference/specs#electrical-specifications",
+    "how-to",
+    "how-to#robot-applications",
+    "how-to#setup-guides",
+    "how-to#base-ad-r1m-raspberry-pi-5",
+    "how-to#ad-r1m-nvidiareg-jetsontm-agx-orin",
+    "tutorial",
+    "explanation/ros2-architecture",
+    "explanation/ros2-architecture#overview",
+    "explanation/ros2-architecture#system-architecture",
+    "explanation/ros2-architecture#drive-system-and-odometry",
+    "explanation/ros2-architecture#using-diff-drive-controller-odometry-directly-without-ekf",
+    "explanation/ros2-architecture#canopen-motor-control-integration",
+    "explanation/ros2-architecture#imu-inertial-measurement-unit",
+    "explanation/ros2-architecture#time-of-flight-camera",
+    "explanation/ros2-architecture#remote-control-interface",
+    "explanation/ros2-architecture#command-multiplexer",
+    "explanation/ros2-architecture#mapping-and-localization",
+    "explanation/ros2-architecture#autonomous-navigation",
+    "explanation/ros2-architecture#high-level-control-example-scripts",
+    "explanation/ros2-architecture#rviz-visualization",
+    "explanation/ros2-architecture#manual-control",
+    "explanation/ros2-architecture#reference-code-and-documentation",
+    "",
+    "#in-this-documentation",
+    "#features",
+    "#components",
+    "#applications",
+    "#system-architecture",
+    "#repository",
+    "#help-and-support",
+    "README",
+    "how-to/troubleshooting",
+    "how-to/troubleshooting#radio-connection-problems",
+    "how-to/troubleshooting#telemetry-status-interpretation",
+    "how-to/troubleshooting#can-interface-issues",
+    "how-to/troubleshooting#common-can-error-messages",
+    "how-to/troubleshooting#imu-not-publishing",
+    "how-to/troubleshooting#common-imu-issues",
+    "how-to/troubleshooting#camera-not-working",
+    "how-to/troubleshooting#common-camera-issues",
+    "how-to/troubleshooting#container-not-starting",
+    "how-to/troubleshooting#common-docker-issues",
+    "how-to/troubleshooting#restart-services",
+    "how-to/troubleshooting#navigation-not-working",
+    "how-to/troubleshooting#common-navigation-problems",
+    "how-to/troubleshooting#localization-issues",
+    "how-to/troubleshooting#check-tf-tree",
+    "how-to/troubleshooting#common-tf-errors",
+    "how-to/troubleshooting#rviz-can-t-connect-to-robot",
+    "how-to/troubleshooting#topics-not-visible",
+    "how-to/troubleshooting#power-and-battery-issues",
+    "how-to/troubleshooting#full-system-reset",
+    "how-to/troubleshooting#reflashing-the-sd-card",
+    "how-to/troubleshooting#getting-help",
+    "how-to/use-cases",
+    "how-to/use-cases#imu-data-logging",
+    "how-to/use-cases#real-time-imu-recording",
+    "how-to/use-cases#playback-and-analysis",
+    "how-to/use-cases#python-imu-analysis-script",
+    "how-to/use-cases#multi-camera-recording-setup",
+    "how-to/use-cases#recording-tof-camera-data",
+    "how-to/use-cases#recording-laserscan-data",
+    "how-to/use-cases#multi-sensor-synchronized-recording",
+    "how-to/use-cases#autonomous-patrol-mission",
+    "how-to/use-cases#patrol-script-example",
+    "how-to/use-cases#object-tracking-and-following",
+    "how-to/use-cases#follow-point-example",
+    "how-to/use-cases#odometry-evaluation",
+    "how-to/use-cases#odometry-comparison-script",
+    "how-to/use-cases#low-level-motor-control-without-ros2",
+    "how-to/use-cases#python-canopen-example",
+    "how-to/use-cases#battery-monitoring-application",
+    "how-to/use-cases#battery-monitor-node",
+    "tutorial/gazebo-simulation-docker",
+    "tutorial/gazebo-simulation-docker#prerequisites",
+    "tutorial/gazebo-simulation-docker#get-the-image",
+    "tutorial/gazebo-simulation-docker#run-the-simulation",
+    "tutorial/gazebo-simulation-docker#troubleshooting",
+    "tutorial/gazebo-simulation-docker#see-also",
+    "tutorial/getting-started",
+    "tutorial/getting-started#power-on",
+    "tutorial/getting-started#remote-control",
+    "tutorial/getting-started#connect-to-the-robot-using-ssh",
+    "tutorial/getting-started#connect-the-robot-to-your-wifi-network",
+    "tutorial/getting-started#prepare-software-on-your-computer",
+    "tutorial/getting-started#visualize-the-robot-using-rviz",
+    "tutorial/getting-started#control-the-robot-using-a-keyboard",
+    "tutorial/getting-started#next-steps",
+    "reference",
+    "reference/software-guide",
+    "reference/software-guide#overview",
+    "reference/software-guide#ad-r1m-software-package",
+    "reference/software-guide#prerequisites",
+    "reference/software-guide#sd-card-setup",
+    "reference/software-guide#first-boot-configuration",
+    "reference/software-guide#docker-setup",
+    "reference/software-guide#software-operation",
+    "reference/software-guide#ad-r1m-cli",
+    "reference/software-guide#starting-services-manually",
+    "reference/software-guide#verifying-operation",
+    "reference/software-guide#rviz-visualization",
+    "reference/software-guide#docker-compose-architecture",
+    "reference/software-guide#base-services-no-profile",
+    "reference/software-guide#profile-based-services",
+    "reference/software-guide#one-off-services",
+    "reference/software-guide#volume-mounts",
+    "reference/software-guide#ros-2-components",
+    "reference/software-guide#imu-adis16470",
+    "reference/software-guide#tof-camera-adtf3175d",
+    "reference/software-guide#motor-control-canopen",
+    "reference/software-guide#crsf-remote-control",
+    "reference/software-guide#viewing-logs",
+    "reference/software-guide#restart-services",
+    "reference/software-guide#stop-all-services",
+    "reference/software-guide#interactive-container",
+    "reference/software-guide#detailed-guides",
+    "tutorial/ros2-getting-started",
+    "tutorial/ros2-getting-started#host-pc-ros-2-installation",
+    "tutorial/ros2-getting-started#communicating-with-the-robot",
+    "tutorial/ros2-getting-started#rviz-visualization",
+    "tutorial/ros2-getting-started#tips-and-best-practices",
+    "modules",
+    "tutorial/ros2-writing-your-own-nodes",
+    "tutorial/ros2-writing-your-own-nodes#setting-up-your-workspace",
+    "tutorial/ros2-writing-your-own-nodes#package-structure",
+    "tutorial/ros2-writing-your-own-nodes#example-creating-a-lift-control-node",
+    "tutorial/ros2-writing-your-own-nodes#lift-service-definition",
+    "tutorial/ros2-writing-your-own-nodes#lift-server-node-python",
+    "tutorial/ros2-writing-your-own-nodes#lift-client-node-python",
+    "tutorial/ros2-writing-your-own-nodes#example-custom-status-publisher",
+    "tutorial/ros2-writing-your-own-nodes#example-velocity-monitor",
+    "tutorial/ros2-writing-your-own-nodes#creating-an-action-server",
+    "tutorial/ros2-writing-your-own-nodes#example-dock-action-server",
+    "tutorial/ros2-writing-your-own-nodes#using-the-basicnavigator",
+    "tutorial/ros2-writing-your-own-nodes#building-and-installing-your-package",
+    "tutorial/ros2-writing-your-own-nodes#creating-a-launch-file",
+    "tutorial/ros2-writing-your-own-nodes#best-practices",
+    "how-to/build-from-scratch",
+    "explanation"
+  ],
+  "hierarchy": [
+    [
+      "Explanation",
+      "AD-R1M software system architecture"
+    ],
+    [
+      "Explanation",
+      "AD-R1M software system architecture",
+      "Linux system"
+    ],
+    [
+      "Explanation",
+      "AD-R1M software system architecture",
+      "Linux system",
+      "Bringup at boot"
+    ],
+    [
+      "Explanation",
+      "AD-R1M software system architecture",
+      "Linux system",
+      "ROS 2 reconfiguration"
+    ],
+    [
+      "Explanation",
+      "AD-R1M software system architecture",
+      "Docker containers"
+    ],
+    [
+      "Tutorials",
+      "Manage AD-R1M runtime configurations"
+    ],
+    [
+      "Tutorials",
+      "Manage AD-R1M runtime configurations",
+      "Create a runtime configuration"
+    ],
+    [
+      "Tutorials",
+      "Manage AD-R1M runtime configurations",
+      "Edit a runtime configuration"
+    ],
+    [
+      "Tutorials",
+      "Manage AD-R1M runtime configurations",
+      "Start a runtime configuration"
+    ],
+    [
+      "Tutorials",
+      "Manage AD-R1M runtime configurations",
+      "Set the runtime configuration to use at startup"
+    ],
+    [
+      "Tutorials",
+      "Manage AD-R1M runtime configurations",
+      "Providing parameter or data files"
+    ],
+    [
+      "Tutorials",
+      "Manage AD-R1M runtime configurations",
+      "Reading logs"
+    ],
+    [
+      "How-to guides",
+      "How to build an AD-R1M from scratch",
+      "1. How to assemble the AD-R1M hardware",
+      "1.1. Robot 3D model (STEP)"
+    ],
+    [
+      "How-to guides",
+      "How to build an AD-R1M from scratch",
+      "1. How to assemble the AD-R1M hardware",
+      "1.2. Bill of Materials"
+    ],
+    [
+      "How-to guides",
+      "How to build an AD-R1M from scratch",
+      "1. How to assemble the AD-R1M hardware",
+      "1.3. Tools needed"
+    ],
+    [
+      "How-to guides",
+      "How to build an AD-R1M from scratch",
+      "1. How to assemble the AD-R1M hardware",
+      "1.5. Frame",
+      "1.5.1. Step 1"
+    ],
+    [
+      "How-to guides",
+      "How to build an AD-R1M from scratch",
+      "1. How to assemble the AD-R1M hardware",
+      "1.5. Frame",
+      "1.5.2. Step 2"
+    ],
+    [
+      "How-to guides",
+      "How to build an AD-R1M from scratch",
+      "1. How to assemble the AD-R1M hardware",
+      "1.5. Frame",
+      "1.5.3. Step 3"
+    ],
+    [
+      "How-to guides",
+      "How to build an AD-R1M from scratch",
+      "1. How to assemble the AD-R1M hardware",
+      "1.5. Frame",
+      "1.5.4. Step 4"
+    ],
+    [
+      "How-to guides",
+      "How to build an AD-R1M from scratch",
+      "1. How to assemble the AD-R1M hardware",
+      "1.5. Frame",
+      "1.5.5. Step 5"
+    ],
+    [
+      "How-to guides",
+      "How to build an AD-R1M from scratch",
+      "1. How to assemble the AD-R1M hardware",
+      "1.5. Frame",
+      "1.5.6. Step 6"
+    ],
+    [
+      "How-to guides",
+      "How to build an AD-R1M from scratch",
+      "1. How to assemble the AD-R1M hardware",
+      "1.6. Electronic modules",
+      "1.6.1. Step 1"
+    ],
+    [
+      "How-to guides",
+      "How to build an AD-R1M from scratch",
+      "1. How to assemble the AD-R1M hardware",
+      "1.6. Electronic modules",
+      "1.6.2. Step 2"
+    ],
+    [
+      "How-to guides",
+      "How to build an AD-R1M from scratch",
+      "1. How to assemble the AD-R1M hardware",
+      "1.7. Control Panel"
+    ],
+    [
+      "How-to guides",
+      "How to build an AD-R1M from scratch",
+      "1. How to assemble the AD-R1M hardware",
+      "1.8. Wiring Harness"
+    ],
+    [
+      "How-to guides",
+      "How to build an AD-R1M from scratch",
+      "1. How to assemble the AD-R1M hardware",
+      "1.8. Wiring Harness",
+      "1.8.1. CAN"
+    ],
+    [
+      "How-to guides",
+      "How to build an AD-R1M from scratch",
+      "1. How to assemble the AD-R1M hardware",
+      "1.8. Wiring Harness",
+      "1.8.2. Motor encoder"
+    ],
+    [
+      "How-to guides",
+      "How to build an AD-R1M from scratch",
+      "1. How to assemble the AD-R1M hardware",
+      "1.8. Wiring Harness",
+      "1.8.3. Battery balancing"
+    ],
+    [
+      "How-to guides",
+      "How to build an AD-R1M from scratch",
+      "1. How to assemble the AD-R1M hardware",
+      "1.8. Wiring Harness",
+      "1.8.4. Power wires"
+    ],
+    [
+      "How-to guides",
+      "How to build an AD-R1M from scratch",
+      "2. How to set up the AD-R1M internal computer"
+    ],
+    [
+      "How-to guides",
+      "How to build an AD-R1M from scratch",
+      "2. How to set up the AD-R1M internal computer",
+      "2.1. Use a pre-made SD card image"
+    ],
+    [
+      "How-to guides",
+      "How to build an AD-R1M from scratch",
+      "2. How to set up the AD-R1M internal computer",
+      "2.2. Install on top of Kuiper Linux"
+    ],
+    [
+      "How-to guides",
+      "How to build an AD-R1M from scratch",
+      "2. How to set up the AD-R1M internal computer",
+      "2.2. Install on top of Kuiper Linux",
+      "2.2.1. Install base Kuiper image"
+    ],
+    [
+      "How-to guides",
+      "How to build an AD-R1M from scratch",
+      "2. How to set up the AD-R1M internal computer",
+      "2.2. Install on top of Kuiper Linux",
+      "2.2.2. Set hostname"
+    ],
+    [
+      "How-to guides",
+      "How to build an AD-R1M from scratch",
+      "2. How to set up the AD-R1M internal computer",
+      "2.2. Install on top of Kuiper Linux",
+      "2.2.3. Connect to Wi-Fi"
+    ],
+    [
+      "How-to guides",
+      "How to build an AD-R1M from scratch",
+      "2. How to set up the AD-R1M internal computer",
+      "2.2. Install on top of Kuiper Linux",
+      "2.2.4. Install system package"
+    ],
+    [
+      "How-to guides",
+      "How to build an AD-R1M from scratch",
+      "2. How to set up the AD-R1M internal computer",
+      "2.3. Keeping up to date"
+    ],
+    [
+      "How-to guides",
+      "NVIDIA\u00ae Jetson\u2122 AGX Orin and NVIDIA\u00ae Isaac\u2122 ROS Visual SLAM Integration",
+      "7) AD-R1M and NVIDIA\u00ae Isaac\u2122 ROS Visual SLAM setup"
+    ],
+    [
+      "How-to guides",
+      "NVIDIA\u00ae Jetson\u2122 AGX Orin and NVIDIA\u00ae Isaac\u2122 ROS Visual SLAM Integration",
+      "7) AD-R1M and NVIDIA\u00ae Isaac\u2122 ROS Visual SLAM setup",
+      "Network Configuration"
+    ],
+    [
+      "How-to guides",
+      "NVIDIA\u00ae Jetson\u2122 AGX Orin and NVIDIA\u00ae Isaac\u2122 ROS Visual SLAM Integration",
+      "3) Setup NVIDIA\u00ae Isaac\u2122 ROS on AGX Orin",
+      "3.1) Set locale"
+    ],
+    [
+      "How-to guides",
+      "NVIDIA\u00ae Jetson\u2122 AGX Orin and NVIDIA\u00ae Isaac\u2122 ROS Visual SLAM Integration",
+      "3) Setup NVIDIA\u00ae Isaac\u2122 ROS on AGX Orin",
+      "3.2) Add the universe repository"
+    ],
+    [
+      "How-to guides",
+      "NVIDIA\u00ae Jetson\u2122 AGX Orin and NVIDIA\u00ae Isaac\u2122 ROS Visual SLAM Integration",
+      "3) Setup NVIDIA\u00ae Isaac\u2122 ROS on AGX Orin",
+      "3.3) Setup ROS2 source"
+    ],
+    [
+      "How-to guides",
+      "NVIDIA\u00ae Jetson\u2122 AGX Orin and NVIDIA\u00ae Isaac\u2122 ROS Visual SLAM Integration",
+      "3) Setup NVIDIA\u00ae Isaac\u2122 ROS on AGX Orin",
+      "3.4) Install ROS2 packages"
+    ],
+    [
+      "How-to guides",
+      "NVIDIA\u00ae Jetson\u2122 AGX Orin and NVIDIA\u00ae Isaac\u2122 ROS Visual SLAM Integration",
+      "3) Setup NVIDIA\u00ae Isaac\u2122 ROS on AGX Orin",
+      "3.5) Check apt sources list"
+    ],
+    [
+      "How-to guides",
+      "NVIDIA\u00ae Jetson\u2122 AGX Orin and NVIDIA\u00ae Isaac\u2122 ROS Visual SLAM Integration",
+      "3) Setup NVIDIA\u00ae Isaac\u2122 ROS on AGX Orin",
+      "3.6) Configure nvidia-container-toolkit"
+    ],
+    [
+      "How-to guides",
+      "NVIDIA\u00ae Jetson\u2122 AGX Orin and NVIDIA\u00ae Isaac\u2122 ROS Visual SLAM Integration",
+      "3) Setup NVIDIA\u00ae Isaac\u2122 ROS on AGX Orin",
+      "3.7) Install Large File Storage for git"
+    ],
+    [
+      "How-to guides",
+      "NVIDIA\u00ae Jetson\u2122 AGX Orin and NVIDIA\u00ae Isaac\u2122 ROS Visual SLAM Integration",
+      "3) Setup NVIDIA\u00ae Isaac\u2122 ROS on AGX Orin",
+      "3.8) Create a Isaac ROS workspace"
+    ],
+    [
+      "How-to guides",
+      "NVIDIA\u00ae Jetson\u2122 AGX Orin and NVIDIA\u00ae Isaac\u2122 ROS Visual SLAM Integration",
+      "3) Setup NVIDIA\u00ae Isaac\u2122 ROS on AGX Orin",
+      "3.9) Setup the Isaac ROS workspace"
+    ],
+    [
+      "How-to guides",
+      "NVIDIA\u00ae Jetson\u2122 AGX Orin and NVIDIA\u00ae Isaac\u2122 ROS Visual SLAM Integration",
+      "3) Setup NVIDIA\u00ae Isaac\u2122 ROS on AGX Orin",
+      "3.10) Build the Isaac ROS workspace"
+    ],
+    [
+      "How-to guides",
+      "NVIDIA\u00ae Jetson\u2122 AGX Orin and NVIDIA\u00ae Isaac\u2122 ROS Visual SLAM Integration",
+      "3) Setup NVIDIA\u00ae Isaac\u2122 ROS on AGX Orin",
+      "3.11) Cleanup"
+    ],
+    [
+      "How-to guides",
+      "NVIDIA\u00ae Jetson\u2122 AGX Orin and NVIDIA\u00ae Isaac\u2122 ROS Visual SLAM Integration"
+    ],
+    [
+      "How-to guides",
+      "NVIDIA\u00ae Jetson\u2122 AGX Orin and NVIDIA\u00ae Isaac\u2122 ROS Visual SLAM Integration",
+      "Overview"
+    ],
+    [
+      "How-to guides",
+      "NVIDIA\u00ae Jetson\u2122 AGX Orin and NVIDIA\u00ae Isaac\u2122 ROS Visual SLAM Integration",
+      "Requirements"
+    ],
+    [
+      "How-to guides",
+      "NVIDIA\u00ae Jetson\u2122 AGX Orin and NVIDIA\u00ae Isaac\u2122 ROS Visual SLAM Integration",
+      "Getting Started"
+    ],
+    [
+      "How-to guides",
+      "NVIDIA\u00ae Jetson\u2122 AGX Orin and NVIDIA\u00ae Isaac\u2122 ROS Visual SLAM Integration",
+      "9) Map building for NAV2"
+    ],
+    [
+      "How-to guides",
+      "NVIDIA\u00ae Jetson\u2122 AGX Orin and NVIDIA\u00ae Isaac\u2122 ROS Visual SLAM Integration",
+      "9) Map building for NAV2",
+      "Saving the occupancy grid"
+    ],
+    [
+      "How-to guides",
+      "NVIDIA\u00ae Jetson\u2122 AGX Orin and NVIDIA\u00ae Isaac\u2122 ROS Visual SLAM Integration",
+      "9) Map building for NAV2",
+      "Post-processing the saved map"
+    ],
+    [
+      "How-to guides",
+      "NVIDIA\u00ae Jetson\u2122 AGX Orin and NVIDIA\u00ae Isaac\u2122 ROS Visual SLAM Integration",
+      "9) Map building for NAV2",
+      "Key parameters for Isaac ROS Visual SLAM-based maps"
+    ],
+    [
+      "How-to guides",
+      "NVIDIA\u00ae Jetson\u2122 AGX Orin and NVIDIA\u00ae Isaac\u2122 ROS Visual SLAM Integration",
+      "8) Launching AD-R1M and NVIDIA\u00ae Isaac\u2122 ROS Visual SLAM"
+    ],
+    [
+      "How-to guides",
+      "NVIDIA\u00ae Jetson\u2122 AGX Orin and NVIDIA\u00ae Isaac\u2122 ROS Visual SLAM Integration",
+      "5) NVIDIA\u00ae Isaac\u2122 ROS Visual SLAM and Intel\u00ae RealSense\u2122 setup and usage on NVIDIA Jetson\u2122 AGX Orin"
+    ],
+    [
+      "How-to guides",
+      "NVIDIA\u00ae Jetson\u2122 AGX Orin and NVIDIA\u00ae Isaac\u2122 ROS Visual SLAM Integration",
+      "5) NVIDIA\u00ae Isaac\u2122 ROS Visual SLAM and Intel\u00ae RealSense\u2122 setup and usage on NVIDIA Jetson\u2122 AGX Orin",
+      "5.1) Intel RealSense cameras"
+    ],
+    [
+      "How-to guides",
+      "NVIDIA\u00ae Jetson\u2122 AGX Orin and NVIDIA\u00ae Isaac\u2122 ROS Visual SLAM Integration",
+      "1) Linux installation on NVIDIA\u00ae Jetson\u2122 AGX Orin"
+    ],
+    [
+      "How-to guides",
+      "NVIDIA\u00ae Jetson\u2122 AGX Orin and NVIDIA\u00ae Isaac\u2122 ROS Visual SLAM Integration",
+      "1) Linux installation on NVIDIA\u00ae Jetson\u2122 AGX Orin",
+      "1.1) Linux host preparation"
+    ],
+    [
+      "How-to guides",
+      "NVIDIA\u00ae Jetson\u2122 AGX Orin and NVIDIA\u00ae Isaac\u2122 ROS Visual SLAM Integration",
+      "1) Linux installation on NVIDIA\u00ae Jetson\u2122 AGX Orin",
+      "1.2) NVIDIA Jetson AGX Orin DevKit preparation"
+    ],
+    [
+      "How-to guides",
+      "NVIDIA\u00ae Jetson\u2122 AGX Orin and NVIDIA\u00ae Isaac\u2122 ROS Visual SLAM Integration",
+      "1) Linux installation on NVIDIA\u00ae Jetson\u2122 AGX Orin",
+      "1.3) Installation procedure with NVIDIA SDK Manager"
+    ],
+    [
+      "How-to guides",
+      "NVIDIA\u00ae Jetson\u2122 AGX Orin and NVIDIA\u00ae Isaac\u2122 ROS Visual SLAM Integration",
+      "1) Linux installation on NVIDIA\u00ae Jetson\u2122 AGX Orin",
+      "1.4) NVIDIA Jetson AGX Orin Setup"
+    ],
+    [
+      "How-to guides",
+      "NVIDIA\u00ae Jetson\u2122 AGX Orin and NVIDIA\u00ae Isaac\u2122 ROS Visual SLAM Integration",
+      "4) Setup NVIDIA\u00ae Isaac\u2122 ROS Visual SLAM",
+      "4.1) Clone isaac_ros_common"
+    ],
+    [
+      "How-to guides",
+      "NVIDIA\u00ae Jetson\u2122 AGX Orin and NVIDIA\u00ae Isaac\u2122 ROS Visual SLAM Integration",
+      "4) Setup NVIDIA\u00ae Isaac\u2122 ROS Visual SLAM",
+      "4.2) Download quickstart data from NGC (NVIDIA GPU Cloud)"
+    ],
+    [
+      "How-to guides",
+      "NVIDIA\u00ae Jetson\u2122 AGX Orin and NVIDIA\u00ae Isaac\u2122 ROS Visual SLAM Integration",
+      "4) Setup NVIDIA\u00ae Isaac\u2122 ROS Visual SLAM",
+      "4.3) Build isaac_ros_visual_slam"
+    ],
+    [
+      "How-to guides",
+      "NVIDIA\u00ae Jetson\u2122 AGX Orin and NVIDIA\u00ae Isaac\u2122 ROS Visual SLAM Integration",
+      "6) AD-R1M and NVIDIA\u00ae Jetson\u2122 AGX Orin: hardware setup"
+    ],
+    [
+      "How-to guides",
+      "NVIDIA\u00ae Jetson\u2122 AGX Orin and NVIDIA\u00ae Isaac\u2122 ROS Visual SLAM Integration",
+      "2) Setup required packages on NVIDIA\u00ae Jetson\u2122 AGX Orin"
+    ],
+    [
+      "How-to guides",
+      "NVIDIA\u00ae Jetson\u2122 AGX Orin and NVIDIA\u00ae Isaac\u2122 ROS Visual SLAM Integration",
+      "10) AD-R1M Gazebo simulation"
+    ],
+    [
+      "Tutorials",
+      "AD-R1M ROS2 Examples"
+    ],
+    [
+      "Tutorials",
+      "AD-R1M ROS2 Examples",
+      "Mapping with SLAM Toolbox"
+    ],
+    [
+      "Tutorials",
+      "AD-R1M ROS2 Examples",
+      "Mapping with SLAM Toolbox",
+      "Starting the Mapping Session"
+    ],
+    [
+      "Tutorials",
+      "AD-R1M ROS2 Examples",
+      "Mapping with SLAM Toolbox",
+      "Mapping Process"
+    ],
+    [
+      "Tutorials",
+      "AD-R1M ROS2 Examples",
+      "Mapping with SLAM Toolbox",
+      "Saving the Map"
+    ],
+    [
+      "Tutorials",
+      "AD-R1M ROS2 Examples",
+      "Mapping with SLAM Toolbox",
+      "SLAM Configuration"
+    ],
+    [
+      "Tutorials",
+      "AD-R1M ROS2 Examples",
+      "Localization"
+    ],
+    [
+      "Tutorials",
+      "AD-R1M ROS2 Examples",
+      "Localization",
+      "Starting Localization"
+    ],
+    [
+      "Tutorials",
+      "AD-R1M ROS2 Examples",
+      "Localization",
+      "Setting Initial Pose (AMCL only)"
+    ],
+    [
+      "Tutorials",
+      "AD-R1M ROS2 Examples",
+      "Localization",
+      "AMCL Topics"
+    ],
+    [
+      "Tutorials",
+      "AD-R1M ROS2 Examples",
+      "Autonomous Navigation with Nav2"
+    ],
+    [
+      "Tutorials",
+      "AD-R1M ROS2 Examples",
+      "Autonomous Navigation with Nav2",
+      "Starting Navigation"
+    ],
+    [
+      "Tutorials",
+      "AD-R1M ROS2 Examples",
+      "Autonomous Navigation with Nav2",
+      "Sending Navigation Goals"
+    ],
+    [
+      "Tutorials",
+      "AD-R1M ROS2 Examples",
+      "Autonomous Navigation with Nav2",
+      "Navigation Topics"
+    ],
+    [
+      "Tutorials",
+      "AD-R1M ROS2 Examples",
+      "Autonomous Navigation with Nav2",
+      "Nav2 Configuration"
+    ],
+    [
+      "Tutorials",
+      "AD-R1M ROS2 Examples",
+      "ROS 2 Topics Reference"
+    ],
+    [
+      "Tutorials",
+      "AD-R1M ROS2 Examples",
+      "Waypoint Following"
+    ],
+    [
+      "Tutorials",
+      "AD-R1M ROS2 Examples",
+      "Waypoint Following",
+      "Python Waypoint Example"
+    ],
+    [
+      "Tutorials",
+      "AD-R1M ROS2 Examples",
+      "Waypoint Following",
+      "Command Line Waypoint Navigation"
+    ],
+    [
+      "Tutorials",
+      "AD-R1M ROS2 Examples",
+      "Nav2 Custom Actions"
+    ],
+    [
+      "Tutorials",
+      "AD-R1M ROS2 Examples",
+      "Nav2 Custom Actions",
+      "Custom Action Plugin Structure"
+    ],
+    [
+      "Tutorials",
+      "AD-R1M ROS2 Examples",
+      "Nav2 Custom Actions",
+      "Lift Control Integration"
+    ],
+    [
+      "Tutorials",
+      "AD-R1M ROS2 Examples",
+      "Multi-Robot Setup"
+    ],
+    [
+      "Tutorials",
+      "AD-R1M ROS2 Examples",
+      "Multi-Robot Setup",
+      "Launching Multiple Robots"
+    ],
+    [
+      "Tutorials",
+      "AD-R1M ROS2 Examples",
+      "Multi-Robot Setup",
+      "RViz for Multiple Robots"
+    ],
+    [
+      "Tutorials",
+      "AD-R1M ROS2 Examples",
+      "Stopping Services"
+    ],
+    [
+      "Reference",
+      "AD-R1M Specifications"
+    ],
+    [
+      "Reference",
+      "AD-R1M Specifications",
+      "Hardware components"
+    ],
+    [
+      "Reference",
+      "AD-R1M Specifications",
+      "Hardware components",
+      "Hardware add-ons"
+    ],
+    [
+      "Reference",
+      "AD-R1M Specifications",
+      "Software stack"
+    ],
+    [
+      "Reference",
+      "AD-R1M Specifications",
+      "Mechanical specifications"
+    ],
+    [
+      "Reference",
+      "AD-R1M Specifications",
+      "Drive system specifications"
+    ],
+    [
+      "Reference",
+      "AD-R1M Specifications",
+      "Battery power specifications"
+    ],
+    [
+      "Reference",
+      "AD-R1M Specifications",
+      "Sensor specifications"
+    ],
+    [
+      "Reference",
+      "AD-R1M Specifications",
+      "Electrical specifications"
+    ],
+    [
+      "How-to guides"
+    ],
+    [
+      "How-to guides",
+      "Robot applications"
+    ],
+    [
+      "How-to guides",
+      "Setup guides"
+    ],
+    [
+      "How-to guides",
+      "Setup guides",
+      "Base AD-R1M (Raspberry Pi 5)"
+    ],
+    [
+      "How-to guides",
+      "Setup guides",
+      "AD-R1M + NVIDIA\u00ae Jetson\u2122 AGX Orin"
+    ],
+    [
+      "Tutorials"
+    ],
+    [
+      "Explanation",
+      "AD-R1M ROS2 Architecture"
+    ],
+    [
+      "Explanation",
+      "AD-R1M ROS2 Architecture",
+      "Overview"
+    ],
+    [
+      "Explanation",
+      "AD-R1M ROS2 Architecture",
+      "System Architecture"
+    ],
+    [
+      "Explanation",
+      "AD-R1M ROS2 Architecture",
+      "Components",
+      "Drive System and Odometry"
+    ],
+    [
+      "Explanation",
+      "AD-R1M ROS2 Architecture",
+      "Components",
+      "Drive System and Odometry",
+      "Using diff_drive_controller Odometry Directly (Without EKF)"
+    ],
+    [
+      "Explanation",
+      "AD-R1M ROS2 Architecture",
+      "Components",
+      "Drive System and Odometry",
+      "CANOpen Motor Control Integration"
+    ],
+    [
+      "Explanation",
+      "AD-R1M ROS2 Architecture",
+      "Components",
+      "IMU (Inertial Measurement Unit)"
+    ],
+    [
+      "Explanation",
+      "AD-R1M ROS2 Architecture",
+      "Components",
+      "Time-of-Flight Camera"
+    ],
+    [
+      "Explanation",
+      "AD-R1M ROS2 Architecture",
+      "Components",
+      "Remote Control Interface"
+    ],
+    [
+      "Explanation",
+      "AD-R1M ROS2 Architecture",
+      "Components",
+      "Command Multiplexer"
+    ],
+    [
+      "Explanation",
+      "AD-R1M ROS2 Architecture",
+      "Components",
+      "Mapping and Localization"
+    ],
+    [
+      "Explanation",
+      "AD-R1M ROS2 Architecture",
+      "Components",
+      "Autonomous Navigation"
+    ],
+    [
+      "Explanation",
+      "AD-R1M ROS2 Architecture",
+      "Components",
+      "High-Level Control (Example Scripts)"
+    ],
+    [
+      "Explanation",
+      "AD-R1M ROS2 Architecture",
+      "Visualization and Manual Control",
+      "RViz Visualization"
+    ],
+    [
+      "Explanation",
+      "AD-R1M ROS2 Architecture",
+      "Visualization and Manual Control",
+      "Manual Control"
+    ],
+    [
+      "Explanation",
+      "AD-R1M ROS2 Architecture",
+      "Visualization and Manual Control",
+      "Reference Code and Documentation"
+    ],
+    [
+      "AD-R1M Robot Platform"
+    ],
+    [
+      "AD-R1M Robot Platform",
+      "In this documentation"
+    ],
+    [
+      "AD-R1M Robot Platform",
+      "Features"
+    ],
+    [
+      "AD-R1M Robot Platform",
+      "Components"
+    ],
+    [
+      "AD-R1M Robot Platform",
+      "Applications"
+    ],
+    [
+      "AD-R1M Robot Platform",
+      "System Architecture"
+    ],
+    [
+      "AD-R1M Robot Platform",
+      "Repository"
+    ],
+    [
+      "AD-R1M Robot Platform",
+      "Help and Support"
+    ],
+    [
+      "ad_r1m documentation"
+    ],
+    [
+      "How-to guides",
+      "AD-R1M Troubleshooting"
+    ],
+    [
+      "How-to guides",
+      "AD-R1M Troubleshooting",
+      "Remote Control Issues",
+      "Radio Connection Problems"
+    ],
+    [
+      "How-to guides",
+      "AD-R1M Troubleshooting",
+      "Remote Control Issues",
+      "Telemetry Status Interpretation"
+    ],
+    [
+      "How-to guides",
+      "AD-R1M Troubleshooting",
+      "CAN Interface Issues"
+    ],
+    [
+      "How-to guides",
+      "AD-R1M Troubleshooting",
+      "CAN Interface Issues",
+      "Common CAN Error Messages"
+    ],
+    [
+      "How-to guides",
+      "AD-R1M Troubleshooting",
+      "IMU Issues",
+      "IMU Not Publishing"
+    ],
+    [
+      "How-to guides",
+      "AD-R1M Troubleshooting",
+      "IMU Issues",
+      "Common IMU Issues"
+    ],
+    [
+      "How-to guides",
+      "AD-R1M Troubleshooting",
+      "ToF Camera Issues",
+      "Camera Not Working"
+    ],
+    [
+      "How-to guides",
+      "AD-R1M Troubleshooting",
+      "ToF Camera Issues",
+      "Common Camera Issues"
+    ],
+    [
+      "How-to guides",
+      "AD-R1M Troubleshooting",
+      "Docker Container Issues",
+      "Container Not Starting"
+    ],
+    [
+      "How-to guides",
+      "AD-R1M Troubleshooting",
+      "Docker Container Issues",
+      "Common Docker Issues"
+    ],
+    [
+      "How-to guides",
+      "AD-R1M Troubleshooting",
+      "Docker Container Issues",
+      "Restart Services"
+    ],
+    [
+      "How-to guides",
+      "AD-R1M Troubleshooting",
+      "Navigation Issues",
+      "Navigation Not Working"
+    ],
+    [
+      "How-to guides",
+      "AD-R1M Troubleshooting",
+      "Navigation Issues",
+      "Common Navigation Problems"
+    ],
+    [
+      "How-to guides",
+      "AD-R1M Troubleshooting",
+      "Navigation Issues",
+      "Localization Issues"
+    ],
+    [
+      "How-to guides",
+      "AD-R1M Troubleshooting",
+      "Transform (TF) Issues",
+      "Check TF Tree"
+    ],
+    [
+      "How-to guides",
+      "AD-R1M Troubleshooting",
+      "Transform (TF) Issues",
+      "Common TF Errors"
+    ],
+    [
+      "How-to guides",
+      "AD-R1M Troubleshooting",
+      "Network and Communication Issues",
+      "RViz Can\u2019t Connect to Robot"
+    ],
+    [
+      "How-to guides",
+      "AD-R1M Troubleshooting",
+      "Network and Communication Issues",
+      "Topics Not Visible"
+    ],
+    [
+      "How-to guides",
+      "AD-R1M Troubleshooting",
+      "Power and Battery Issues"
+    ],
+    [
+      "How-to guides",
+      "AD-R1M Troubleshooting",
+      "System Recovery",
+      "Full System Reset"
+    ],
+    [
+      "How-to guides",
+      "AD-R1M Troubleshooting",
+      "System Recovery",
+      "Reflashing the SD Card"
+    ],
+    [
+      "How-to guides",
+      "AD-R1M Troubleshooting",
+      "Getting Help"
+    ],
+    [
+      "How-to guides",
+      "AD-R1M Use Case Examples"
+    ],
+    [
+      "How-to guides",
+      "AD-R1M Use Case Examples",
+      "IMU Data Logging"
+    ],
+    [
+      "How-to guides",
+      "AD-R1M Use Case Examples",
+      "IMU Data Logging",
+      "Real-Time IMU Recording"
+    ],
+    [
+      "How-to guides",
+      "AD-R1M Use Case Examples",
+      "IMU Data Logging",
+      "Playback and Analysis"
+    ],
+    [
+      "How-to guides",
+      "AD-R1M Use Case Examples",
+      "IMU Data Logging",
+      "Python IMU Analysis Script"
+    ],
+    [
+      "How-to guides",
+      "AD-R1M Use Case Examples",
+      "Multi-Camera Recording Setup"
+    ],
+    [
+      "How-to guides",
+      "AD-R1M Use Case Examples",
+      "Multi-Camera Recording Setup",
+      "Recording ToF Camera Data"
+    ],
+    [
+      "How-to guides",
+      "AD-R1M Use Case Examples",
+      "Multi-Camera Recording Setup",
+      "Recording LaserScan Data"
+    ],
+    [
+      "How-to guides",
+      "AD-R1M Use Case Examples",
+      "Multi-Camera Recording Setup",
+      "Multi-Sensor Synchronized Recording"
+    ],
+    [
+      "How-to guides",
+      "AD-R1M Use Case Examples",
+      "Autonomous Patrol Mission"
+    ],
+    [
+      "How-to guides",
+      "AD-R1M Use Case Examples",
+      "Autonomous Patrol Mission",
+      "Patrol Script Example"
+    ],
+    [
+      "How-to guides",
+      "AD-R1M Use Case Examples",
+      "Object Tracking and Following"
+    ],
+    [
+      "How-to guides",
+      "AD-R1M Use Case Examples",
+      "Object Tracking and Following",
+      "Follow Point Example"
+    ],
+    [
+      "How-to guides",
+      "AD-R1M Use Case Examples",
+      "Odometry Evaluation"
+    ],
+    [
+      "How-to guides",
+      "AD-R1M Use Case Examples",
+      "Odometry Evaluation",
+      "Odometry Comparison Script"
+    ],
+    [
+      "How-to guides",
+      "AD-R1M Use Case Examples",
+      "Low-Level Motor Control (Without ROS2)"
+    ],
+    [
+      "How-to guides",
+      "AD-R1M Use Case Examples",
+      "Low-Level Motor Control (Without ROS2)",
+      "Python CANopen Example"
+    ],
+    [
+      "How-to guides",
+      "AD-R1M Use Case Examples",
+      "Battery Monitoring Application"
+    ],
+    [
+      "How-to guides",
+      "AD-R1M Use Case Examples",
+      "Battery Monitoring Application",
+      "Battery Monitor Node"
+    ],
+    [
+      "Tutorials",
+      "AD-R1M Gazebo Simulation with Docker"
+    ],
+    [
+      "Tutorials",
+      "AD-R1M Gazebo Simulation with Docker",
+      "Prerequisites"
+    ],
+    [
+      "Tutorials",
+      "AD-R1M Gazebo Simulation with Docker",
+      "Get the image"
+    ],
+    [
+      "Tutorials",
+      "AD-R1M Gazebo Simulation with Docker",
+      "Run the simulation"
+    ],
+    [
+      "Tutorials",
+      "AD-R1M Gazebo Simulation with Docker",
+      "Troubleshooting"
+    ],
+    [
+      "Tutorials",
+      "AD-R1M Gazebo Simulation with Docker",
+      "See also"
+    ],
+    [
+      "Tutorials",
+      "AD-R1M Quick Start Guide"
+    ],
+    [
+      "Tutorials",
+      "AD-R1M Quick Start Guide",
+      "Power On"
+    ],
+    [
+      "Tutorials",
+      "AD-R1M Quick Start Guide",
+      "Remote Control"
+    ],
+    [
+      "Tutorials",
+      "AD-R1M Quick Start Guide",
+      "Connect to the robot using SSH"
+    ],
+    [
+      "Tutorials",
+      "AD-R1M Quick Start Guide",
+      "Connect the robot to your WiFi network"
+    ],
+    [
+      "Tutorials",
+      "AD-R1M Quick Start Guide",
+      "Prepare software on your computer"
+    ],
+    [
+      "Tutorials",
+      "AD-R1M Quick Start Guide",
+      "Visualize the robot using Rviz"
+    ],
+    [
+      "Tutorials",
+      "AD-R1M Quick Start Guide",
+      "Control the robot using a keyboard"
+    ],
+    [
+      "Tutorials",
+      "AD-R1M Quick Start Guide",
+      "Next Steps"
+    ],
+    [
+      "Reference"
+    ],
+    [
+      "Reference",
+      "AD-R1M Software Guide"
+    ],
+    [
+      "Reference",
+      "AD-R1M Software Guide",
+      "Overview"
+    ],
+    [
+      "Reference",
+      "AD-R1M Software Guide",
+      "Software Downloads",
+      "AD-R1M Software Package"
+    ],
+    [
+      "Reference",
+      "AD-R1M Software Guide",
+      "Software Downloads",
+      "Prerequisites"
+    ],
+    [
+      "Reference",
+      "AD-R1M Software Guide",
+      "Installation",
+      "SD Card Setup"
+    ],
+    [
+      "Reference",
+      "AD-R1M Software Guide",
+      "Installation",
+      "First Boot Configuration"
+    ],
+    [
+      "Reference",
+      "AD-R1M Software Guide",
+      "Installation",
+      "Docker Setup"
+    ],
+    [
+      "Reference",
+      "AD-R1M Software Guide",
+      "Software Operation"
+    ],
+    [
+      "Reference",
+      "AD-R1M Software Guide",
+      "Software Operation",
+      "AD-R1M CLI"
+    ],
+    [
+      "Reference",
+      "AD-R1M Software Guide",
+      "Software Operation",
+      "Starting Services Manually"
+    ],
+    [
+      "Reference",
+      "AD-R1M Software Guide",
+      "Software Operation",
+      "Verifying Operation"
+    ],
+    [
+      "Reference",
+      "AD-R1M Software Guide",
+      "Software Operation",
+      "RViz Visualization"
+    ],
+    [
+      "Reference",
+      "AD-R1M Software Guide",
+      "Docker Compose Architecture"
+    ],
+    [
+      "Reference",
+      "AD-R1M Software Guide",
+      "Docker Compose Architecture",
+      "Base Services (No Profile)"
+    ],
+    [
+      "Reference",
+      "AD-R1M Software Guide",
+      "Docker Compose Architecture",
+      "Profile-Based Services"
+    ],
+    [
+      "Reference",
+      "AD-R1M Software Guide",
+      "Docker Compose Architecture",
+      "One-Off Services"
+    ],
+    [
+      "Reference",
+      "AD-R1M Software Guide",
+      "Docker Compose Architecture",
+      "Volume Mounts"
+    ],
+    [
+      "Reference",
+      "AD-R1M Software Guide",
+      "ROS 2 Components"
+    ],
+    [
+      "Reference",
+      "AD-R1M Software Guide",
+      "ROS 2 Components",
+      "IMU (ADIS16470)"
+    ],
+    [
+      "Reference",
+      "AD-R1M Software Guide",
+      "ROS 2 Components",
+      "ToF Camera (ADTF3175D)"
+    ],
+    [
+      "Reference",
+      "AD-R1M Software Guide",
+      "ROS 2 Components",
+      "Motor Control (CANopen)"
+    ],
+    [
+      "Reference",
+      "AD-R1M Software Guide",
+      "ROS 2 Components",
+      "CRSF Remote Control"
+    ],
+    [
+      "Reference",
+      "AD-R1M Software Guide",
+      "Development and Debugging",
+      "Viewing Logs"
+    ],
+    [
+      "Reference",
+      "AD-R1M Software Guide",
+      "Development and Debugging",
+      "Restart Services"
+    ],
+    [
+      "Reference",
+      "AD-R1M Software Guide",
+      "Development and Debugging",
+      "Stop All Services"
+    ],
+    [
+      "Reference",
+      "AD-R1M Software Guide",
+      "Development and Debugging",
+      "Interactive Container"
+    ],
+    [
+      "Reference",
+      "AD-R1M Software Guide",
+      "Detailed Guides"
+    ],
+    [
+      "Tutorials",
+      "AD-R1M ROS 2 Getting Started"
+    ],
+    [
+      "Tutorials",
+      "AD-R1M ROS 2 Getting Started",
+      "Host PC ROS 2 Installation"
+    ],
+    [
+      "Tutorials",
+      "AD-R1M ROS 2 Getting Started",
+      "Communicating with the Robot"
+    ],
+    [
+      "Tutorials",
+      "AD-R1M ROS 2 Getting Started",
+      "RViz Visualization"
+    ],
+    [
+      "Tutorials",
+      "AD-R1M ROS 2 Getting Started",
+      "Tips and Best Practices"
+    ],
+    [
+      "doc"
+    ],
+    [
+      "Tutorials",
+      "Writing Your Own ROS 2 Nodes for AD-R1M"
+    ],
+    [
+      "Tutorials",
+      "Writing Your Own ROS 2 Nodes for AD-R1M",
+      "Development Environment Setup",
+      "Setting Up Your Workspace"
+    ],
+    [
+      "Tutorials",
+      "Writing Your Own ROS 2 Nodes for AD-R1M",
+      "Development Environment Setup",
+      "Package Structure"
+    ],
+    [
+      "Tutorials",
+      "Writing Your Own ROS 2 Nodes for AD-R1M",
+      "Example: Creating a Lift Control Node"
+    ],
+    [
+      "Tutorials",
+      "Writing Your Own ROS 2 Nodes for AD-R1M",
+      "Example: Creating a Lift Control Node",
+      "Lift Service Definition"
+    ],
+    [
+      "Tutorials",
+      "Writing Your Own ROS 2 Nodes for AD-R1M",
+      "Example: Creating a Lift Control Node",
+      "Lift Server Node (Python)"
+    ],
+    [
+      "Tutorials",
+      "Writing Your Own ROS 2 Nodes for AD-R1M",
+      "Example: Creating a Lift Control Node",
+      "Lift Client Node (Python)"
+    ],
+    [
+      "Tutorials",
+      "Writing Your Own ROS 2 Nodes for AD-R1M",
+      "Creating a Publisher Node",
+      "Example: Custom Status Publisher"
+    ],
+    [
+      "Tutorials",
+      "Writing Your Own ROS 2 Nodes for AD-R1M",
+      "Creating a Subscriber Node",
+      "Example: Velocity Monitor"
+    ],
+    [
+      "Tutorials",
+      "Writing Your Own ROS 2 Nodes for AD-R1M",
+      "Creating an Action Server"
+    ],
+    [
+      "Tutorials",
+      "Writing Your Own ROS 2 Nodes for AD-R1M",
+      "Creating an Action Server",
+      "Example: Dock Action Server"
+    ],
+    [
+      "Tutorials",
+      "Writing Your Own ROS 2 Nodes for AD-R1M",
+      "Integrating with Nav2",
+      "Using the BasicNavigator"
+    ],
+    [
+      "Tutorials",
+      "Writing Your Own ROS 2 Nodes for AD-R1M",
+      "Building and Installing Your Package"
+    ],
+    [
+      "Tutorials",
+      "Writing Your Own ROS 2 Nodes for AD-R1M",
+      "Creating a Launch File"
+    ],
+    [
+      "Tutorials",
+      "Writing Your Own ROS 2 Nodes for AD-R1M",
+      "Best Practices"
+    ],
+    [
+      "How-to guides",
+      "How to build an AD-R1M from scratch"
+    ],
+    [
+      "Explanation"
+    ]
+  ]
+}
