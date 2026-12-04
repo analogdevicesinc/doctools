@@ -1299,6 +1299,14 @@ body:has(> .chat[data-shown="true"]) .localtoc {
   }
 }
 
+.chat-model-popup:has(> .chat-model-list[hidden]) {
+  padding-top: 2.875rem;
+}
+
+.chat-model-group:first-child .chat-model-provider {
+  padding-right: 6rem;
+}
+
 .chat-model-provider {
   display: flex;
   align-items: center;
@@ -1358,17 +1366,20 @@ body:has(> .chat[data-shown="true"]) .localtoc {
 }
 
 .chat-model-add {
+  position: absolute;
+  top: .625rem;
+  right: .625rem;
+  z-index: 1;
   display: flex;
-  flex: none;
   align-items: center;
   gap: .125rem;
   height: 1.5rem;
-  margin-right: .25rem;
   padding: 0 .5rem 0 .25rem;
   font-weight: 600;
   color: var(--bg-color2);
   background: var(--accent-color);
   border-radius: 1rem;
+  box-shadow: 0 0 .5em .5em var(--bg-color2);
 
   &::before {
     @include icon("plus", .875rem);
@@ -1418,13 +1429,24 @@ body:has(> .chat[data-shown="true"]) .localtoc {
 }
 
 .chat-model-editor {
+  position: absolute;
+  top: .375rem;
+  right: .375rem;
+  left: .375rem;
+  z-index: 2;
   display: flex;
-  flex: none;
   align-items: center;
   height: 2.125rem;
-  margin-top: .25rem;
   gap: .375rem;
   padding: 0 .125rem;
+  background: var(--bg-color2);
+  box-shadow: 0 0 .5em .5em var(--bg-color2);
+  transition: opacity .15s ease, transform .15s ease;
+
+  &[inert] {
+    opacity: 0;
+    transform: translateY(-.25rem);
+  }
 
   input {
     flex: 1;
