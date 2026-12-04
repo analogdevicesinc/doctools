@@ -924,7 +924,7 @@ export class LLM {
     state = app.state
     this.open = false
     this.expanded = false
-    this.effort = false
+    this.effort = app.domain.get_settings().llm?.effort === true
     this.views = new Map() // session id: view
     this.construct()
     // the links are rebuilt for this site once the metadata is in
@@ -961,9 +961,9 @@ export class LLM {
   }
   set_effort (effort) {
     this.effort = effort
+    this.parent.domain.update_settings(s => { (s.llm ??= {}).effort = effort })
     for (const level of this.$.effort.querySelectorAll('button'))
       level.ariaPressed = String(level.dataset.effort === String(effort))
-    this.models.button.dataset.effort = effort
   }
   is_active (session) {
     return session.id === this.store.activeId

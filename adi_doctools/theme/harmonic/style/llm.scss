@@ -1172,11 +1172,6 @@ $chat-resize: left .2s ease, width .2s ease, padding .2s ease;
     &[data-empty="true"] {
       border-style: dashed;
     }
-
-    &[data-effort="true"] {
-      color: var(--accent-color);
-      border-color: var(--accent-color);
-    }
   }
 
   .chat-send {
