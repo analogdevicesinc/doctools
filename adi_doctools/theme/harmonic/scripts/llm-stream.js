@@ -394,7 +394,35 @@ const captchaToken = signal => {
   }))
 }
 
-export function kapaStream (turns, onEvent, onEnd, {thinking} = {}) {
+const kapaPost = (path, token, body, signal) => fetch(`${KAPA_PROXY}/${path}`, {
+  method: 'POST',
+  headers: {
+    'Content-Type': 'application/json',
+    'X-HCAPTCHA-TOKEN': token,
+    'X-WEBSITE-ID': KAPA_INTEGRATION,
+  },
+  body: JSON.stringify({...body, user: {}}),
+  signal,
+})
+
+/* Request a signed URL, PUT the file and validate it. Resolves to its id. */
+async function kapaUpload ({file, name}, signal) {
+  const ok = response => {
+    if (!response.ok)
+      throw new Error(`${name}: HTTP ${response.status}`)
+    return response
+  }
+  const upload = await ok(await kapaPost('files/', await captchaToken(signal),
+    {file_name: name, file_size: file.size}, signal)).json()
+  ok(await fetch(upload.upload_url, {method: 'PUT', headers: {'Content-Type': upload.file_type ?? ''}, body: file, signal}))
+  const {is_valid, error_type} = await ok(await kapaPost('files/validate/', await captchaToken(signal),
+    {file_id: upload.id}, signal)).json()
+  if (!is_valid)
+    throw new Error(`${name}: ${error_type}`)
+  return upload.id
+}
+
+export function kapaStream (turns, onEvent, onEnd, {thinking, page, images = []} = {}) {
   const controller = new AbortController()
   const turn = turns[turns.length - 1]
   const thread = turns.slice(0, -1).flatMap(t => t.events)
@@ -429,25 +457,18 @@ export function kapaStream (turns, onEvent, onEnd, {thinking} = {}) {
     let stopped = false
     let reader
     try {
+      const files = []
+      for (const image of images)
+        files.push(await kapaUpload(image, controller.signal))
       const token = await captchaToken(controller.signal)
-      const url = thread ? `${KAPA_PROXY}/thread/${encodeURIComponent(thread)}/chat/stream/` :
-                           `${KAPA_PROXY}/chat/stream/`
-      const response = await fetch(url, {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          'X-HCAPTCHA-TOKEN': token,
-          'X-WEBSITE-ID': KAPA_INTEGRATION,
-        },
-        body: JSON.stringify({
-          query: turn.user,
-          mode: thinking ? 'deep_thinking' : 'default',
-          user: {},
-          metadata: {origin_url: location.origin + location.pathname},
-          ...thread ? {thread_id: thread} : {},
-        }),
-        signal: controller.signal,
-      })
+      const path = thread ? `thread/${encodeURIComponent(thread)}/chat/stream/` : 'chat/stream/'
+      const response = await kapaPost(path, token, {
+        query: turn.user,
+        mode: thinking ? 'deep_thinking' : 'default',
+        ...files.length ? {files} : {},
+        metadata: page ? {origin_url: location.origin + location.pathname} : {},
+        ...thread ? {thread_id: thread} : {},
+      }, controller.signal)
       if (!response.ok)
         throw new Error(response.status === 429 ? TOO_MANY_REQUESTS : `HTTP ${response.status}`)
       reader = response.body.getReader()
