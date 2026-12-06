@@ -26,18 +26,17 @@ export function createModelSelector (domain) {
   const models = () => [...builtins, ...(settings().models || [])]
   const selected = () => models().find(m => m.id === (settings().model ?? builtins[0]?.id))
   const apiKey = endpoint => settings().keys?.[endpoint]
-  const button = DOM.new('button', {className: 'chat-model', type: 'button', title: 'Model', ariaExpanded: 'false', ariaHasPopup: 'dialog'})
+  const button = DOM.new('button', {className: 'chat-model', type: 'button', title: 'Model', textContent: 'Model', ariaExpanded: 'false', ariaHasPopup: 'dialog'})
   const popup = DOM.new('div', {className: 'chat-model-popup', role: 'dialog', ariaLabel: 'Model'})
   const cancel = DOM.new('div', {className: 'chat-model-cancel', hidden: true})
   const list = DOM.new('div', {className: 'chat-model-list'})
-  const add = DOM.new('button', {className: 'chat-model-add', type: 'button', textContent: 'Add model gateway'})
-  const editor = DOM.new('form', {className: 'chat-model-editor', hidden: true})
+  const add = DOM.new('button', {className: 'chat-model-add', type: 'button', title: 'Add model gateway', textContent: 'Gateway'})
+  const editor = DOM.new('form', {className: 'chat-model-editor', inert: true})
   const input = DOM.new('input', {type: 'text', inputMode: 'url', placeholder: 'Responses API URL', ariaLabel: 'Model server URL', autocomplete: 'url', spellcheck: false})
   const keyInput = DOM.new('input', {type: 'password', placeholder: 'API key', ariaLabel: 'Model server API key', autocomplete: 'off', spellcheck: false})
   const set = DOM.new('button', {className: 'chat-model-set', type: 'submit', title: 'Set'})
   editor.append(input, keyInput, set)
-  const divider = DOM.new('span', {className: 'chat-model-divider', role: 'separator'})
-  popup.append(list, divider, add, editor)
+  popup.append(add, list, editor)
   document.body.append(cancel, popup)
   let editing = null
 
@@ -47,8 +46,7 @@ export function createModelSelector (domain) {
     button.ariaExpanded = 'false'
   }
   const closeEditor = () => {
-    editor.hidden = true
-    add.hidden = false
+    editor.inert = true
     editing = null
   }
   const edit = endpoint => {
@@ -56,8 +54,7 @@ export function createModelSelector (domain) {
     input.value = endpoint || ''
     keyInput.value = apiKey(endpoint) || ''
     input.ariaInvalid = 'false'
-    add.hidden = true
-    editor.hidden = false
+    editor.inert = false
     input.focus()
     input.select()
   }
@@ -108,12 +105,12 @@ export function createModelSelector (domain) {
   }
   const render = () => {
     const active = selected()
-    button.textContent = active?.name || 'Model'
+    button.title = active?.name || 'Model'
     button.dataset.empty = !active
     const groups = new Map()
     for (const model of models())
       groups.set(model.endpoint || '', [...groups.get(model.endpoint || '') || [], model])
-    list.hidden = divider.hidden = !groups.size
+    list.hidden = !groups.size
     list.replaceChildren(...[...groups].map(([endpoint, entries]) => group(endpoint, entries, active)))
   }
   const open = (configure = false) => {
@@ -171,7 +168,7 @@ export function createModelSelector (domain) {
     set.disabled = input.disabled = keyInput.disabled = false
     set.ariaBusy = 'false'
     set.title = 'Set'
-    if (!editor.hidden)
+    if (!editor.inert)
       input.focus()
   })
   input.addEventListener('input', () => { input.ariaInvalid = 'false' })
@@ -182,7 +179,7 @@ export function createModelSelector (domain) {
     if (e.key === 'Escape') {
       e.preventDefault()
       e.stopPropagation()
-      if (!editor.hidden && models().length) {
+      if (!editor.inert && models().length) {
         closeEditor()
         ;(list.querySelector('[aria-pressed="true"]') || add).focus()
       } else {
@@ -190,7 +187,7 @@ export function createModelSelector (domain) {
         button.focus()
       }
     } else if ((e.key === 'ArrowDown' || e.key === 'ArrowUp') && e.target !== input && e.target !== keyInput) {
-      const items = [...popup.querySelectorAll('.chat-model-option, .chat-model-action, .chat-model-add')]
+      const items = [...popup.querySelectorAll('.chat-model-option, .chat-model-action, .chat-model-add, .chat-effort button')]
         .filter(el => el.offsetParent)
       const i = items.indexOf(document.activeElement)
       items[(i + (e.key === 'ArrowDown' ? 1 : -1) + items.length) % items.length]?.focus()

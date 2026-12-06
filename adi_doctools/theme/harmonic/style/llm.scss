@@ -1145,13 +1145,13 @@ $chat-resize: left .2s ease, width .2s ease, padding .2s ease;
   }
 
   .chat-model {
-    min-width: 0;
-    max-width: 12rem;
+    display: flex;
+    flex: none;
+    align-items: center;
+    gap: .35rem;
     height: 2rem;
-    padding: 0 .75rem;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
+    margin-left: auto;
+    padding: 0 .75rem 0 .5rem;
     font: inherit;
     font-size: .85em;
     color: var(--text-color2);
@@ -1159,6 +1159,10 @@ $chat-resize: left .2s ease, width .2s ease, padding .2s ease;
     border-radius: 1rem;
     cursor: pointer;
     transition: color .2s ease, background-color .2s ease, border-color .2s ease;
+
+    &::before {
+      @include icon("effort", 1.1rem);
+    }
 
     &:hover, &[aria-expanded="true"] {
       color: var(--text-color1);
@@ -1170,38 +1174,8 @@ $chat-resize: left .2s ease, width .2s ease, padding .2s ease;
     }
   }
 
-  .chat-effort {
-    display: flex;
-    flex: none;
-    align-items: center;
-    gap: .35rem;
-    height: 2rem;
-    padding: 0 .75rem 0 .5rem;
-    font-size: .85em;
-    color: var(--text-color2);
-    border: variable.$border-panel2;
-    border-radius: 1rem;
-    cursor: pointer;
-    transition: color .2s ease, background-color .2s ease, border-color .2s ease;
-
-    &:hover {
-      color: var(--text-color1);
-      background: var(--bg-color2);
-    }
-
-    &::before {
-      @include icon("effort", 1.1rem);
-    }
-
-    &[aria-pressed="true"] {
-      color: var(--accent-color);
-      border-color: var(--accent-color);
-    }
-  }
-
   .chat-send {
     flex: none;
-    margin-left: auto;
     padding: 0;
     display: flex;
     width: 2rem;
@@ -1317,11 +1291,20 @@ body:has(> .chat[data-shown="true"]) .localtoc {
   & + & {
     padding-top: .25rem;
     border-top: variable.$border-panel1;
+    border-top-style: dashed;
   }
 
   &:not(:hover, :focus-within) .chat-model-action {
     opacity: 0;
   }
+}
+
+.chat-model-popup:has(> .chat-model-list[hidden]) {
+  padding-top: 2.875rem;
+}
+
+.chat-model-group:first-child .chat-model-provider {
+  padding-right: 6rem;
 }
 
 .chat-model-provider {
@@ -1350,6 +1333,7 @@ body:has(> .chat[data-shown="true"]) .localtoc {
 
   &:hover, &:focus-visible {
     background: var(--bg-color1);
+    outline: none;
   }
 
   &[aria-pressed="true"] {
@@ -1381,38 +1365,88 @@ body:has(> .chat[data-shown="true"]) .localtoc {
   }
 }
 
-.chat-model-add, .chat-model-editor {
-  display: flex;
-  flex: none;
-  align-items: center;
-  gap: .5rem;
-  height: 2.125rem;
-}
-
-.chat-model-divider {
-  display: block;
-  flex: none;
-  margin: .25rem .5rem;
-  border-top: variable.$border-panel1;
-}
-
 .chat-model-add {
-  padding: 0 .5rem;
-  color: var(--text-color2);
+  position: absolute;
+  top: .625rem;
+  right: .625rem;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: .125rem;
+  height: 1.5rem;
+  padding: 0 .5rem 0 .25rem;
+  font-weight: 600;
+  color: var(--bg-color2);
+  background: var(--accent-color);
+  border-radius: 1rem;
+  box-shadow: 0 0 .5em .5em var(--bg-color2);
 
   &::before {
-    @include icon("plus", 1rem);
+    @include icon("plus", .875rem);
   }
 
   &:hover {
-    color: var(--text-color1);
-    background: var(--bg-color1);
+    opacity: .85;
+  }
+
+  &:focus-visible {
+    outline-offset: .125em;
+  }
+}
+
+.chat-effort {
+  display: flex;
+  flex: none;
+  align-items: center;
+  margin-top: .375rem;
+  padding: .375rem 0 0 .5rem;
+  border-top: variable.$border-panel1;
+
+  span {
+    flex: 1;
+  }
+}
+
+.chat-effort-levels {
+  display: flex;
+  gap: .125rem;
+  padding: .125rem;
+  background: var(--bg-color3);
+  border-radius: variable.$border-radius;
+
+  button {
+    min-width: 3rem;
+    height: 1.625rem;
+    font-size: .9em;
+    color: var(--text-color2);
+    border-radius: calc(#{variable.$border-radius} - .125rem);
+
+    &[aria-pressed="true"] {
+      color: var(--accent-color);
+      background: var(--bg-color1);
+    }
   }
 }
 
 .chat-model-editor {
+  position: absolute;
+  top: .375rem;
+  right: .375rem;
+  left: .375rem;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  height: 2.125rem;
   gap: .375rem;
   padding: 0 .125rem;
+  background: var(--bg-color2);
+  box-shadow: 0 0 .5em .5em var(--bg-color2);
+  transition: opacity .15s ease, transform .15s ease;
+
+  &[inert] {
+    opacity: 0;
+    transform: translateY(-.25rem);
+  }
 
   input {
     flex: 1;

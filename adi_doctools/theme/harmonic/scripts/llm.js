@@ -6,6 +6,7 @@ import {animateIn, createPresence, createLink, createLineStream,
         createPlainRenderer, createMarkdownRenderer} from './llm-markdown.js'
 import {responsesStream, mockStream, kapaStream} from './llm-stream.js'
 import {createModelSelector} from './llm-model.js'
+import {githubTools} from './llm-github.js'
 import {hasKapaConsent, requestKapaConsent} from './llm-cookie.js'
 
 /**
@@ -361,6 +362,22 @@ function createUserMessage (turn, text, files = []) {
   return msg
 }
 
+function githubViews () {
+  const target = label => (input, output) => output?.url ? createLink(output.url, label(input, output)) :
+    DOM.new('span', {textContent: label(input, output)})
+  const query = kind => (input, output) => `GitHub ${kind} “${input.query}”` + (output ? `, ${output.count} results` : '')
+  const path = input => `${input.repo}/${input.path ?? ''}`
+  const item = (input, output) => `${input.repo}#${input.number}` + (output ? ` ${output.title}` : '')
+  return {
+    search_issues: {running: 'Searching', done: 'Searched', target: target(query('issues'))},
+    search_repos: {running: 'Searching', done: 'Searched', target: target(query('repositories'))},
+    list_dir: {running: 'Listing', done: 'Listed', target: target(path)},
+    read_file: {running: 'Reading', done: 'Read', target: target(path)},
+    get_issue: {running: 'Reading', done: 'Read', target: target(item)},
+    get_pull: {running: 'Reading', done: 'Read', target: target(item)},
+  }
+}
+
 const TOOL_VIEWS = {
   read: {
     running: 'Reading',
@@ -374,6 +391,7 @@ const TOOL_VIEWS = {
       textContent: output ? `“${input.query}”, ${output.results?.length ?? 0} results` : `“${input.query}”`,
     }),
   },
+  ...githubViews(),
 }
 const DEFAULT_TOOL_VIEW = {running: 'Calling', done: 'Called', target: () => null}
 
@@ -382,7 +400,7 @@ const SEARCH_TEXT_MAX = 600
 function searchTool (search) {
   return {
     name: 'search_docs',
-    description: 'Search the documentation by keywords. Returns sections with title, url and text.',
+    description: 'Search the documentation by keywords. Returns sections with title, url and an excerpt, read the url for the full page.',
     parameters: {
       type: 'object',
       properties: {
@@ -404,6 +422,45 @@ function searchTool (search) {
         output: results.map(({repository, title, url, text}) =>
           ({repository, title, url, text: text.slice(0, SEARCH_TEXT_MAX)})),
         display: {results: results.map(({title, url}) => ({title, url}))},
+      }
+    },
+  }
+}
+
+const READ_MAX = 12000
+
+function readTool () {
+  return {
+    name: 'read',
+    description: 'Read a documentation page, like a search_docs result, as markdown, from a character offset.',
+    parameters: {
+      type: 'object',
+      properties: {
+        url: {type: 'string'},
+        offset: {type: 'integer', description: 'First character, from 0.'},
+      },
+      required: ['url'],
+    },
+    async run ({url, offset = 0}, signal) {
+      const target = new URL(url, location.href)
+      const allowed = [location.href, state.metadata?.remote_doc, state.metadata?.remote_alt]
+        .filter(Boolean).map(u => new URL(u, location.href).origin)
+      if (!allowed.includes(target.origin))
+        throw new Error('Only documentation pages can be read.')
+      const response = await fetch(target, {signal})
+      if (!response.ok)
+        throw new Error(`HTTP ${response.status}`)
+      const doc = new DOMParser().parseFromString(await response.text(), 'text/html')
+      const body = doc.querySelector('.documentwrapper .body')
+      if (!body)
+        throw new Error('Not a documentation page.')
+      const markdown = new HTMLToMarkdown(target.href).convert(body)
+      const next = offset + READ_MAX
+      const title = doc.title
+      return {
+        output: {title, url: target.href, length: markdown.length, text: markdown.slice(offset, next),
+                 ...next < markdown.length ? {next} : {}},
+        display: {title},
       }
     },
   }
@@ -906,7 +963,7 @@ export class LLM {
     state = app.state
     this.open = false
     this.expanded = false
-    this.effort = false
+    this.effort = app.domain.get_settings().llm?.effort === true
     this.views = new Map() // session id: view
     this.construct()
     // the links are rebuilt for this site once the metadata is in
@@ -937,13 +994,15 @@ export class LLM {
       }, onEnd, {
         thinking: this.effort, endpoint: model.endpoint, apiKey: this.models.apiKey(model.endpoint), model: model.name,
         page: page ? currentPage() : null, images,
-        tools: [searchTool(this.parent.search)],
+        tools: [searchTool(this.parent.search), readTool(), ...githubTools()],
       })
     }
   }
   set_effort (effort) {
     this.effort = effort
-    this.$.effort.ariaPressed = String(effort)
+    this.parent.domain.update_settings(s => { (s.llm ??= {}).effort = effort })
+    for (const level of this.$.effort.querySelectorAll('button'))
+      level.ariaPressed = String(level.dataset.effort === String(effort))
   }
   is_active (session) {
     return session.id === this.store.activeId
@@ -1179,10 +1238,11 @@ export class LLM {
       placeholder: 'Ask the docs',
       ariaLabel: 'Ask the docs',
     })
-    $.effort = createButton('chat-effort', 'Think deeper, slower', {
-      ariaPressed: 'false',
-      textContent: 'Effort',
-    })
+    $.effort = DOM.new('div', {className: 'chat-effort', role: 'group', ariaLabel: 'Thinking effort', title: 'Think deeper, slower'})
+    const levels = DOM.new('div', {className: 'chat-effort-levels'})
+    levels.append(...[['Low', false], ['High', true]].map(([textContent, effort]) =>
+      DOM.new('button', {type: 'button', textContent, effort, ariaPressed: String(effort === this.effort)})))
+    $.effort.append(DOM.new('span', {textContent: 'Thinking effort'}), levels)
     $.send = createButton('chat-send', 'Send', {type: 'submit'})
     $.attach = createButton('chat-attach', 'Attach pictures')
     $.file = DOM.new('input', {type: 'file', accept: 'image/*', multiple: true, hidden: true})
@@ -1190,7 +1250,8 @@ export class LLM {
     $.field.append($.input)
     const actions = DOM.new('div', {className: 'chat-actions'})
     this.models = createModelSelector(this.parent.domain)
-    actions.append($.attach, this.models.button, $.effort, $.send)
+    this.models.popup.append($.effort)
+    actions.append($.attach, this.models.button, $.send)
     const attachments = DOM.new('div', {className: 'chat-attachments', role: 'group', ariaLabel: 'Attachments'})
     $.composer.append(attachments, $.field, actions, $.file)
     this.attachments = createAttachments(attachments)
@@ -1273,7 +1334,11 @@ export class LLM {
         $.input.focus()
     })
     $.expand.addEventListener('click', () => this.set_expanded(!this.expanded, true))
-    $.effort.addEventListener('click', () => this.set_effort(!this.effort))
+    $.effort.addEventListener('click', e => {
+      const level = e.target.closest('button')
+      if (level)
+        this.set_effort(level.dataset.effort === 'true')
+    })
     $.close.addEventListener('click', () => this.set_open(false))
     $.cancel.addEventListener('click', () => this.set_open(false))
     const own_key = e => {
