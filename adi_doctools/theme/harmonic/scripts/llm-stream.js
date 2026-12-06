@@ -399,7 +399,7 @@ export function kapaStream (turns, onEvent, onEnd, {thinking} = {}) {
   const turn = turns[turns.length - 1]
   const thread = turns.slice(0, -1).flatMap(t => t.events)
     .findLast(e => e.type === 'thread')?.id
-  const fail = reason => onEvent({type: 'text', delta: `\n\n${reason}`})
+  const fail = (reason, err) => onEvent(errorEvent(reason, err))
 
   const consume = chunk => {
     const {type, content} = chunk
@@ -467,7 +467,7 @@ export function kapaStream (turns, onEvent, onEnd, {thinking} = {}) {
       stopped = true
       if (!controller.signal.aborted) {
         console.warn('llm: kapa', err)
-        fail(err.message === TOO_MANY_REQUESTS ? TOO_MANY_REQUESTS : CONNECTION_ERROR)
+        fail(err.message === TOO_MANY_REQUESTS ? TOO_MANY_REQUESTS : CONNECTION_ERROR, err)
       }
     } finally {
       if (reader) {
