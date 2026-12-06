@@ -1,13 +1,21 @@
 .. _theme:
 
+Available themes
+================
+
+Beyond a sphinx theme, a theme for Doxygen is also available;
+this section goes through both.
+
+.. _theme sphinx:
+
 Sphinx theme
-============
+------------
 
 A Sphinx theme called *harmonic* (formerly *cosmic*) is available and
 is based on ADI's *harmonic* design language.
 
 Shortcuts
----------
+~~~~~~~~~
 
 .. tip::
 
@@ -31,7 +39,7 @@ from the focused search box focuses on the first result. ``esc`` exits the searc
 .. _theme options:
 
 Theme options
--------------
+~~~~~~~~~~~~~
 
 As other Sphinx themes, you set doctools theme customization through the *conf.py*.
 You add to the ``html_theme_options`` dictionary:
@@ -66,7 +74,7 @@ For LaTex, the covers default to white themed, set
 .. _theme metadata:
 
 Metadata
---------
+~~~~~~~~
 
 :external+sphinx:ref:`metadata` are field lists at the top of the file, that
 Sphinx parses into document metadata.
@@ -92,7 +100,7 @@ value, for example ``:stub: pull/1234``.
 .. _theme rst-class:
 
 Direct classes
---------------
+~~~~~~~~~~~~~~
 
 Some directives like ``figure`` and ``toctree`` support setting a class with the ``class`` option; for any directive, ``rst-class`` can be used, for example:
 
@@ -105,3 +113,14 @@ Some directives like ``figure`` and ``toctree`` support setting a class with the
 
 Enables a fancy landing page. Another notable mentions is setting
 ``:class: grid`` at the toctree to show cards for each top-level table of contents item.
+
+.. _theme doxygen:
+
+Doxygen theme
+-------------
+
+Minimal doxygen support is provided adding custom css and javascript on top
+of `Doxygen Awesome <https://jothepro.github.io/doxygen-awesome-css/>`__.
+
+A implementation example for both Doxygen Awesome and Doctools layer is
+provided at :git+ToF:`commit/207ac564aa3998e30882ed0d10d2a40e252b97e5+`
