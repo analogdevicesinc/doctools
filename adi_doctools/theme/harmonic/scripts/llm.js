@@ -30,8 +30,7 @@ let state = null // app.state, for the metadata
 /**
  * A docs URL as on this site.
  * The replies link both the canonical remote_doc and the remote_alt mirror,
- * which renames some repositories (repotoc .alt); both are dirhtml, where
- * page/index.html is page/.
+ * which renames some repositories (repotoc .alt).
  */
 function docUrl (href) {
   let url
@@ -52,7 +51,7 @@ function docUrl (href) {
   const repo = Object.keys(repotoc).find(k => k === name || repotoc[k].alt === name)
   if (!repo)
     return url.href
-  const path = rest.join('/').replace(/(^|\/)index\.html$/, '$1').replace(/\.html$/, '/')
+  const path = rest.join('/')
   const alt = location.hostname === new URL(metadata.remote_alt).hostname
   const target = alt ? new URL(`${repotoc[repo].alt || repo}/${path}`, metadata.remote_alt) :
                        new URL(`${repo}/${path}`, metadata.remote_doc)
@@ -385,9 +384,9 @@ function createToolPart (parent, call) {
   }
 }
 
-/** Collapsible with the thinking and tool calls. */
-function createActivity (parent) {
-  const root = DOM.new('div', {className: 'activity', state: 'active'})
+/** Button toggling a collapsible body. */
+function createCollapsible (parent, state) {
+  const root = DOM.new('div', {className: 'activity', state})
   const status = DOM.new('button', {className: 'activity-status', type: 'button', ariaExpanded: 'false'})
   const wrap = DOM.new('div', {className: 'activity-wrap'})
   const body = DOM.new('div', {className: 'activity-body'})
@@ -400,6 +399,12 @@ function createActivity (parent) {
   }
   toggle(false)
   status.addEventListener('click', () => toggle(status.ariaExpanded !== 'true'))
+  return {root, status, body, toggle}
+}
+
+/** Collapsible with the thinking and tool calls. */
+function createActivity (parent) {
+  const {root, status, body, toggle} = createCollapsible(parent, 'active')
   let tools = 0
   const render = () => {
     const active = root.dataset.state === 'active'
@@ -419,6 +424,17 @@ function createActivity (parent) {
       render()
     }
   }
+}
+
+/** Error message, with the reason one click away. */
+function createError (parent, ev) {
+  if (!ev.detail) {
+    parent.append(DOM.new('div', {className: 'part', textContent: ev.message}))
+    return
+  }
+  const {status, body} = createCollapsible(parent, 'error')
+  status.textContent = ev.message
+  body.append(DOM.new('pre', {className: 'activity-detail', textContent: ev.detail}))
 }
 
 /**
@@ -503,6 +519,10 @@ function createOutputMessage (turn, sources, live) {
           break
         case 'source':
           sources.cite(ev.url, sourceTitle(ev.title))
+          break
+        case 'error':
+          closeActivity()
+          createError(msg.body, ev)
           break
       }
     },
@@ -861,7 +881,7 @@ export class LLM {
       return backend(history, ev => {
         onEvent(ev.type === 'thread' ? {...ev, model: model.id} : ev)
       }, onEnd, {
-        thinking: this.effort, endpoint: model.endpoint, model: model.name, page: currentPage(),
+        thinking: this.effort, endpoint: model.endpoint, apiKey: this.models.apiKey(model.endpoint), model: model.name, page: currentPage(),
         tools: [searchTool(this.parent.search)],
       })
     }
@@ -1037,16 +1057,15 @@ export class LLM {
     else
       this.set_open(false)
   }
-  /**
-   * Hot reload, before the page changes.
-   * Below $screen-0 and expanded the chat covers the page, so close it
-   */
-  deinit () {
+  retreat_panel () {
     this.models.close()
     if (window.matchMedia(SCREEN_0).matches)
       this.set_open(false)
     else if (this.expanded)
       this.set_expanded(false)
+  }
+  deinit () {
+    this.retreat_panel()
   }
   new_chat () {
     const $ = this.$
@@ -1208,6 +1227,7 @@ export class LLM {
         $.input.focus()
     }, {capture: true})
     this.set_expanded(this.parent.domain.get_settings().llm?.panel?.expanded === true)
+    window.addEventListener('app:hot_reload:state_change', () => this.retreat_panel())
     window.addEventListener('app:search:opened', () => this.set_open(false))
     window.addEventListener('pagehide', () => this.store.save())
 

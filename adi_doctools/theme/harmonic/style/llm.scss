@@ -712,6 +712,13 @@ $chat-resize: left .2s ease, width .2s ease, padding .2s ease;
     margin-top: .25rem;
   }
 
+  .activity-detail {
+    margin: .25rem 0 0;
+    color: var(--text-color3);
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+
   .link {
     color: var(--accent-color);
     border-bottom: 1px solid rgba(125, 125, 125, .25);
@@ -1078,7 +1085,6 @@ $chat-resize: left .2s ease, width .2s ease, padding .2s ease;
   .chat-actions {
     display: flex;
     align-items: center;
-    flex-wrap: wrap;
     gap: .5rem;
     opacity: 0;
     pointer-events: none;
@@ -1114,6 +1120,7 @@ $chat-resize: left .2s ease, width .2s ease, padding .2s ease;
 
   .chat-effort {
     display: flex;
+    flex: none;
     align-items: center;
     gap: .35rem;
     height: 2rem;
@@ -1141,6 +1148,7 @@ $chat-resize: left .2s ease, width .2s ease, padding .2s ease;
   }
 
   .chat-send {
+    flex: none;
     margin-left: auto;
     padding: 0;
     display: flex;
@@ -1370,6 +1378,11 @@ body:has(> .chat[data-shown="true"]) .localtoc {
 
     &[aria-invalid="true"] {
       border-color: variable.$hmc-color-red-700;
+    }
+
+    &[type="password"] {
+      flex: none;
+      width: 5.5rem;
     }
   }
 }

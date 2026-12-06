@@ -19,6 +19,11 @@ const words = n => Array.from({length: n}, () => WORDS[rand(0, WORDS.length - 1)
 const F = '```'
 const CONNECTION_ERROR = 'Connection error.'
 const TOO_MANY_REQUESTS = 'Too many requests, please try again in a minute.'
+const errorEvent = (message, err) => ({
+  type: 'error',
+  message,
+  ...err?.message && err.message !== message ? {detail: err.message} : {},
+})
 const DOT_SVG = 'data:image/svg+xml,' + encodeURIComponent(
   '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">' +
   '<circle cx="8" cy="8" r="6" fill="#1668b3"/></svg>').replace(/[()]/g, c => '%' + c.charCodeAt(0).toString(16))
@@ -141,6 +146,19 @@ export function mockStream (turns, onEvent, onEnd, {thinking} = {}) {
 const statelessServers = new Set()
 const TOOL_ROUNDS = 4
 const INSTRUCTIONS = 'Reply in Markdown.'
+const FINAL_ROUND = {type: 'message', role: 'user', content: 'Answer now with what you found. Do not call tools.'}
+
+// Some chat templates accept only a single system message, first.
+// Known-Fixes: Qwen
+// Known-not-affected: Gemma
+const mergeInputs = input => {
+  const isDeveloper = item => item.type === 'message' && item.role === 'developer'
+  const developer = input.filter(isDeveloper)
+  if (developer.length < 2 && (!developer.length || isDeveloper(input[0])))
+    return input
+  const merged = {type: 'message', role: 'developer', content: developer.map(item => item.content).join('\n\n')}
+  return [merged, ...input.filter(item => !isDeveloper(item))]
+}
 
 const pageItem = page => ({
   type: 'message',
@@ -152,7 +170,7 @@ const pageItem = page => ({
   ].join('\n\n'),
 })
 
-export function responsesStream (turns, onEvent, onEnd, {thinking, endpoint, model, page, tools = []} = {}) {
+export function responsesStream (turns, onEvent, onEnd, {thinking, endpoint, apiKey, model, page, tools = []} = {}) {
   const controller = new AbortController()
   const past = turns.slice(0, -1)
   const turn = turns[turns.length - 1]
@@ -176,11 +194,11 @@ export function responsesStream (turns, onEvent, onEnd, {thinking, endpoint, mod
   const toolDefs = tools.map(({name, description, parameters}) => ({type: 'function', name, description, parameters}))
   const post = (previous, input, last) => fetch(`${endpoint}/v1/responses`, {
     method: 'POST',
-    headers: {'Content-Type': 'application/json'},
+    headers: {'Content-Type': 'application/json', ...apiKey ? {Authorization: `Bearer ${apiKey}`} : {}},
     body: JSON.stringify({
       ...previous ? {previous_response_id: previous} : {},
       model,
-      input,
+      input: mergeInputs(last ? [...input, FINAL_ROUND] : input),
       stream: true,
       reasoning: {effort: thinking ? 'medium' : 'none'},
       ...toolDefs.length ? {tools: toolDefs, tool_choice: last ? 'none' : 'auto'} : {},
@@ -190,7 +208,7 @@ export function responsesStream (turns, onEvent, onEnd, {thinking, endpoint, mod
   const request = async (previous, input, full, last) => {
     if (previous && !statelessServers.has(endpoint)) {
       const response = await post(previous, input, last)
-      if (response.status !== 400)
+      if (![400, 404].includes(response.status))
         return response
       statelessServers.add(endpoint)
     }
@@ -232,8 +250,14 @@ export function responsesStream (turns, onEvent, onEnd, {thinking, endpoint, mod
   }
 
   const readRound = async response => {
-    if (!response.ok)
-      throw new Error(`HTTP ${response.status}: ${await response.text()}`)
+    if (!response.ok) {
+      const body = await response.text()
+      let reason = body
+      try {
+        reason = JSON.parse(body).error?.message ?? body
+      } catch {}
+      throw new Error(`HTTP ${response.status}: ${reason}`)
+    }
     const round = {id: null, text: '', calls: []}
     const reader = response.body.getReader()
     const decoder = new TextDecoder()
@@ -271,6 +295,7 @@ export function responsesStream (turns, onEvent, onEnd, {thinking, endpoint, mod
     } catch (err) {
       if (controller.signal.aborted)
         throw err
+      console.warn('llm: tool', call.name, err)
       result = {output: {error: err.message}}
     }
     onEvent({type: 'tool_result', id: call.call_id, output: result.display ?? result.output})
@@ -304,7 +329,7 @@ export function responsesStream (turns, onEvent, onEnd, {thinking, endpoint, mod
       stopped = true
       if (!controller.signal.aborted) {
         console.warn('llm: v1-responses', err)
-        onEvent({type: 'text', delta: `\n\n${CONNECTION_ERROR}`})
+        onEvent(errorEvent(CONNECTION_ERROR, err))
       }
     } finally {
       onEnd(stopped || controller.signal.aborted)

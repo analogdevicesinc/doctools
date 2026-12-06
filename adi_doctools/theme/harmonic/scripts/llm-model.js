@@ -25,6 +25,7 @@ export function createModelSelector (domain) {
   const settings = () => domain.get_settings().llm || {}
   const models = () => [...builtins, ...(settings().models || [])]
   const selected = () => models().find(m => m.id === (settings().model ?? builtins[0]?.id))
+  const apiKey = endpoint => settings().keys?.[endpoint]
   const button = DOM.new('button', {className: 'chat-model', type: 'button', title: 'Model', ariaExpanded: 'false', ariaHasPopup: 'dialog'})
   const popup = DOM.new('div', {className: 'chat-model-popup', role: 'dialog', ariaLabel: 'Model'})
   const cancel = DOM.new('div', {className: 'chat-model-cancel', hidden: true})
@@ -32,8 +33,9 @@ export function createModelSelector (domain) {
   const add = DOM.new('button', {className: 'chat-model-add', type: 'button', textContent: 'Add model gateway'})
   const editor = DOM.new('form', {className: 'chat-model-editor', hidden: true})
   const input = DOM.new('input', {type: 'text', inputMode: 'url', placeholder: 'Responses API URL', ariaLabel: 'Model server URL', autocomplete: 'url', spellcheck: false})
+  const keyInput = DOM.new('input', {type: 'password', placeholder: 'API key', ariaLabel: 'Model server API key', autocomplete: 'off', spellcheck: false})
   const set = DOM.new('button', {className: 'chat-model-set', type: 'submit', title: 'Set'})
-  editor.append(input, set)
+  editor.append(input, keyInput, set)
   const divider = DOM.new('span', {className: 'chat-model-divider', role: 'separator'})
   popup.append(list, divider, add, editor)
   document.body.append(cancel, popup)
@@ -52,6 +54,7 @@ export function createModelSelector (domain) {
   const edit = endpoint => {
     editing = endpoint
     input.value = endpoint || ''
+    keyInput.value = apiKey(endpoint) || ''
     input.ariaInvalid = 'false'
     add.hidden = true
     editor.hidden = false
@@ -68,6 +71,7 @@ export function createModelSelector (domain) {
     domain.update_settings(s => {
       const llm = s.llm ||= {}
       llm.models = (llm.models || []).filter(m => m.endpoint !== endpoint)
+      delete llm.keys?.[endpoint]
       if (llm.model?.startsWith(`${endpoint}#`))
         delete llm.model
     })
@@ -129,13 +133,17 @@ export function createModelSelector (domain) {
   }
   editor.addEventListener('submit', async e => {
     e.preventDefault()
-    set.disabled = input.disabled = true
+    set.disabled = input.disabled = keyInput.disabled = true
     set.ariaBusy = 'true'
     set.title = 'Checking'
     input.ariaInvalid = 'false'
     try {
       const url = input.value = baseUrl(input.value.trim())
-      const response = await fetch(`${url}/v1/models`, {signal: AbortSignal.timeout(10000)})
+      const key = keyInput.value.trim()
+      const response = await fetch(`${url}/v1/models`, {
+        headers: key ? {Authorization: `Bearer ${key}`} : {},
+        signal: AbortSignal.timeout(10000),
+      })
       const data = response.ok ? await response.json() : {}
       const names = [...new Set((Array.isArray(data.data) ? data.data : [])
         .map(m => m.id).filter(id => typeof id === 'string' && id.trim()))]
@@ -145,15 +153,22 @@ export function createModelSelector (domain) {
         const llm = s.llm ||= {}
         const entries = names.map(name => ({id: `${url}#${name}`, name, endpoint: url}))
         llm.models = [...(llm.models || []).filter(m => m.endpoint !== url && m.endpoint !== editing), ...entries]
+        const keys = llm.keys ||= {}
+        delete keys[editing]
+        if (key)
+          keys[url] = key
+        else
+          delete keys[url]
         llm.model = entries[0].id
       })
       closeEditor()
       render()
       list.querySelector('[aria-pressed="true"]')?.focus()
-    } catch {
+    } catch (err) {
+      console.warn('llm: model gateway', err)
       input.ariaInvalid = 'true'
     }
-    set.disabled = input.disabled = false
+    set.disabled = input.disabled = keyInput.disabled = false
     set.ariaBusy = 'false'
     set.title = 'Set'
     if (!editor.hidden)
@@ -174,7 +189,7 @@ export function createModelSelector (domain) {
         close()
         button.focus()
       }
-    } else if ((e.key === 'ArrowDown' || e.key === 'ArrowUp') && e.target !== input) {
+    } else if ((e.key === 'ArrowDown' || e.key === 'ArrowUp') && e.target !== input && e.target !== keyInput) {
       const items = [...popup.querySelectorAll('.chat-model-option, .chat-model-action, .chat-model-add')]
         .filter(el => el.offsetParent)
       const i = items.indexOf(document.activeElement)
@@ -184,5 +199,5 @@ export function createModelSelector (domain) {
   })
   window.addEventListener('resize', close)
   render()
-  return {button, popup, selected, open, close}
+  return {button, popup, selected, apiKey, open, close}
 }

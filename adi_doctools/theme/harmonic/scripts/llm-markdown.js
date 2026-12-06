@@ -99,7 +99,8 @@ export function createPlainRenderer (root) {
  * Markdown, inline level.
  * One pass with an explicit stack of open marks, DOM nodes only, so the source
  * cannot inject markup. Supports \escapes, `code`, **strong**, __strong__,
- * *em*, _em_, ~~del~~, [text](url), ![alt](src) and <https://autolink>.
+ * *em*, _em_, ~~del~~, [text](url), ![alt](src), <https://autolink> and a bare
+ * https://url.
  */
 const INLINE_MAX_DEPTH = 16
 const INLINE_TAGS = {'**': 'strong', '__': 'strong', '*': 'em', '_': 'em', '~~': 'del'}
@@ -107,8 +108,27 @@ const PUNCT = /[!-\/:-@\[-`{-~]/
 /* text with balanced brackets: in [[text](url)] the inner one is the link */
 const LINK = /\[((?:[^\[\]\n]|\[[^\[\]\n]*\])*)\]\(([^()\s]+)(?:\s+"[^"]*")?\)/y
 const AUTOLINK = /<(https?:\/\/[^\s<>]+)>/y
+const BARE_URL = /https?:\/\/[^\s<>]+/iy
 const SAFE_URL = /^(https?:|mailto:|#|\/|\.\.?\/)/i
 const SAFE_IMAGE = /^(https?:|\/|\.\.?\/|data:image\/(png|jpeg|gif|webp|svg\+xml)[;,])/i
+
+/*
+ * A bare url ends before the punctuation of the sentence, and before a closing
+ * bracket without its opening one.
+ */
+function trimBareUrl (url) {
+  for (;;) {
+    const trimmed = url.replace(/[.,:;!?*_~'"]+$/, '')
+    const close = trimmed.slice(-1)
+    const open = {')': '(', ']': '['}[close]
+    if (open && trimmed.split(close).length > trimmed.split(open).length)
+      url = trimmed.slice(0, -1)
+    else if (trimmed === url)
+      return url
+    else
+      url = trimmed
+  }
+}
 
 /**
  * Image of markdown, an <img>, so even an SVG runs no script and loads
@@ -260,6 +280,19 @@ function renderInline (parent, src, href) {
         const url = href(m[1])
         node.append(createLink(url, url))
         i += m[0].length
+        continue
+      }
+    }
+
+    if ((ch === 'h' || ch === 'H') && linkEnd < 0 && (i === 0 || !/[A-Za-z0-9]/.test(src[i - 1]))) {
+      BARE_URL.lastIndex = i
+      const m = BARE_URL.exec(src)
+      const raw = m && trimBareUrl(m[0])
+      if (raw && /^https?:\/\/[^\/?#]/i.test(raw)) {
+        flush()
+        const url = href(raw)
+        node.append(createLink(url, url))
+        i += raw.length
         continue
       }
     }
