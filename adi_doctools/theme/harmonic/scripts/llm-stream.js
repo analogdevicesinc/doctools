@@ -160,6 +160,19 @@ const mergeInputs = input => {
   return [merged, ...input.filter(item => !isDeveloper(item))]
 }
 
+const dataUrl = file => new Promise((resolve, reject) => {
+  const reader = new FileReader()
+  reader.onload = () => resolve(reader.result)
+  reader.onerror = () => reject(reader.error)
+  reader.readAsDataURL(file)
+})
+
+/* Past pictures are not kept, only their names. */
+const filesNote = (files = []) => {
+  const names = files.filter(f => !f.page).map(f => f.name)
+  return names.length ? `\n\n(Attached earlier, no longer available: ${names.join(', ')})` : ''
+}
+
 const pageItem = page => ({
   type: 'message',
   role: 'developer',
@@ -170,7 +183,7 @@ const pageItem = page => ({
   ].join('\n\n'),
 })
 
-export function responsesStream (turns, onEvent, onEnd, {thinking, endpoint, apiKey, model, page, tools = []} = {}) {
+export function responsesStream (turns, onEvent, onEnd, {thinking, endpoint, apiKey, model, page, images = [], tools = []} = {}) {
   const controller = new AbortController()
   const past = turns.slice(0, -1)
   const turn = turns[turns.length - 1]
@@ -180,7 +193,9 @@ export function responsesStream (turns, onEvent, onEnd, {thinking, endpoint, api
   const newPage = page && (!lastPage || lastPage.url !== page.url || lastPage.markdown !== page.markdown) ? page : null
 
   const instructionsItem = {type: 'message', role: 'developer', content: INSTRUCTIONS}
-  const userItem = t => ({type: 'message', role: 'user', content: t.user})
+  const userItem = (t, urls = []) => ({type: 'message', role: 'user', content: urls.length ?
+    [{type: 'input_text', text: t.user}, ...urls.map(url => ({type: 'input_image', image_url: url}))] :
+    t.user + filesNote(t.files)})
   const assistantItem = text => ({type: 'message', role: 'assistant', content: [{type: 'output_text', text}]})
   const turnItems = t => {
     const text = t.events.filter(e => e.type === 'text').map(e => e.delta).join('')
@@ -190,7 +205,6 @@ export function responsesStream (turns, onEvent, onEnd, {thinking, endpoint, api
       ...(text ? [assistantItem(text)] : []),
     ]
   }
-  const newItems = [...(newPage ? [pageItem(newPage)] : []), userItem(turn)]
   const toolDefs = tools.map(({name, description, parameters}) => ({type: 'function', name, description, parameters}))
   const post = (previous, input, last) => fetch(`${endpoint}/v1/responses`, {
     method: 'POST',
@@ -305,6 +319,8 @@ export function responsesStream (turns, onEvent, onEnd, {thinking, endpoint, api
   const run = async () => {
     let stopped = false
     try {
+      const newItems = [...(newPage ? [pageItem(newPage)] : []),
+                        userItem(turn, await Promise.all(images.map(image => dataUrl(image.file))))]
       let full = [instructionsItem, ...past.flatMap(turnItems), ...newItems]
       let previous = previousId
       let input = newItems
