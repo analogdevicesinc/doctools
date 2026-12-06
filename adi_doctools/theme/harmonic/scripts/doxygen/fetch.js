@@ -31,8 +31,8 @@ export class Fetch {
   construct () {
     let state = this.parent.state
     const base_url = (state.subhost === '' || state.offline === true) ?
-      new URL('https://analogdevicesinc.github.io/doctools') :
-      new URL('doctools', new URL(state.subhost, location.origin))
+      new URL('https://analogdevicesinc.github.io/doctools/') :
+      new URL('doctools/', new URL(state.subhost, location.origin))
     // Do you want to use single_hosted with same origin? use below:
     //const base_url =
     //  new URL(state.subhost, location.origin)

@@ -1,0 +1,500 @@
+/*
+ * $screen-3: 105em;
+ * $screen-2: 80em;
+ * $screen-1: 65em;
+ * $screen-0: 40em;
+ */
+
+@font-face {
+    font-family: Inter;
+    src: url('https://analogdevicesinc.github.io/doctools/_static/fonts/inter/Inter-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: Inter;
+    src: url('https://analogdevicesinc.github.io/doctools/_static/fonts/inter/Inter-SemiBold.woff2') format('woff2');
+    font-weight: 600;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: Barlow;
+    src: url('https://analogdevicesinc.github.io/doctools/_static/fonts/barlow/Barlow-Medium.woff2') format('woff2');
+    font-weight: 500;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: JetBrainsMono;
+    src: url('https://analogdevicesinc.github.io/doctools/_static/fonts/jetbrains-mono/JetBrainsMono-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-display: swap;
+    size-adjust: 75%;
+}
+
+@font-face {
+    font-family: JetBrainsMono;
+    src: url('https://analogdevicesinc.github.io/doctools/_static/fonts/jetbrains-mono/JetBrainsMono-Bold.woff2') format('woff2');
+    font-weight: 700;
+    font-display: swap;
+    size-adjust: 75%;
+}
+
+:root {
+    --font-family: Inter, Arial, sans-serif;
+    --font-family-monospace: JetBrainsMono, Consolas, monospace;
+    --text-color1: #212836;
+    --text-color2: #555;
+    --bg-color1: #fff;
+    --bg-color2: #f8f8f8;
+    --bg-color1-faded1: #ffffff99;
+    --accent-color: #0067b9;
+}
+
+:root.dark-mode {
+    --text-color1: #e5e5e5;
+    --text-color2: #ccc;
+    --bg-color1: #101820;
+    --bg-color2: #293038;
+    --bg-color1-faded1: #101820aa;
+    --accent-color: #92befc;
+}
+
+:root {
+    --adi-header-height: calc(3.5rem + 1px);
+}
+
+#doc-content :is(h1, h2, h3, h4, h5, h6, .title):not(.memtitle) {
+    font-family: Barlow, Arial, sans-serif;
+    font-weight: 500;
+}
+
+header, body > .repotoc-tree.overlay {
+    font-size: 1rem;
+    line-height: normal;
+}
+
+:where(header, .repotoc-tree.overlay) div {
+    font-size: inherit;
+}
+
+header div, .repotoc-tree.overlay div {
+    line-height: inherit;
+}
+
+header {
+    position: relative;
+    z-index: 101;
+    width: 100%;
+    top: 0;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+
+    label, button {
+      cursor: pointer;
+    }
+
+    #right span {
+        display: flex;
+        align-items: center;
+        min-width: 0;
+    }
+
+    #right span.reverse {
+        flex-direction: row-reverse;
+    }
+
+    .icon:before {
+        content: '';
+        display: block;
+        width: 1.5rem;
+        height: 1.5rem;
+        margin: .5rem .25rem;
+        background: url('./icons.svg');
+        filter: invert(var(--is-dark-theme));
+    }
+
+    #search:before {
+        background-position: left calc(-1.5rem*4) top;
+    }
+
+    #theme:before {
+        background-position: left calc(-1.5rem*1) bottom;
+    }
+
+    #right {
+        min-width: 0;
+        margin-inline: 2.5rem .25rem;
+    }
+
+    #show-sidebar:before {
+        background-position: left calc(-1.5rem*0) top;
+        transition: .25s ease background-position;
+    }
+
+    #show-localtoc:before {
+        background-position: left calc(-1.5rem*2) top;
+        transition: .25s ease background-position;
+    }
+
+    button, label {
+        border-radius: .5em;
+    }
+
+    button:hover, label:hover,
+    button:focus, label:focus {
+        background-color: var(--bg-color2);
+    }
+}
+
+@media (min-width: 105em) {
+    header {
+        #right {
+          margin-left: calc(40vw - 19rem);
+          width: calc(40rem + 20vw - 1rem);
+        }
+    }
+}
+
+@media screen {
+    header {
+        border-bottom: 1px solid var(--separator-color);
+    }
+}
+
+.repotoc-tree.overlay {
+    position: fixed;
+    top: var(--adi-header-height);
+    pointer-events: none;
+    height: 0;
+    opacity: 0;
+    z-index: 100;
+    width: 0;
+    transition: opacity .25s ease;
+    overflow-y: visible;
+
+    root {
+        display: flex;
+        flex-direction: column;
+    }
+
+    root a {
+        cursor: pointer;
+        display: block;
+        width: fit-content;
+        padding: 0 .5em 0 .5em;
+        transition: padding .25s ease;
+        color: var(--text-color1);
+    }
+
+    a:hover {
+        color: var(--accent-color) !important;
+        border-color: var(--accent-color);
+        text-decoration: none;
+    }
+
+    a.current {
+        color: var(--accent-color);
+    }
+}
+
+
+#input-show-toc:checked ~ header #show-sidebar:before {
+    background-position: left calc(-1.5rem*0) bottom;
+}
+
+#input-show-localtoc:checked ~ header #show-localtoc:before {
+    background-position: left calc(-1.5rem*2) bottom;
+}
+
+.dark header #theme:before {
+    background-position: left calc(-1.5rem*1) top;
+}
+
+@media (prefers-color-scheme: dark) {
+    header #theme:before {
+        background-position: left calc(-1.5rem*1) top;
+    }
+
+    .light header #theme:before {
+        background-position: left calc(-1.5rem*1) bottom;
+    }
+}
+
+@media (max-width: 65em) {
+    @media screen {
+        header {
+            border-bottom: 1px solid var(--separator-color);
+        }
+    }
+
+    header {
+        display: flex;
+        width: 100%;
+    }
+}
+
+@media screen {
+    @media (max-width: 65em) {
+        header {
+            background: var(--bg-color1-faded1);
+            backdrop-filter: blur(1em);
+        }
+    }
+}
+
+header {
+    display: flex;
+    height: 3.5rem;
+
+    #right {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    #logo-org {
+        display: inline-block;
+        width: 8.75rem;
+        height: 1.25rem;
+        margin: .9rem .25rem .65rem 0;
+        background: url('./logo-org.svg') no-repeat left top;
+        background-size: 8.75rem auto;
+        flex-shrink: 0;
+    }
+
+    #logo {
+        font-size: .875em;
+        margin-left: .25rem;
+        padding: 0 .25rem;
+        min-height: 2rem;
+        border-radius: .5rem;
+        overflow-wrap: anywhere;
+        overflow: hidden;
+        display: flex;
+        align-items: center;
+        line-height: 1rem;
+        color: var(--text-color1) !important;
+    }
+
+    #logo:hover {
+        text-decoration: none;
+    }
+
+    #logo div {
+        transition: margin .25s ease, opacity .25s ease;
+    }
+}
+
+:root.dark-mode #logo-org {
+    background-position: left bottom;
+}
+
+@media (max-width: 40em) {
+    header #logo-org {
+        width: 3.35rem;
+    }
+
+    header #logo {
+        line-height: .9rem;
+    }
+}
+
+@media (min-width: 65em) {
+    header {
+        background: var(--bg-color1);
+    }
+
+    header #right {
+        text-align: right;
+    }
+}
+
+@media (min-width: 65em) and (max-width: 105em) {
+    header #right {
+        width: calc(70vw + 2.5rem);
+    }
+}
+
+@media (max-width: 65em) {
+    header #right {
+        flex: 1;
+    }
+}
+
+body > .repotoc-tree.overlay {
+    --overlay-gutter: clamp(1rem, 3vw, 2rem);
+
+    > :is(root, .container) {
+        box-sizing: border-box;
+        width: 100vw;
+        height: calc(100dvh - var(--adi-header-height));
+        padding: 1rem var(--overlay-gutter);
+        overflow-y: auto;
+        background: var(--bg-color1);
+    }
+
+    .cards-links {
+        flex-wrap: wrap;
+
+        a:not(:hover) {
+            color: var(--text-color2) !important;
+        }
+    }
+
+    .cards {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .cards .icon {
+        margin: 0;
+        transform: none;
+    }
+
+    .cards > a,
+    .cards .title {
+        margin: 0;
+        overflow-wrap: anywhere;
+    }
+}
+
+@media (min-width: 65em) {
+    body > .repotoc-tree.overlay {
+        --overlay-gutter: 11vw;
+    }
+}
+
+@media (min-width: 105em) {
+    body > .repotoc-tree.overlay {
+        --overlay-gutter: calc(40vw - 20rem);
+    }
+}
+
+@media (max-width: 65em) {
+    body > .repotoc-tree.overlay .cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 40em) {
+    body > .repotoc-tree.overlay .cards {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+header {
+    #show-repotoc {
+        color: var(--accent-color);
+        font-weight: bold;
+        font-size: .875rem;
+        display: flex;
+        flex-shrink: 0;
+        margin: 0 0 0 .25em;
+        align-items: center;
+        border-radius: .25rem;
+        padding: .75em 1em .75em .75em;
+        user-select: none;
+        background-color: rgba(146.115, 189.975, 251.94, .18);
+    }
+
+    #show-repotoc:hover {
+        background-color: rgba(146.115, 189.975, 251.94, .5);
+    }
+
+    #show-repotoc:after {
+        border: 2px solid var(--accent-color);
+        border-width: 0 1px 1px 0;
+        display: block;
+        content: '';
+        transition: transform ease .125s, margin ease .125s;
+        width: .6em;
+        height: .6em;
+        transform: rotate(-45deg);
+        margin-top: 1px;
+        margin-left: .5em;
+    }
+
+}
+
+@media print {
+    header #show-repotoc {
+        display: none;
+    }
+    header #logo {
+        margin-left: .5em;
+    }
+}
+
+#input-show-repotoc {
+    display: none;
+}
+
+#input-show-repotoc:checked ~ header #show-repotoc:after {
+    transform: rotate(45deg);
+    margin-top: -5px;
+    margin-left: calc(.5em + 2px);
+    margin-right: -2px;
+}
+
+#input-show-repotoc:checked ~ header #logo div {
+    margin-top: 6em;
+    opacity: 0;
+}
+
+#input-show-repotoc:checked ~ div.repotoc-tree {
+    pointer-events: initial;
+    opacity: 1;
+}
+
+#input-show-repotoc:checked ~ div.repotoc-tree root a {
+    padding: .75em .5em;
+}
+
+body:has(> #input-show-repotoc:checked) {
+    overflow-y: hidden;
+}
+
+@media screen and (width < 768px) {
+    body {
+        display: flex;
+        flex-direction: column;
+    }
+
+    body > header, #top, #nav-path {
+        flex-shrink: 0;
+    }
+
+    #container {
+        flex: 1;
+        min-height: 0;
+    }
+
+    #doc-content {
+        height: 100% !important;
+        min-height: 0;
+        box-sizing: border-box;
+    }
+}
+
+@media screen and (min-width: 768px) {
+    #side-nav {
+        top: calc(var(--adi-header-height) + var(--top-height));
+    }
+
+    #side-nav, #nav-tree {
+        height: calc(100dvh - var(--adi-header-height) - var(--top-height)) !important;
+    }
+
+    #doc-content {
+        height: calc(100dvh - var(--adi-header-height)) !important;
+    }
+}
+
+body {
+    height: 100dvh;
+    overflow: hidden;
+}
+#nav-sync {
+    display: none;
+}
