@@ -24,7 +24,7 @@
 <!--BEGIN COPY_CLIPBOARD-->
 <script type="text/javascript" src="$relpath^clipboard.js"></script>
 <!--END COPY_CLIPBOARD-->
-<script defer="defer" src="$relpath^doxygen.umd.js"></script>
+<script defer="defer" src="https://analogdevicesinc.github.io/doctools/_static/doxygen.umd.js"></script>
 <meta name="repository" content="@DOCTOOLS_REPOSITORY@">
 $treeview
 $search
@@ -33,6 +33,7 @@ $darkmode
 $mermaidjs
 <link href="$relpath^$stylesheet" rel="stylesheet" type="text/css" />
 $extrastylesheet
+<link href="https://analogdevicesinc.github.io/doctools/_static/doxygen/header.min.css" rel="stylesheet" type="text/css" />
 <script type="text/javascript" src="$relpath^doxygen-awesome-darkmode-toggle.js"></script>
 <script type="text/javascript">
     DoxygenAwesomeDarkModeToggle.init()

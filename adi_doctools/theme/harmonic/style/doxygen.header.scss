@@ -7,28 +7,28 @@
 
 @font-face {
     font-family: Inter;
-    src: url('https://analogdevicesinc.github.io/doctools/_static/fonts/inter/Inter-Regular.woff2') format('woff2');
+    src: url('../fonts/inter/Inter-Regular.woff2') format('woff2');
     font-weight: 400;
     font-display: swap;
 }
 
 @font-face {
     font-family: Inter;
-    src: url('https://analogdevicesinc.github.io/doctools/_static/fonts/inter/Inter-SemiBold.woff2') format('woff2');
+    src: url('../fonts/inter/Inter-SemiBold.woff2') format('woff2');
     font-weight: 600;
     font-display: swap;
 }
 
 @font-face {
     font-family: Barlow;
-    src: url('https://analogdevicesinc.github.io/doctools/_static/fonts/barlow/Barlow-Medium.woff2') format('woff2');
+    src: url('../fonts/barlow/Barlow-Medium.woff2') format('woff2');
     font-weight: 500;
     font-display: swap;
 }
 
 @font-face {
     font-family: JetBrainsMono;
-    src: url('https://analogdevicesinc.github.io/doctools/_static/fonts/jetbrains-mono/JetBrainsMono-Regular.woff2') format('woff2');
+    src: url('../fonts/jetbrains-mono/JetBrainsMono-Regular.woff2') format('woff2');
     font-weight: 400;
     font-display: swap;
     size-adjust: 75%;
@@ -36,7 +36,7 @@
 
 @font-face {
     font-family: JetBrainsMono;
-    src: url('https://analogdevicesinc.github.io/doctools/_static/fonts/jetbrains-mono/JetBrainsMono-Bold.woff2') format('woff2');
+    src: url('../fonts/jetbrains-mono/JetBrainsMono-Bold.woff2') format('woff2');
     font-weight: 700;
     font-display: swap;
     size-adjust: 75%;
@@ -259,7 +259,7 @@ header {
         width: 8.75rem;
         height: 1.25rem;
         margin: .9rem .25rem .65rem 0;
-        background: url('./logo-org.svg') no-repeat left top;
+        background: url('../logo-org.svg') no-repeat left top;
         background-size: 8.75rem auto;
         flex-shrink: 0;
     }
