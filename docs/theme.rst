@@ -123,4 +123,4 @@ Minimal doxygen support is provided adding custom css and javascript on top
 of `Doxygen Awesome <https://jothepro.github.io/doxygen-awesome-css/>`__.
 
 A implementation example for both Doxygen Awesome and Doctools layer is
-provided at :git+ToF:`commit/207ac564aa3998e30882ed0d10d2a40e252b97e5+`
+provided at :git+ToF:`commit/ff31b4ab02fcc04a6d51d62bf59cf66e776a7a88+`
