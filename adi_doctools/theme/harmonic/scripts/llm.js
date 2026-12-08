@@ -666,6 +666,8 @@ function createOutputMessage (turn, popup, live) {
           break
         }
         case 'text':
+          if (!ev.delta.trim() && current?.kind !== 'text')
+            break
           closeActivity()
           streamInto(msg.body, 'text').write(ev.delta)
           break
