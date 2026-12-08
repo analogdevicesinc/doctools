@@ -429,7 +429,7 @@ $chat-resize: left .2s ease, width .2s ease, padding .2s ease;
   }
 
   .chat-thread {
-    margin-top: auto;
+    margin-top: 25vh;
     flex: 0 0 auto;
   }
 
@@ -979,6 +979,21 @@ $chat-resize: left .2s ease, width .2s ease, padding .2s ease;
     .chat-header > :is(.chat-tabs, .chat-new) {
       opacity: 0;
     }
+
+    .chat-panel {
+      left: 0;
+      width: 100%;
+    }
+
+    .chat-log {
+      padding-left: calc(var(--llm-sidebar-left) + 1rem);
+      padding-right: calc(var(--llm-sidebar-right) + 1rem);
+    }
+
+    .chat-queued {
+      right: calc(var(--llm-sidebar-right) + 1rem);
+      max-width: calc((var(--llm-sidebar-width) - 2rem) * .85);
+    }
   }
 
   .chat[data-expanded="true"][data-shown="true"] ~ .chat-composer {
@@ -996,7 +1011,7 @@ $chat-resize: left .2s ease, width .2s ease, padding .2s ease;
     top: calc(var(--chat-body-top) + 1rem);
     bottom: calc(var(--chat-bottom) + 1rem);
     left: calc(var(--llm-sidebar-left) - var(--chat-sidebar-gap) - var(--chat-sidebar-width));
-    z-index: 1;
+    z-index: 2;
     display: flex;
     flex-direction: column;
     width: var(--chat-sidebar-width);
@@ -1618,6 +1633,40 @@ body:has(> .chat[data-shown="true"][data-expanded="true"]) {
   transition: opacity .2s ease-out;
 
   &.on {
+    opacity: 1;
+    pointer-events: auto;
+  }
+}
+
+/* Bottom sheet, the whole visible area with the keyboard open. */
+@media (width < variable.$screen-1) {
+  .chat {
+    --chat-sheet-height: min(var(--vv-height), var(--vv-height) + var(--vv-bottom) - 3rem);
+    --chat-sheet-top: calc(var(--vv-top) + var(--vv-height) - var(--chat-sheet-height));
+    --chat-body-top: calc(var(--chat-sheet-top) + var(--chat-header-height));
+
+    .chat-header {
+      top: var(--chat-sheet-top);
+      border-radius: 1em 1em 0 0;
+      box-shadow: 0 -.3rem .3rem rgba(0, 0, 0, .1), 0 0 .075rem rgba(0, 0, 0, .15);
+    }
+
+    .chat-panel {
+      max-height: calc(var(--chat-sheet-height) - var(--chat-header-height) - var(--chat-composer-height));
+    }
+  }
+
+  .chat[data-shown="true"], .chat[data-shown="true"] ~ .chat-composer {
+    --chat-bottom: var(--vv-bottom);
+    --chat-body-bottom: calc(var(--chat-bottom) + var(--chat-composer-height));
+  }
+
+  body:has(> .chat[data-shown="true"]) footer.portal {
+    z-index: 13;
+  }
+
+  body:has(> .chat[data-shown="true"]) #cancel-area-llm-fullscreen {
+    background: rgba(0, 0, 0, .25);
     opacity: 1;
     pointer-events: auto;
   }

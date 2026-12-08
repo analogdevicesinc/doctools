@@ -16,8 +16,6 @@ import {hasKapaConsent, requestKapaConsent} from './llm-cookie.js'
  * From $screen-1 up, both sit on the localtoc column, below on the full width.
  */
 
-/* Below $screen-0 the chat covers the page, so a page change closes it. */
-const SCREEN_0 = '(max-width: 40em)'
 const SCREEN_1 = '(min-width: 65em)'
 const SIDEBAR_DELAY = 150 // ms
 const STORE_KEY = 'llm:sessions'
@@ -594,7 +592,7 @@ function createOutputMessage (turn, popup, live) {
   button.addEventListener('click', () => popup.toggle(button, sources.list()))
   msg.el.append(button)
 
-  const working = DOM.new('div', {className: 'msg-working', role: 'status', textContent: 'Thinking...'})
+  const working = DOM.new('div', {className: 'msg-working', role: 'status', textContent: 'Warming up...'})
   msg.el.append(working)
   msg.el.dataset.state = 'pending'
   const started = () => {
@@ -666,6 +664,8 @@ function createOutputMessage (turn, popup, live) {
           break
         }
         case 'text':
+          if (!ev.delta.trim() && current?.kind !== 'text')
+            break
           closeActivity()
           streamInto(msg.body, 'text').write(ev.delta)
           break
@@ -1273,7 +1273,8 @@ export class LLM {
   }
   retreat_panel () {
     this.models.close()
-    if (window.matchMedia(SCREEN_0).matches)
+    /* Below $screen-1 the chat covers the page, so a page change closes it. */
+    if (!window.matchMedia(SCREEN_1).matches)
       this.set_open(false)
     else if (this.expanded)
       this.set_expanded(false)
