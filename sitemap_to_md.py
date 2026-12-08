@@ -1,6 +1,9 @@
 import argparse
+import collections
+import json
 import logging
 import os
+import re
 import subprocess
 import sys
 import importlib
@@ -11,9 +14,6 @@ from urllib.parse import urlparse, urlunparse
 
 import xml.etree.ElementTree as ET
 
-from docling.document_converter import DocumentConverter, PdfFormatOption
-from docling.datamodel.base_models import InputFormat, ConversionStatus
-
 from logging_conf import set_logging
 
 
@@ -21,6 +21,7 @@ logger = logging.getLogger(__name__)
 
 sitemap_url = 'https://www.analog.com/media/en/en-pdf-sitemap.xml'
 sitemap_file = 'en-pdf-sitemap.xml'
+index_file = 'index.json'
 max_workers = 8
 max_docling_workers = 4
 cutoff_date = "2008-12-00"
@@ -42,7 +43,10 @@ _BACKENDS = {
 }
 
 
-def _make_converter(backend: str) -> DocumentConverter:
+def _make_converter(backend: str):
+    from docling.document_converter import DocumentConverter, PdfFormatOption
+    from docling.datamodel.base_models import InputFormat
+
     cls_path = _BACKENDS[backend]
     if cls_path is None:
         return DocumentConverter()
@@ -68,6 +72,7 @@ class Sitemap2MD:
         self._filter_single()
         self._fetch_pdfs(browser=self.browser)
         self._docling_pdfs()
+        write_index()
 
     def _get_sitemap(self):
         """Download the sitemap XML."""
@@ -284,6 +289,8 @@ class Sitemap2MD:
 
     def _docling_pdfs(self):
         """Convert all pending PDFs to Markdown using docling."""
+        from docling.datamodel.base_models import ConversionStatus
+
         self._silence_third_party()
         logger.info(f'docling: {len(self.pdfs_pendings)} pdfs in queue')
 
@@ -339,12 +346,72 @@ class Sitemap2MD:
             real_stderr.close()
 
 
+_GENERIC_HEADINGS = {
+    'features', 'applications', 'general description', 'description', 'typical application',
+    'typical applications', 'functional block diagram', 'table of contents', 'revision history',
+    'product highlights', 'benefits and features', 'key features', 'overview', 'pin configuration',
+}
+_DESCRIPTION = re.compile(r'^##\s+(general\s+)?description\b', re.I)
+_PART = re.compile(r'\b[A-Z][A-Za-z]{0,6}\d{2,6}[A-Za-z0-9]*(?:-[0-9][A-Za-z0-9]*)?\b')
+_NOT_PART = re.compile(
+    r'^(JESD\d|SPI|USB\d|IEC\d|ISO\d|EN\d|UL\d|RoHS|JEDEC|TIA|PCIe|DDR\d|LPDDR|SO\d|MSOP\d|QFN\d|'
+    r'LFCSP\d|SOT\d|TSSOP\d|DFN\d|BGA\d|PDIP\d|SOIC\d|TO\d|SC\d|CP\d|RU\d|RM\d|RN\d|RT\d|UJ\d|'
+    r'FIG\d|Rev\d|Figure\d|Table\d)', re.I)
+
+
+def _doc_title(lines):
+    """First specific heading, else the first sentence of the description."""
+    for line in lines[:200]:
+        if line.startswith('## '):
+            heading = line[3:].strip()
+            if heading.lower().rstrip(':') not in _GENERIC_HEADINGS and len(heading) > 8:
+                return heading
+            break
+    for i, line in enumerate(lines[:2000]):
+        if _DESCRIPTION.match(line):
+            para = next((l.strip() for l in lines[i + 1:i + 20]
+                         if l.strip() and not l.startswith(('#', '<!--', '|'))), '')
+            return re.split(r'(?<=[a-z0-9)])\.\s', para)[0][:160]
+    return ''
+
+
+def _doc_parts(stem, text):
+    """Part numbers sharing digits with the file name, or frequent ones,
+    without OCR fragments (T1529 of LT1529) and ordering codes."""
+    digits = set(re.findall(r'\d{3,}', stem))
+    counts = collections.Counter(re.sub(r'^The(?=[A-Z])', '', m)
+                                 for m in _PART.findall(text) if not _NOT_PART.match(m))
+    found = [p for p, n in counts.most_common() if any(d in p for d in digits) or n >= 5]
+    return [p for p in found
+            if not any(q != p and (q.endswith(p) or p.startswith(q)) for q in found)][:6]
+
+
+def write_index():
+    """Write the index of the Markdown documents, for the search."""
+    docs = []
+    for md_path in sorted(Path('media').rglob('*.md')):
+        text = md_path.read_text(errors='replace')
+        lines = text.split('\n')
+        lastmod = Sitemap2MD._parse_lastmod_comment(lines[0]) or ''
+        title = re.sub(r'\s+', ' ', _doc_title(lines)).strip()
+        docs.append([md_path.as_posix(), title, _doc_parts(md_path.stem, text),
+                     len(lines), len(text.encode()), lastmod])
+    columns = ['path', 'title', 'parts', 'lines', 'size', 'lastmod']
+    rows = ',\n'.join(json.dumps(doc, separators=(',', ':'), ensure_ascii=False) for doc in docs)
+    with open(index_file, 'w') as f:
+        f.write(f'{{"columns":{json.dumps(columns, separators=(",", ":"))},"docs":[\n{rows}\n]}}\n')
+    logger.info(f'index: {len(docs)} documents in {index_file}')
+
 
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--browser', action='store_true', help='Download PDFs via browser/Selenium')
+    parser.add_argument('--index', action='store_true', help=f'Only write {index_file}')
     args = parser.parse_args()
     set_logging()
-    Sitemap2MD(browser=args.browser).do()
+    if args.index:
+        write_index()
+    else:
+        Sitemap2MD(browser=args.browser).do()
 
 main()

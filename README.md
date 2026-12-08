@@ -5,6 +5,7 @@
 - [Requirements](#requirements)
 - [Usage](#usage)
   - [How it works](#how-it-works)
+  - [Index](#index)
 - [Performance](#performance)
 - [Converting PDFs that are not in the sitemap
   yet](#converting-pdfs-that-are-not-in-the-sitemap-yet)
@@ -47,6 +48,20 @@ python sitemap_to_md.py --browser  # fetch PDFs with a browser
    everything else is (re)downloaded and converted.
 4. Conversion tries the docling backends in order (`dlparse_v4`, `dlparse_v1`,
    `pypdfium2`) and keeps the first successful result.
+
+### Index
+
+`index.json` lists every Markdown document, for the documentation chat to
+search them without the GitHub API. It is written at the end of each run, or
+alone with:
+
+```sh
+python sitemap_to_md.py --index
+```
+
+Each row of `docs` follows `columns`: the path, a title (the first specific
+heading, or the first sentence of the description), the part numbers found in
+the text, the number of lines, the size in bytes and the `lastmod`.
 
 ## Performance
 
