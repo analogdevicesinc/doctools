@@ -18,6 +18,7 @@ import {hasKapaConsent, requestKapaConsent} from './llm-cookie.js'
 /* Below $screen-0 the chat covers the page, so a page change closes it. */
 const SCREEN_0 = '(max-width: 40em)'
 const SCREEN_1 = '(min-width: 65em)'
+const SIDEBAR_DELAY = 150 // ms
 const STORE_KEY = 'llm:sessions'
 const PAGE_MAX = 50000
 
@@ -1111,9 +1112,14 @@ export class LLM {
     this.$.tabs.replaceChildren(...started.map(session => this.new_tab(session)))
   }
   /* Expanded on a wide screen, the tabs and new session button move to the sidebar. */
-  place_tabs () {
+  place_tabs (delay = 0) {
     const $ = this.$
+    clearTimeout(this.place_timer)
     const sidebar = this.expanded && window.matchMedia(SCREEN_1).matches
+    if (delay && String(sidebar) !== $.chat.dataset.sidebar) {
+      this.place_timer = setTimeout(() => this.place_tabs(), delay)
+      return
+    }
     $.chat.dataset.sidebar = sidebar
     if (sidebar) {
       $.sidebar_header.append($.new_session)
@@ -1170,7 +1176,7 @@ export class LLM {
     this.sync_cancel()
     this.$.expand.ariaPressed = String(expanded)
     setLabel(this.$.expand, expanded ? 'Collapse' : 'Expand')
-    this.place_tabs()
+    this.place_tabs(this.open ? SIDEBAR_DELAY : 0)
   }
   animate_resize () {
     clearTimeout(this.resizing)

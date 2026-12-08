@@ -287,6 +287,11 @@ $chat-resize: left .2s ease, width .2s ease, padding .2s ease;
     display: none;
   }
 
+  .chat-header > :is(.chat-tabs, .chat-new) {
+    transition: opacity .15s ease-out;
+    animation: chat-fade .15s ease-out;
+  }
+
   .chat-new {
     @include icon-button("plus");
 
@@ -945,6 +950,7 @@ $chat-resize: left .2s ease, width .2s ease, padding .2s ease;
 
 @mixin expanded-position($rem, $vw, $offset: 0vw) {
   .chat[data-expanded="true"],
+  .chat[data-sidebar="true"] .chat-sidebar,
   .chat[data-expanded="true"][data-shown="true"] ~ .chat-composer {
     --llm-sidebar-left: max(calc(50vw - #{$offset} - #{math.div($rem, 2)} - #{math.div($vw, 2)}), calc(var(--chat-sidebar-width) + 2 * var(--chat-sidebar-gap)));
     --llm-sidebar-width: min(calc(#{$rem} + #{$vw}), calc(100vw - var(--llm-sidebar-left)));
@@ -969,6 +975,10 @@ $chat-resize: left .2s ease, width .2s ease, padding .2s ease;
       padding-left: var(--llm-sidebar-left);
       padding-right: var(--llm-sidebar-right);
     }
+
+    .chat-header > :is(.chat-tabs, .chat-new) {
+      opacity: 0;
+    }
   }
 
   .chat[data-expanded="true"][data-shown="true"] ~ .chat-composer {
@@ -990,10 +1000,12 @@ $chat-resize: left .2s ease, width .2s ease, padding .2s ease;
     display: flex;
     flex-direction: column;
     width: var(--chat-sidebar-width);
+    transition: opacity .15s ease-out;
+    animation: chat-fade .2s ease-out;
   }
 
-  &[data-resizing] .chat-sidebar {
-    transition: $chat-resize;
+  &:not([data-expanded="true"]) .chat-sidebar {
+    opacity: 0;
   }
 
   .chat-sidebar-header {
