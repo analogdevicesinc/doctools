@@ -594,7 +594,7 @@ function createOutputMessage (turn, popup, live) {
   button.addEventListener('click', () => popup.toggle(button, sources.list()))
   msg.el.append(button)
 
-  const working = DOM.new('div', {className: 'msg-working', role: 'status', textContent: 'Thinking...'})
+  const working = DOM.new('div', {className: 'msg-working', role: 'status', textContent: 'Warming up...'})
   msg.el.append(working)
   msg.el.dataset.state = 'pending'
   const started = () => {
