@@ -1581,6 +1581,16 @@ body:has(> .chat[data-shown="true"]) .localtoc {
   }
 }
 
+body:has(> .chat[data-shown="true"][data-expanded="true"]) {
+  overflow: hidden;
+}
+
+@media (width < variable.$screen-1) {
+  body:has(> .chat[data-shown="true"]) {
+    overflow: hidden;
+  }
+}
+
 #cancel-area-llm-fullscreen {
   position: fixed;
   inset: 0;
