@@ -399,6 +399,13 @@ const DEFAULT_TOOL_VIEW = {running: 'Calling', done: 'Called', target: () => nul
 const SEARCH_TEXT_MAX = 600
 
 function searchTool (search) {
+  const keys = Object.keys(search.$.keyCheckbox)
+  const repotoc = state.metadata?.repotoc ?? {}
+  const fallback = state.landing_page && keys.includes('system-level') ? ['system-level'] : []
+  const listed = keys.map(key => {
+    const {name, description} = repotoc[key] ?? {}
+    return `- ${key}` + (name ? `: ${name}` : '') + (description ? `, ${description}` : '')
+  })
   return {
     name: 'search_docs',
     description: 'Search the documentation by keywords. Returns sections with title, url and an excerpt, read the url for the full page.',
@@ -411,13 +418,18 @@ function searchTool (search) {
         },
         repositories: {
           type: 'array',
-          items: {type: 'string', enum: Object.keys(search.$.keyCheckbox)},
-          description: 'Documentation to search, empty for the current one.',
+          items: {type: 'string', enum: keys},
+          description: `Documentation to search, empty for ${fallback.length ? 'system-level' : 'the current one'}. ` +
+            'Pick the ones that fit the question, not the page: system-level for evaluation boards, setups, ' +
+            'distributions, software and applications, and a project for its own topics, like linux for drivers.' +
+            `\n${listed.join('\n')}`,
         },
       },
       required: ['query'],
     },
     async run ({query = '', repositories = []}, signal) {
+      if (!repositories.length)
+        repositories = fallback
       const results = await search.background_query(String(query), {repositories, signal})
       return {
         output: results.map(({repository, title, url, text}) =>
