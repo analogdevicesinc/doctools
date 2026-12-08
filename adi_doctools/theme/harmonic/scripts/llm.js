@@ -7,6 +7,7 @@ import {animateIn, createPresence, createLink, createLineStream,
 import {responsesStream, mockStream, kapaStream} from './llm-stream.js'
 import {createModelSelector} from './llm-model.js'
 import {githubTools} from './llm-github.js'
+import {technicalDocsTools} from './llm-technical-docs.js'
 import {hasKapaConsent, requestKapaConsent} from './llm-cookie.js'
 
 /**
@@ -393,6 +394,27 @@ const TOOL_VIEWS = {
     }),
   },
   ...githubViews(),
+  search_technical_docs: {
+    running: 'Searching',
+    done: 'Searched',
+    target: (input, output) => DOM.new('span', {
+      textContent: `technical docs “${input.query}”` + (output ? `, ${output.count} results` : ''),
+    }),
+  },
+  read_technical_doc: {
+    running: 'Reading',
+    done: 'Read',
+    target: (input, output) => output?.url ?
+      createLink(output.trace, `${output.name}, lines ${output.from}-${output.to}`) :
+      DOM.new('span', {textContent: input.path.split('/').pop()}),
+  },
+  grep_technical_doc: {
+    running: 'Searching',
+    done: 'Searched',
+    target: (input, output) => output?.url ?
+      createLink(output.trace, `${output.name} for “${input.pattern}”, ${output.count} matches`) :
+      DOM.new('span', {textContent: `${input.path.split('/').pop()} for “${input.pattern}”`}),
+  },
 }
 const DEFAULT_TOOL_VIEW = {running: 'Calling', done: 'Called', target: () => null}
 
@@ -639,6 +661,8 @@ function createOutputMessage (turn, popup, live) {
           entry.part.result(ev.output)
           if (entry.call.name === 'read' && ev.output.title)
             sources.setTitle(entry.call.input.url, ev.output.title)
+          else if (entry.call.name === 'read_technical_doc' && ev.output.url)
+            sources.cite(ev.output.url, ev.output.title || ev.output.name)
           break
         }
         case 'text':
@@ -1047,7 +1071,7 @@ export class LLM {
       }, onEnd, {
         thinking: this.effort, endpoint: model.endpoint, apiKey: this.models.apiKey(model.endpoint), model: model.name,
         page: page ? currentPage() : null, images,
-        tools: [searchTool(this.parent.search), readTool(), ...githubTools()],
+        tools: [searchTool(this.parent.search), readTool(), ...githubTools(), ...technicalDocsTools()],
       })
     }
   }
