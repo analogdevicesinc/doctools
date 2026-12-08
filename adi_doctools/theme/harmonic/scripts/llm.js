@@ -49,12 +49,11 @@ function createAttachments (container) {
   let images = []
   const render = () => {
     container.replaceChildren(
-      ...page ? [createChip('page', 'This page', `${document.title}\n${location.href}`, () => { page = false; render() })] : [],
+      ...page ? [createChip('page', 'Page', `${document.title}\n${location.href}`, () => { page = false; render() })] : [],
       ...images.map(image => createChip('image', image.name, image.name, () => {
         images = images.filter(i => i !== image)
         render()
       })))
-    container.hidden = !container.childElementCount
   }
   render()
   return {
