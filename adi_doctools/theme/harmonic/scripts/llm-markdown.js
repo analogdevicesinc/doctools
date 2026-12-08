@@ -144,7 +144,7 @@ export function createImage (src, alt, title) {
 }
 
 /**
- * Link of markdown, tool calls and the sources tray.
+ * Link of markdown, tool calls and the sources popup.
  * Same-origin links keep the current tab, so hot reload can take them over.
  */
 export function createLink (url, label) {

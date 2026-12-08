@@ -113,7 +113,7 @@
   display: none !important;
 }
 
-.chat-header, .chat-panel, .chat-tray, .chat-placeholder, .chat-composer, .chat::before {
+.chat-header, .chat-panel, .chat-placeholder, .chat-composer, .chat::before {
   position: fixed;
   left: var(--llm-sidebar-left);
   width: var(--llm-sidebar-width);
@@ -125,10 +125,6 @@ $chat-resize: left .2s ease, width .2s ease, padding .2s ease;
 .chat[data-resizing] {
   &::before, .chat-header, .chat-panel, & ~ .chat-composer {
     transition: $chat-resize;
-  }
-
-  .chat-tray {
-    transition: opacity .2s ease-out, clip-path .2s ease-out, $chat-resize;
   }
 
   .chat-placeholder {
@@ -297,30 +293,6 @@ $chat-resize: left .2s ease, width .2s ease, padding .2s ease;
     }
   }
 
-  .chat-sources {
-    @include icon-button("sources");
-
-    position: relative;
-
-    /* new sources, not seen yet */
-    &[data-unseen="true"]::after {
-      content: '';
-      position: absolute;
-      top: .25rem;
-      right: .25rem;
-      width: .5rem;
-      height: .5rem;
-      border-radius: 50%;
-      background: variable.$hmc-color-red-700;
-      box-shadow: 0 0 0 2px var(--bg-color1);
-    }
-
-    &[aria-expanded="true"] {
-      color: var(--text-color1);
-      background-color: var(--bg-color2);
-    }
-  }
-
   .chat-expand {
     @include icon-button("maximize");
 
@@ -430,56 +402,6 @@ $chat-resize: left .2s ease, width .2s ease, padding .2s ease;
 
   .tab:not([data-active="true"]) > .tab-close {
     display: none;
-  }
-
-  .chat-tray {
-    top: var(--chat-body-top);
-    bottom: var(--chat-bottom);
-    z-index: 2;
-    overflow-y: auto;
-    overscroll-behavior: contain;
-    padding: .5rem 1rem;
-    background: var(--bg-color1);
-    opacity: 0;
-    clip-path: inset(0 0 100% 0);
-    transition: opacity .2s ease-out, clip-path .2s ease-out, left 0s, width 0s, padding 0s;
-
-    &[data-shown="true"] {
-      opacity: 1;
-      clip-path: inset(0);
-    }
-
-    &[data-shown="false"] {
-      pointer-events: none;
-    }
-  }
-
-  .tray-empty {
-    margin: .5rem 0;
-    color: var(--text-color3);
-  }
-
-  .tray-list {
-    margin: 0;
-    padding: 0;
-    list-style: none;
-  }
-
-  .tray-item {
-    display: flex;
-    align-items: baseline;
-    gap: .5rem;
-    padding: .5rem 0;
-    border-bottom: variable.$border-td;
-  }
-
-  .tray-count {
-    flex: none;
-    padding: 0 .4rem;
-    border-radius: .5rem;
-    font-size: .8em;
-    color: var(--text-color2);
-    background: var(--bg-color2);
   }
 
   .chat-log, .chat-tabs {
@@ -646,6 +568,36 @@ $chat-resize: left .2s ease, width .2s ease, padding .2s ease;
     overflow: hidden;
     clip-path: inset(50%);
     white-space: nowrap;
+  }
+
+  .msg-sources {
+    display: none;
+    align-items: center;
+    gap: .25rem;
+    margin-top: .5rem;
+    padding: .125rem .5rem .125rem .25rem;
+    font: inherit;
+    font-size: .85em;
+    color: var(--text-color3);
+    border: none;
+    border-radius: variable.$border-radius;
+    cursor: pointer;
+    user-select: none;
+    transition: color .2s ease, background-color .2s ease;
+
+    &::before {
+      @include icon("sources", 1.1rem);
+    }
+
+    &:hover, &[aria-expanded="true"] {
+      color: var(--text-color1);
+      background: var(--bg-color2);
+    }
+  }
+
+  .msg[data-state="done"] .msg-sources:not([hidden]),
+  .msg[data-state="stopped"] .msg-sources:not([hidden]) {
+    display: flex;
   }
 
   .part + .part, .activity + .part, .part + .activity {
@@ -979,7 +931,7 @@ $chat-resize: left .2s ease, width .2s ease, padding .2s ease;
 }
 
 @media (min-width: variable.$screen-1) {
-  .chat::before, .chat .chat-header, .chat .chat-tray {
+  .chat::before, .chat .chat-header {
     border-left: variable.$border-panel2;
   }
 
@@ -1013,10 +965,6 @@ $chat-resize: left .2s ease, width .2s ease, padding .2s ease;
       border-left: none;
       padding-left: var(--llm-sidebar-left);
       padding-right: var(--llm-sidebar-right);
-    }
-
-    .chat-tray {
-      border-left: none;
     }
   }
 
@@ -1248,6 +1196,11 @@ body:has(> .chat[data-shown="true"]) .localtoc {
   transform-origin: bottom;
   transition: .125s ease-out transform, .125s opacity ease, visibility 0s .125s;
 
+  &.down {
+    transform: perspective(1em) translate3d(0, -2em, -.25em);
+    transform-origin: top;
+  }
+
   &.on {
     opacity: 1;
     pointer-events: initial;
@@ -1322,6 +1275,49 @@ body:has(> .chat[data-shown="true"]) .localtoc {
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
+}
+
+.chat-sources-popup {
+  user-select: none;
+}
+
+.chat-sources-item {
+  display: block;
+  padding: .4rem .5rem;
+  overflow: hidden;
+  color: var(--text-color2);
+  text-decoration: none;
+  border-radius: variable.$border-radius;
+
+  &:hover, &:focus-visible {
+    color: var(--text-color1);
+    background: var(--bg-color1);
+    outline: none;
+  }
+}
+
+.chat-sources-title, .chat-sources-url {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.chat-sources-title {
+  font-size: .85em;
+}
+
+.chat-sources-url {
+  font-size: .75em;
+  color: var(--text-color3);
+}
+
+.chat-sources-count {
+  margin-left: .4rem;
+  padding: 0 .4rem;
+  border-radius: .5rem;
+  font-size: .85em;
+  background: var(--bg-color1);
 }
 
 .chat-model-option {
