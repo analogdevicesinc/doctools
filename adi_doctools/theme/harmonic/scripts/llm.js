@@ -548,8 +548,16 @@ function createError (parent, ev) {
  * Output message, consumes the stream events.
  * live: streaming.
  */
-function createOutputMessage (turn, sources, live) {
+function createOutputMessage (turn, popup, live) {
   const msg = createMessage(turn, 'output')
+  const button = DOM.new('button', {className: 'msg-sources', type: 'button', hidden: true, ariaExpanded: 'false', ariaHasPopup: 'dialog'})
+  const sources = createSources(items => {
+    button.hidden = !items.length
+    button.textContent = `${items.length} ${items.length === 1 ? 'Source' : 'Sources'}`
+    popup.refresh(button, items)
+  })
+  button.addEventListener('click', () => popup.toggle(button, sources.list()))
+  msg.el.append(button)
 
   const working = DOM.new('div', {className: 'msg-working', role: 'status', textContent: 'Thinking...'})
   msg.el.append(working)
@@ -681,49 +689,84 @@ function createSources (onChange) {
 }
 
 /**
- * Popup with a sources list.
- * The button has a dot while there are sources not seen on the popup yet.
+ * Popup with the sources of a reply, anchored to its button, shared by all replies.
  */
-function createTray (tray, button) {
-  const empty = DOM.new('p', {className: 'tray-empty', textContent: 'No pages read yet.'})
-  const list = DOM.new('ul', {className: 'tray-list'})
-  tray.append(empty, list)
-  const show = createPresence(tray)
-  let open = false
-  let seen = 0
+function createSourcesPopup () {
+  const popup = DOM.new('div', {className: 'chat-model-popup chat-sources-popup', role: 'dialog', ariaLabel: 'Sources'})
+  const cancel = DOM.new('div', {className: 'chat-model-cancel', hidden: true})
+  const list = DOM.new('div', {className: 'chat-model-list'})
+  popup.append(list)
+  document.body.append(cancel, popup)
+  let anchor = null
 
-  const toggle = next => {
-    open = next
-    show(open)
-    button.ariaExpanded = String(open)
-    if (open) {
-      seen = list.children.length
-      button.dataset.unseen = false
-    }
+  const render = items => {
+    list.replaceChildren(...items.map(s => {
+      const a = createLink(s.url, '')
+      a.className = 'chat-sources-item'
+      a.append(DOM.new('span', {className: 'chat-sources-title', textContent: s.title || s.url}))
+      a.append(DOM.new('span', {className: 'chat-sources-url', textContent: s.url}))
+      if (s.count > 1)
+        a.firstChild.append(DOM.new('span', {className: 'chat-sources-count', textContent: `x${s.count}`}))
+      return a
+    }))
   }
-  button.addEventListener('click', () => toggle(!open))
+  const place = () => {
+    const rect = anchor.getBoundingClientRect()
+    const below = window.innerHeight - rect.bottom
+    const down = below >= rect.top || below >= 240
+    popup.classList.toggle('down', down)
+    popup.style.top = down ? `${rect.bottom + 8}px` : ''
+    popup.style.bottom = down ? '' : `${window.innerHeight - rect.top + 8}px`
+    popup.style.left = `${Math.max(8, Math.min(rect.left, window.innerWidth - popup.offsetWidth - 8))}px`
+    popup.style.maxHeight = `min(${Math.max(0, (down ? below : rect.top) - 16)}px, 24rem)`
+  }
+  const close = () => {
+    popup.classList.remove('on')
+    cancel.hidden = true
+    if (anchor)
+      anchor.ariaExpanded = 'false'
+    anchor = null
+  }
+  const open = (button, items) => {
+    close()
+    anchor = button
+    render(items)
+    cancel.hidden = false
+    place()
+    popup.classList.add('on')
+    button.ariaExpanded = 'true'
+    list.firstChild?.focus()
+  }
+  cancel.addEventListener('click', close)
+  list.addEventListener('click', e => {
+    if (e.target.closest('a'))
+      close()
+  })
+  popup.addEventListener('keydown', e => {
+    if (e.key === 'Escape') {
+      e.preventDefault()
+      e.stopPropagation()
+      const button = anchor
+      close()
+      button?.focus()
+    } else if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+      const items = [...list.children]
+      const i = items.indexOf(document.activeElement)
+      items[(i + (e.key === 'ArrowDown' ? 1 : -1) + items.length) % items.length]?.focus()
+      e.preventDefault()
+    }
+  })
+  window.addEventListener('resize', close)
 
   return {
     get open () {
-      return open
+      return anchor !== null
     },
-    close () {
-      toggle(false)
-    },
-    /* reset: another session's list, already seen */
-    render (items, reset = false) {
-      if (reset || open)
-        seen = items.length
-      button.dataset.unseen = items.length > seen
-      setLabel(button, `Sources (${items.length})`)
-      empty.hidden = items.length > 0
-      list.replaceChildren(...items.map(s => {
-        const li = DOM.new('li', {className: 'tray-item'})
-        li.append(createLink(s.url, s.title || s.url))
-        if (s.count > 1)
-          li.append(' ', DOM.new('span', {className: 'tray-count', textContent: `x${s.count}`}))
-        return li
-      }))
+    close,
+    toggle: (button, items) => button === anchor ? close() : open(button, items),
+    refresh (button, items) {
+      if (button === anchor)
+        render(items)
     }
   }
 }
@@ -812,13 +855,11 @@ function recordEvent (turn, ev) {
 /**
  * One session's DOM and live stream, built by replaying the stored turns.
  * Keeps working while detached, so a reply goes on in a background tab.
- * hooks.onSources(items): the sources list changed.
  * hooks.onState(): a turn started or ended, or the queue changed.
  * hooks.stream(): the backend for the next reply.
  */
 function createSessionView (session, hooks) {
   const root = DOM.new('div', {className: 'session'})
-  const sources = createSources(hooks.onSources)
   let abort = null // set while a reply is streaming
   let queued = '' // sent once the reply is done
 
@@ -826,7 +867,7 @@ function createSessionView (session, hooks) {
     const container = DOM.new('div', {className: 'turn'})
     root.append(container)
     const user = createUserMessage(container, turn.user, turn.files)
-    const output = createOutputMessage(container, sources, live)
+    const output = createOutputMessage(container, hooks.popup, live)
     if (live) {
       animateIn(user.el)
       animateIn(output.el)
@@ -848,7 +889,6 @@ function createSessionView (session, hooks) {
 
   return {
     el: root,
-    sources,
     get streaming () {
       return abort !== null
     },
@@ -1011,10 +1051,7 @@ export class LLM {
     let view = this.views.get(session.id)
     if (!view) {
       view = createSessionView(session, {
-        onSources: items => {
-          if (this.is_active(session))
-            this.tray.render(items)
-        },
+        popup: this.sources_popup,
         onState: () => {
           this.store.save()
           this.refresh()
@@ -1080,7 +1117,7 @@ export class LLM {
     this.store.save()
     const view = this.view_of(this.store.active)
     this.$.thread.replaceChildren(view.el)
-    this.tray.render(view.sources.list(), true)
+    this.sources_popup.close()
     this.refresh()
     this.scroll_tab()
     this.stick.stick(true)
@@ -1097,7 +1134,7 @@ export class LLM {
       this.stick.stick(true) // a hidden scroller loses its position
       this.scroll_tab()
     } else {
-      this.tray.close() // it covers the composer
+      this.sources_popup.close()
       this.$.input.blur() // so the next focus opens it again
       this.$.input.value = ''
       this.autosize()
@@ -1167,8 +1204,8 @@ export class LLM {
     this.$.input.focus()
   }
   escape () {
-    if (this.tray.open)
-      this.tray.close()
+    if (this.sources_popup.open)
+      this.sources_popup.close()
     else
       this.set_open(false)
   }
@@ -1187,11 +1224,8 @@ export class LLM {
     $.chat = DOM.new('section', {className: 'chat', hidden: true})
     $.tabs = DOM.new('div', {className: 'chat-tabs', role: 'tablist', ariaLabel: 'Sessions'})
     $.new_session = createButton('chat-new', 'New session')
-    $.sources = createButton('chat-sources', 'Sources (0)', {ariaExpanded: 'false'})
     $.expand = createButton('chat-expand', 'Expand', {ariaPressed: 'false'})
     $.close = createButton('chat-close', 'Close chat')
-    $.tray = DOM.new('div', {className: 'chat-tray', id: 'chat-tray', hidden: true})
-    $.sources.setAttribute('aria-controls', $.tray.id)
     $.placeholder = this.new_placeholder()
     $.thread = DOM.new('div', {className: 'chat-thread'})
     $.log = DOM.new('div', {className: 'chat-log', role: 'log', tabIndex: 0})
@@ -1199,7 +1233,7 @@ export class LLM {
 
     const header = DOM.new('header', {className: 'chat-header'})
     const actions = DOM.new('div', {className: 'chat-header-actions'})
-    actions.append($.sources, $.expand, $.close)
+    actions.append($.expand, $.close)
     header.append($.tabs, $.new_session, actions)
     $.panel = DOM.new('div', {className: 'chat-panel'})
     $.queued = DOM.new('button', {className: 'chat-queued', type: 'button', hidden: true, title: 'Edit queued message'})
@@ -1208,7 +1242,7 @@ export class LLM {
     bubble.append($.queued_text)
     $.queued.append(DOM.new('span', {className: 'chat-queued-label', textContent: 'Queued'}), bubble)
     $.panel.append($.log, $.queued)
-    $.chat.append(header, $.tray, $.panel, $.placeholder)
+    $.chat.append(header, $.panel, $.placeholder)
   }
   new_placeholder () {
     const placeholder = DOM.new('div', {className: 'chat-placeholder', hidden: true})
@@ -1271,7 +1305,7 @@ export class LLM {
     this.show_chat = createPresence($.chat)
     this.show_placeholder = createPresence($.placeholder)
     this.show_queued = createPresence($.queued)
-    this.tray = createTray($.tray, $.sources)
+    this.sources_popup = createSourcesPopup()
     this.store = createSessionStore(STORE_KEY)
 
     $.tabs.addEventListener('click', e => {
