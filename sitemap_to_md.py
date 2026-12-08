@@ -379,8 +379,8 @@ def _doc_parts(stem, text):
     """Part numbers sharing digits with the file name, or frequent ones,
     without OCR fragments (T1529 of LT1529) and ordering codes."""
     digits = set(re.findall(r'\d{3,}', stem))
-    counts = collections.Counter(re.sub(r'^The(?=[A-Z])', '', m)
-                                 for m in _PART.findall(text) if not _NOT_PART.match(m))
+    counts = collections.Counter(re.sub(r'^The(?=[A-Z])', '', m) for m in _PART.findall(text)
+                                 if not _NOT_PART.match(m) and not re.search(r'[a-z]{4}', m))
     found = [p for p, n in counts.most_common() if any(d in p for d in digits) or n >= 5]
     return [p for p in found
             if not any(q != p and (q.endswith(p) or p.startswith(q)) for q in found)][:6]
