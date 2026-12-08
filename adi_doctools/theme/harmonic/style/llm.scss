@@ -5,6 +5,8 @@
 
 :root {
   --chat-header-height: 3.5rem;
+  --chat-sidebar-width: 15rem;
+  --chat-sidebar-gap: clamp(1rem, 10vw - 5rem, 8rem);
   /* one-line input and actions, then kept in sync by trackHeight() */
   --chat-composer-height: calc(3.75rem + 26px);
   --chat-input-line: 22px;
@@ -281,11 +283,14 @@ $chat-resize: left .2s ease, width .2s ease, padding .2s ease;
     border-bottom: variable.$border-panel1;
   }
 
+  .chat-sidebar {
+    display: none;
+  }
+
   .chat-new {
     @include icon-button("plus");
 
     margin-left: -.25rem;
-    border-radius: 50%;
 
     &[data-active="true"] {
       color: var(--text-color1);
@@ -335,8 +340,7 @@ $chat-resize: left .2s ease, width .2s ease, padding .2s ease;
     align-items: center;
     max-width: 12em;
     height: 2rem;
-    border-radius: 1rem;
-    border: variable.$border-panel2;
+    border-radius: variable.$border-radius;
     color: var(--text-color2);
     font-size: .9em;
 
@@ -349,7 +353,6 @@ $chat-resize: left .2s ease, width .2s ease, padding .2s ease;
   .tab[data-active="true"] {
     color: var(--text-color1);
     background: var(--bg-color3);
-    border-color: transparent;
   }
 
   .tab[data-state="streaming"] .tab-select::before {
@@ -369,7 +372,7 @@ $chat-resize: left .2s ease, width .2s ease, padding .2s ease;
     font: inherit;
     color: inherit;
     cursor: pointer;
-    border-radius: 1rem;
+    border-radius: variable.$border-radius;
   }
 
   .tab button.tab-select {
@@ -943,8 +946,8 @@ $chat-resize: left .2s ease, width .2s ease, padding .2s ease;
 @mixin expanded-position($rem, $vw, $offset: 0vw) {
   .chat[data-expanded="true"],
   .chat[data-expanded="true"][data-shown="true"] ~ .chat-composer {
-    --llm-sidebar-width: calc(#{$rem} + #{$vw});
-    --llm-sidebar-left: calc(50vw - #{$offset} - #{math.div($rem, 2)} - #{math.div($vw, 2)});
+    --llm-sidebar-left: max(calc(50vw - #{$offset} - #{math.div($rem, 2)} - #{math.div($vw, 2)}), calc(var(--chat-sidebar-width) + 2 * var(--chat-sidebar-gap)));
+    --llm-sidebar-width: min(calc(#{$rem} + #{$vw}), calc(100vw - var(--llm-sidebar-left)));
     --llm-sidebar-right: calc(100% - var(--llm-sidebar-left) - var(--llm-sidebar-width));
   }
 }
@@ -974,6 +977,66 @@ $chat-resize: left .2s ease, width .2s ease, padding .2s ease;
     border-left: none;
     padding-left: calc(var(--llm-sidebar-left) + var(--chat-composer-pad));
     padding-right: calc(var(--llm-sidebar-right) + var(--chat-composer-pad));
+  }
+}
+
+.chat[data-sidebar="true"] {
+  .chat-sidebar {
+    position: fixed;
+    top: calc(var(--chat-body-top) + 1rem);
+    bottom: calc(var(--chat-bottom) + 1rem);
+    left: calc(var(--llm-sidebar-left) - var(--chat-sidebar-gap) - var(--chat-sidebar-width));
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    width: var(--chat-sidebar-width);
+  }
+
+  &[data-resizing] .chat-sidebar {
+    transition: $chat-resize;
+  }
+
+  .chat-sidebar-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: .75rem;
+  }
+
+  .chat-sidebar-title {
+    font-size: .85em;
+    color: var(--text-color3);
+  }
+
+  .chat-new {
+    margin: 0;
+  }
+
+  .chat-tabs {
+    flex-direction: column;
+    align-items: stretch;
+    min-height: 0;
+    padding: .25rem 0;
+    overflow-x: hidden;
+    overflow-y: auto;
+    mask-image: none;
+  }
+
+  .tab {
+    max-width: none;
+
+    &:not([data-active="true"]) > .tab-close {
+      display: flex;
+      opacity: 0;
+    }
+
+    &:hover > .tab-close, &:focus-within > .tab-close {
+      opacity: 1;
+    }
+  }
+
+  .tab button.tab-select {
+    text-align: left;
   }
 }
 

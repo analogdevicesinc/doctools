@@ -17,6 +17,7 @@ import {hasKapaConsent, requestKapaConsent} from './llm-cookie.js'
 
 /* Below $screen-0 the chat covers the page, so a page change closes it. */
 const SCREEN_0 = '(max-width: 40em)'
+const SCREEN_1 = '(min-width: 65em)'
 const STORE_KEY = 'llm:sessions'
 const PAGE_MAX = 50000
 
@@ -1090,18 +1091,37 @@ export class LLM {
   /* Tabs, send button and empty state, from the current state. */
   refresh () {
     const store = this.store
-    const started = store.sessions.filter(s => s.turns.length)
     const empty = store.active.turns.length === 0
     this.$.new_session.dataset.active = empty
     this.$.new_session.ariaPressed = String(empty)
-    this.$.new_session.hidden = !started.length
-    this.$.tabs.replaceChildren(...started.map(session => this.new_tab(session)))
+    this.refresh_tabs()
     this.refresh_send()
     const queued = this.view_of(store.active).queued
     if (queued)
       this.$.queued_text.textContent = queued
     this.show_queued(queued !== '')
     this.show_placeholder(empty)
+  }
+  /* The sidebar lists the newest on top. */
+  refresh_tabs () {
+    const started = this.store.sessions.filter(s => s.turns.length)
+    if (this.$.chat.dataset.sidebar === 'true')
+      started.reverse()
+    this.$.new_session.hidden = this.$.sidebar.hidden = !started.length
+    this.$.tabs.replaceChildren(...started.map(session => this.new_tab(session)))
+  }
+  /* Expanded on a wide screen, the tabs and new session button move to the sidebar. */
+  place_tabs () {
+    const $ = this.$
+    const sidebar = this.expanded && window.matchMedia(SCREEN_1).matches
+    $.chat.dataset.sidebar = sidebar
+    if (sidebar) {
+      $.sidebar_header.append($.new_session)
+      $.sidebar.append($.tabs)
+    } else {
+      $.header_actions.before($.tabs, $.new_session)
+    }
+    this.refresh_tabs()
   }
   refresh_send () {
     const stop = this.view_of(this.store.active).streaming && !this.$.input.value.trim()
@@ -1150,6 +1170,7 @@ export class LLM {
     this.sync_cancel()
     this.$.expand.ariaPressed = String(expanded)
     setLabel(this.$.expand, expanded ? 'Collapse' : 'Expand')
+    this.place_tabs()
   }
   animate_resize () {
     clearTimeout(this.resizing)
@@ -1232,9 +1253,13 @@ export class LLM {
     $.log.append($.thread)
 
     const header = DOM.new('header', {className: 'chat-header'})
-    const actions = DOM.new('div', {className: 'chat-header-actions'})
-    actions.append($.expand, $.close)
-    header.append($.tabs, $.new_session, actions)
+    $.header_actions = DOM.new('div', {className: 'chat-header-actions'})
+    $.header_actions.append($.expand, $.close)
+    header.append($.tabs, $.new_session, $.header_actions)
+    $.sidebar = DOM.new('nav', {className: 'chat-sidebar', ariaLabel: 'Recents'})
+    $.sidebar_header = DOM.new('div', {className: 'chat-sidebar-header'})
+    $.sidebar_header.append(DOM.new('span', {className: 'chat-sidebar-title', textContent: 'Recents'}))
+    $.sidebar.append($.sidebar_header)
     $.panel = DOM.new('div', {className: 'chat-panel'})
     $.queued = DOM.new('button', {className: 'chat-queued', type: 'button', hidden: true, title: 'Edit queued message'})
     $.queued_text = DOM.new('span', {className: 'chat-queued-text'})
@@ -1242,7 +1267,7 @@ export class LLM {
     bubble.append($.queued_text)
     $.queued.append(DOM.new('span', {className: 'chat-queued-label', textContent: 'Queued'}), bubble)
     $.panel.append($.log, $.queued)
-    $.chat.append(header, $.panel, $.placeholder)
+    $.chat.append(header, $.sidebar, $.panel, $.placeholder)
   }
   new_placeholder () {
     const placeholder = DOM.new('div', {className: 'chat-placeholder', hidden: true})
@@ -1398,6 +1423,7 @@ export class LLM {
         $.input.focus()
     }, {capture: true})
     this.set_expanded(this.parent.domain.get_settings().llm?.panel?.expanded === true)
+    window.matchMedia(SCREEN_1).addEventListener('change', () => this.place_tabs())
     window.addEventListener('app:hot_reload:state_change', () => this.retreat_panel())
     window.addEventListener('app:hot_reload:page_loaded', () => this.attachments.restorePage())
     window.addEventListener('app:search:opened', () => this.set_open(false))
