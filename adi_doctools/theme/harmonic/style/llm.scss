@@ -979,6 +979,21 @@ $chat-resize: left .2s ease, width .2s ease, padding .2s ease;
     .chat-header > :is(.chat-tabs, .chat-new) {
       opacity: 0;
     }
+
+    .chat-panel {
+      left: 0;
+      width: 100%;
+    }
+
+    .chat-log {
+      padding-left: calc(var(--llm-sidebar-left) + 1rem);
+      padding-right: calc(var(--llm-sidebar-right) + 1rem);
+    }
+
+    .chat-queued {
+      right: calc(var(--llm-sidebar-right) + 1rem);
+      max-width: calc((var(--llm-sidebar-width) - 2rem) * .85);
+    }
   }
 
   .chat[data-expanded="true"][data-shown="true"] ~ .chat-composer {
