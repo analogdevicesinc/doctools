@@ -1638,6 +1638,31 @@ body:has(> .chat[data-shown="true"][data-expanded="true"]) {
   }
 }
 
+/* Bottom sheet, the whole visible area with the keyboard open. */
+@media (width < variable.$screen-1) {
+  .chat {
+    --chat-sheet-height: min(var(--vv-height), var(--vv-height) + var(--vv-bottom) - 3rem);
+    --chat-sheet-top: calc(var(--vv-top) + var(--vv-height) - var(--chat-sheet-height));
+    --chat-body-top: calc(var(--chat-sheet-top) + var(--chat-header-height));
+
+    .chat-header {
+      top: var(--chat-sheet-top);
+      border-radius: 1em 1em 0 0;
+      box-shadow: 0 -.3rem .3rem rgba(0, 0, 0, .1), 0 0 .075rem rgba(0, 0, 0, .15);
+    }
+
+    .chat-panel {
+      max-height: calc(var(--chat-sheet-height) - var(--chat-header-height) - var(--chat-composer-height));
+    }
+  }
+
+  body:has(> .chat[data-shown="true"]) #cancel-area-llm-fullscreen {
+    background: rgba(0, 0, 0, .25);
+    opacity: 1;
+    pointer-events: auto;
+  }
+}
+
 .chat[data-shown="true"] ~ .chat-composer {
   /* over the chat, for the attachments overflow */
   z-index: 16;
