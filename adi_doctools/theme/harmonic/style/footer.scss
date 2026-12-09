@@ -1,4 +1,8 @@
+@use 'sass:map';
+@use 'sass:math';
+
 @use "variable";
+@use "size";
 
 footer.portal {
     --line: color-mix(in srgb, #4b545d calc(var(--is-dark-theme, 0) * 100%), #b7bbc3);
@@ -6,9 +10,12 @@ footer.portal {
     position: relative;
     display: block;
     z-index: 17;
-    margin: 0;
-    padding: 2.25rem max(1rem, calc(50vw - 33rem)) 1.5rem;
-    background: color-mix(in srgb, var(--bg-color2) calc(var(--is-dark-theme, 0) * 100%), #f0f1f3);
+    margin: 4rem 0 0;
+    border-top: 1px solid var(--line);
+    --pl: 1rem;
+    --pr: 1rem;
+    padding: 2.25rem var(--pr) 1.5rem var(--pl);
+    background: var(--bg-color1);
     color: var(--text-color1);
     font-family: Inter, sans-serif;
     font-size: 16px;
@@ -87,7 +94,16 @@ footer.portal {
         justify-content: space-between;
         gap: .5rem 1.5rem;
         padding-top: 1.5rem;
-        border-top: 1px solid var(--line);
+
+        &::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            right: 0;
+            align-self: flex-start;
+            margin-top: -1.5rem;
+            border-top: 1px solid var(--line);
+        }
         font-size: 14px;
         color: var(--text-color2);
 
@@ -126,9 +142,35 @@ footer.portal {
             flex-direction: column;
             align-items: flex-start;
             padding-top: 0;
-            border-top: none;
+
+            &::before {
+                display: none;
+            }
         }
     }
+}
+
+@mixin footer-align($rem, $vw, $offset: 0vw) {
+    footer.portal {
+        $left: calc(50vw - #{$offset} - #{math.div($rem, 2)} - #{math.div($vw, 2)});
+        --pl: calc(#{$left} + 1rem);
+        --pr: calc(100% - #{$left} - #{$rem} - #{$vw} + 1rem);
+    }
+}
+
+@media (min-width: variable.$screen-1) and (max-width: variable.$screen-3) {
+    @include footer-align(
+        map.get(map.get(size.$bodywrapper-sizes, screen-1-3), rem),
+        map.get(map.get(size.$bodywrapper-sizes, screen-1-3), vw),
+        map.get(map.get(size.$bodywrapper-sizes, screen-1-3), offset)
+    );
+}
+
+@media (min-width: variable.$screen-3) {
+    @include footer-align(
+        map.get(map.get(size.$bodywrapper-sizes, screen-3), rem),
+        map.get(map.get(size.$bodywrapper-sizes, screen-3), vw)
+    );
 }
 
 @media screen and (min-width: variable.$screen-1) {
