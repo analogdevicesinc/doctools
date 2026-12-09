@@ -37,14 +37,6 @@ export class Footer {
       return
     app.footer = this
 
-    const text = [...footer.childNodes].find(n => n.nodeType === Node.TEXT_NODE && n.data.includes('Made with'))
-    const credits = []
-    if (text) {
-      text.data = text.data.slice(text.data.indexOf('Made with'))
-      for (let n = text; n; n = n.nextSibling)
-        credits.push(n)
-    }
-
     const logo = link(['', 'https://developer.analog.com/'], 'logo')
     logo.setAttribute('aria-label', 'ADI Developer')
     const join = DOM.new('div', {className: 'column'})
@@ -61,8 +53,6 @@ export class Footer {
     const copyright = DOM.new('p', {
       innerText: `©${new Date().getFullYear()} Analog Devices, Inc. All Rights Reserved`
     })
-    if (credits.length)
-      copyright.append(' | ', ...credits)
     const bottom = DOM.new('div', {className: 'bottom'})
     bottom.append(nav('legal', 'Legal', legal.map(l => link(l))), copyright)
 
