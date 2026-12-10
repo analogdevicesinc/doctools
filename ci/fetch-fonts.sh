@@ -26,6 +26,12 @@ files[barlow]="fonts/$format/Barlow-Medium.$format fonts/$format/Barlow-SemiBold
 files[inter]="${dir[inter]}/Inter-Regular.$format ${dir[inter]}/Inter-SemiBold.$format LICENSE.txt"
 files[jetbrains-mono]="fonts/${dir[jetbrains-mono]}/JetBrainsMono-Regular.$format fonts/${dir[jetbrains-mono]}/JetBrainsMono-Bold.$format OFL.txt"
 
+if [ "$format" = ttf ]; then
+	files[barlow]="${files[barlow]} fonts/ttf/Barlow-Regular.$format fonts/ttf/Barlow-Italic.$format fonts/ttf/Barlow-SemiBoldItalic.$format"
+	files[inter]="${files[inter]} ${dir[inter]}/Inter-Italic.$format ${dir[inter]}/Inter-SemiBoldItalic.$format"
+	files[jetbrains-mono]="${files[jetbrains-mono]} fonts/${dir[jetbrains-mono]}/JetBrainsMono-Italic.$format fonts/${dir[jetbrains-mono]}/JetBrainsMono-BoldItalic.$format"
+fi
+
 declare -A ext
 ext[barlow]="tar.gz"
 ext[inter]="zip"
