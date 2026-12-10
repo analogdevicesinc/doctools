@@ -122,6 +122,36 @@ def replace(old, new):
     old.getparent().replace(old, new)
 
 
+# Text width in inches: letter paper with the 1in margins passed to Pandoc
+TEXT_WIDTH_IN = 6.5
+# Image pixels per inch, as \sphinxpxdimen=.5bp in the Sphinx PDFs
+IMAGE_DPI = 144
+
+
+def fonts_tex():
+    """The Sphinx font setup. Pandoc's template resets the main font's scale
+    to 1, so ask for Scale=MatchLowercase again, or Inter (and everything
+    matched to it) comes out about 27% larger than in the Sphinx PDFs."""
+    return latex_elements['fontpkg'].replace(
+        '\\setmainfont{Inter}', '\\setmainfont{Inter}[Scale=MatchLowercase]')
+
+
+def image_size(source):
+    """(share of the text width, height in inches) for a raster image, from
+    its pixel size at IMAGE_DPI and up to 90% of the text width, or None.
+    DPI metadata in screenshots is unreliable, so it's ignored."""
+    if source.suffix.lower() not in ('.png', '.jpg', '.jpeg', '.gif', '.webp'):
+        return None
+    try:
+        from PIL import Image
+        with Image.open(source) as im:
+            px_w, px_h = im.size
+    except (ImportError, OSError):
+        return None
+    share = min(px_w / IMAGE_DPI / TEXT_WIDTH_IN, 0.9)
+    return share, share * TEXT_WIDTH_IN * px_h / px_w
+
+
 class PageConverter:
     def __init__(self, site_dir, url_ids, output, site_url, directory_urls):
         self.site_dir = site_dir
@@ -226,6 +256,12 @@ class PageConverter:
             img.set('src', asset)
             for attr in ('width', 'height', 'style', 'loading'):
                 img.attrib.pop(attr, None)
+            size = image_size(source)
+            if size:
+                share, height_in = size
+                img.set('width', f'{max(share * 100, 1):.0f}%')
+                # Read by latex.lua to keep a step's text with its image
+                img.set('data-height-in', f'{height_in:.2f}')
 
     def _copy_image(self, source):
         suffix = source.suffix.lower()
@@ -384,7 +420,7 @@ def zensical_to_latex(args):
             raise ValueError('the output directory must be outside the built site')
         output.mkdir(parents=True, exist_ok=True)
         combine_pages(config, site_dir, output)
-        (output / 'fonts.tex').write_text(latex_elements['fontpkg'], encoding='utf-8')
+        (output / 'fonts.tex').write_text(fonts_tex(), encoding='utf-8')
         cover = generate_latex_cover(str(output), title, description, author, args.version)
         (output / 'cover.tex').write_text(cover + '\\pagenumbering{roman}\n', encoding='utf-8')
         subprocess.run([
