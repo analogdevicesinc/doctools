@@ -7,9 +7,9 @@ import {
   addRole, addTable, setHeading, headingAt, setLink, tableStep, leaveDirective, openContent, withoutTrailing, fold
 } from '../adoc_gui/web/ops.js'
 import { linkOf } from '../adoc_gui/web/links.js'
-import { completionAt, roleQuestion } from '../adoc_gui/web/lsp.js'
+import { completionAt, matching, roleQuestion } from '../adoc_gui/web/lsp.js'
 import { referenceText } from '../adoc_gui/web/refs.js'
-import { sourceMarks } from '../adoc_gui/web/code.js'
+import { sourceMarks, codeOf, codeEdit } from '../adoc_gui/web/code.js'
 
 const modelOf = buildMarkdownModel
 
@@ -199,6 +199,9 @@ test('the completion and the roles of Markdown', () => {
   assert.equal(completionAt('see {r', '', true).request.completion, 'roles')
   assert.equal(completionAt('see {r', '', true).item({ name: 'ref' }), 'ref}`')
   assert.equal(completionAt('```{no', '', true).item({ name: 'note' }), 'note}')
+  const fence = matching([{ name: 'grid' }], completionAt('> ````', '', true))
+  assert.deepEqual(fence.map(item => [item.label, item.text]), [['code-block', '\n> '], ['{grid}', '{grid}']])
+  assert.equal(completionAt('```py', '', true), undefined)
   assert.equal(completionAt('see :ref:`fo', '', true), undefined)
   assert.deepEqual(roleQuestion('{ref}`a <b>`'), { role: 'ref', title: 'a', target: 'b' })
   assert.equal(referenceText('', 'ref', 'x', 'X', true), '{ref}`X <x>`')
@@ -232,4 +235,41 @@ test('a table without the bars at its ends, a label with spaces', () => {
   assert.equal(outline(model.root), 'document(table(row(cell(line) cell(line)) row(cell(line) cell(line))) target)')
   assert.equal(model.source.slice(table.children[1].children[1].s, table.children[1].children[1].e), '2')
   assert.equal(model.leaves.find(l => l.kind === 'label') && model.source.slice(model.root.children[1].inlines[0].s, model.root.children[1].inlines[0].e), 'a label')
+})
+
+test('the third backtick opens a fence and closes it', () => {
+  const type = (marked, text) => [...text].reduce((out, char) => run(out, insertText, char), marked)
+  assert.equal(type('text\n\n|\n', '```'), 'text\n\n```|\n```\n')
+  assert.equal(type('|', '````'), '````|\n````\n')
+  assert.equal(type('|', '````{grid}'), '````{grid}|\n````\n')
+  assert.equal(type('|', '```python'), '```python|\n```\n')
+  assert.equal(type('|', '```{card} One'), '```{card} One|\n```\n')
+  assert.equal(type('> |', '```'), '> ```|\n> ```')
+  // In a directive: its fence gets longer
+  assert.equal(type('```{note}\n|\n```\n', '```'), '````{note}\n\n```|\n```\n\n````\n')
+  // The fence that closes a directive that is open is typed as it is
+  assert.equal(type('```{note}\ntext\n|', '```'), '```{note}\ntext\n\n```|\n')
+  assert.equal(type('a `|\n', '`'), 'a ``|\n')
+})
+
+test('a fence is text until enter', () => {
+  assert.equal(outline(modelOf('```{gr\n```\n').root), 'document(paragraph)')
+  assert.equal(outline(modelOf('```python\n```\n').root), 'document(paragraph)')
+  assert.equal(outline(modelOf('```{grid}\n```\n').root), 'document(directive:grid())')
+  assert.equal(run('```python|\n```\n', insertParagraph), '```python\n|\n```\n')
+  assert.equal(outline(modelOf('```python\n\n```\n').root), 'document(directive:code-block(caption))')
+  assert.equal(run('```python\n|\n```\n', insertText, 'x'), '```python\nx|\n```\n')
+  assert.equal(run('````|\n````\n', deleteBackward), '```|\n```\n')
+  assert.equal(run('text\n\n```|\n```\n', deleteBackward), 'text\n\n``|\n')
+  assert.equal(run('```py|\n```\n', deleteBackward), '```p|\n```\n')
+})
+
+test('code that is emptied keeps an empty line in its fence', () => {
+  const model = modelOf('text\n\n```c\na\nb\n```\n\nafter\n')
+  const edit = codeEdit(model, codeOf(model, directiveOf(model, 'code-block')), 'a\nb', '')
+  const emptied = applyEdit(model.source, edit)
+  assert.equal(emptied, 'text\n\n```c\n\n```\n\nafter\n')
+  const empty = modelOf(emptied)
+  const code = codeOf(empty, directiveOf(empty, 'code-block'))
+  assert.equal(applyEdit(emptied, codeEdit(empty, code, '', 'x')), 'text\n\n```c\nx\n```\n\nafter\n')
 })

@@ -1138,7 +1138,9 @@ const codes = new CodeEditors({
     commit(leaveDirective(state.model, editor.code.directive))
   },
   // Up from the first line, or down from the last one: the text before or after
-  leave(editor, step) {
+  leave(editor, step, emptied = false) {
+    // Backspace in the empty code of a fence of Markdown: the fence goes
+    if (emptied && editor.code.directive.fence) return commit(removeDirective(state.model, editor.code.directive))
     const { block, directive } = editor.code
     const { leaves } = state.model
     let offset

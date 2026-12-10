@@ -121,9 +121,11 @@ export function codeEdit(model, code, before, after) {
     if (!after.trim()) return undefined
     return openContent(model, code.directive, indented(after, false))
   }
-  // Nothing left: the content goes
+  // Nothing left: the content goes. A fence of Markdown keeps an empty line:
+  // without one it is the text of a fence that is being typed
   if (!after.trim()) {
     const end = toSource(model, code, positionOf(before, before.length).line, Infinity)
+    if (code.directive.fence) return { start: code.directive.headEnd, end, text: '\n', caret: code.directive.headEnd + 1 }
     return { start: code.directive.headEnd, end, text: '', caret: code.directive.headEnd }
   }
 

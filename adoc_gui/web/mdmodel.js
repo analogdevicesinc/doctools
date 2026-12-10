@@ -479,7 +479,16 @@ export function buildMarkdownModel(source) {
 
     const head = /^\{([^}\s]+)\}/.exec(info.trimStart())
     const at = first.s + fence[1].length + mark.length
-
+    // A fence closed on the next line is still being typed, as '```{gr': it
+    // is text until Enter gives it a line of content
+    if (!head && closed && close === i + 1) {
+      const s = first.s + fence[1].length
+      const b = { kind: 'paragraph', type: 'fence-open', s, e: first.e, parent }
+      b.fence = { open: { s, e: at }, close: closeMark(lines[close]) }
+      b.inlines = [leaf(b, 'text', s, first.e)]
+      hidden.push([lines[close].s, lines[close].e])
+      return { block: b, next: close + 1 }
+    }
     let name, nameEnd, args
     if (head) {
       name = head[1]
@@ -508,6 +517,7 @@ export function buildMarkdownModel(source) {
     b.children = []
     b.headEnd = first.e
     b.takesContent = spec.content !== false
+    b.content = spec.content
 
     if (args) {
       b.children.push(textLine('caption', args, b))

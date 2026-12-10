@@ -85,9 +85,19 @@ function markdownCompletionAt(prefix, suffix) {
   match = /\{([^\s{}]+)\}`([^`]*)$/.exec(prefix)
   if (match) return targets(match[1], match[2], skipOf('`'), '`')
 
-  // The directives: ```{[caret]
-  match = /^\s*(?:`{3,}|:{3,})\{([\w:-]*)$/.exec(prefix)
-  if (match) return { request: { completion: 'directives' }, partial: match[1], skip: skipOf('}'), item: entry => entry.name + '}' }
+  // The directives, right after the fence: ```[caret], ```{[caret]. Without
+  // the brace, code comes first: it goes to its content, the fence is its own
+  match = /^([\s>]*)(`{3,}|:{3,})(\{?)([\w:-]*)$/.exec(prefix)
+  if (match && (match[3] || !match[4])) {
+    const brace = match[3] ? '' : '{'
+    return {
+      request: { completion: 'directives' },
+      partial: match[4],
+      skip: skipOf('}'),
+      first: brace && match[2][0] === '`' ? [{ name: 'code-block', text: `\n${match[1]}`, label: 'code-block', display: 'code' }] : [],
+      item: entry => entry.text ?? `${brace}${entry.name}}`
+    }
+  }
 
   // {external+inventory:[caret]
   match = /\{external\+([^\s:]+):(\w*)$/.exec(prefix)
@@ -124,13 +134,13 @@ export function matching(list, context) {
   const typed = context.partial.toLowerCase()
   const starts = []
   const contains = []
-  for (const entry of list) {
+  for (const entry of [...(context.first ?? []), ...list]) {
     const name = String(entry.name).toLowerCase()
     const at = name.indexOf(typed)
     if (at === -1) continue
     const text = context.item(entry)
     const detail = entry.display ?? entry.project ?? entry.domain ?? ''
-    const item = { label: text, text, detail: String(detail ?? '') }
+    const item = { label: entry.label ?? text, text, detail: String(detail ?? '') }
     if (context.preview) {
       item.preview = context.preview(entry)
       item.uri = entry.uri

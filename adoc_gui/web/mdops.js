@@ -7,7 +7,7 @@
 // that one: when a directive is added in another one, the fences around it
 // are made longer as needed.
 
-import { ancestor } from './model.js'
+import { ancestor, leafAt } from './model.js'
 import { addBlock, isBlank, lineStart, lineEnd, lineOf, edit } from './ops.js'
 
 // The directives with a fence of backticks that hold an offset, the
@@ -69,6 +69,50 @@ export function fenced(model, change) {
   return merged(model, change, pieces)
 }
 
+// A backtick typed at the start of a line. The third one opens a fence: the
+// fence that closes it is written below. One more, right after the fence,
+// makes both longer, as a directive that holds others needs. undefined for
+// any other backtick.
+export function typeFence(model, a) {
+  const { source } = model
+  const typed = /^([ \t>]*)(`{2,})$/.exec(source.slice(lineStart(source, a), a))
+  if (!typed || source.slice(a, lineEnd(source, a)).trim()) return undefined
+  const [, lead, ticks] = typed
+  if (ticks.length > 2) {
+    const owner = leafAt(model, a)?.block
+    if (owner?.type !== 'fence-open') return undefined
+    const { close } = owner.fence
+    return fenced(model, merged(model, edit(a, a, '`'), [{ s: close.e, e: close.e, text: '`' }]))
+  }
+  // Not the fence that closes a directive that is still open
+  const open = block => (block.kind === 'directive' && block.fence && !block.fence.close && block.s < a && a <= block.e) ||
+    (block.children ?? []).some(open)
+  if (open(model.root)) return undefined
+  return fenced(model, edit(a, a, `\`\n${lead}\`\`\``, a + 1))
+}
+
+// Backspace in a fence that is being typed: the fence that closes it gets
+// shorter with it, and goes with its third backtick
+export function untypeFence(model, a) {
+  const { source } = model
+  const owner = leafAt(model, a)?.block
+  if (owner?.type !== 'fence-open') return undefined
+  const { open, close } = owner.fence
+  if (a <= open.s || a > open.e) return undefined
+  const shorter = open.e - open.s > 3 && close.e - close.s > 3
+  const rest = shorter ? { s: close.e - 1, e: close.e, text: '' } : { s: lineStart(source, close.s) - 1, e: close.e, text: '' }
+  return merged(model, edit(a - 1, a, '', a - 1), [rest])
+}
+
+// Enter in a fence that is being typed: a line for its content
+export function enterFence(model, a) {
+  const owner = leafAt(model, a)?.block
+  if (owner?.type !== 'fence-open') return undefined
+  const { source } = model
+  const lead = source.slice(lineStart(source, owner.fence.close.s), owner.fence.close.s)
+  return edit(owner.e, owner.e, `\n${lead}`)
+}
+
 // A directive written as it is in reStructuredText, '.. name:: argument'
 // with its options and its content indented, as the templates of the
 // directives are: the lines of it in Markdown
@@ -125,8 +169,9 @@ export function openContent(model, directive, text = '') {
   const indent = ' '.repeat(directive.s - lineStart(source, directive.s))
   const at = lineEnd(source, directive.headEnd)
   const close = directive.fence.close && lineStart(source, directive.fence.close.s)
-  if (!text && close !== undefined && at + 1 < close) {
+  if (close !== undefined && at + 1 < close) {
     const line = at + 1
+    if (text) return fenced(model, edit(line, lineEnd(source, line), indent + text))
     const missing = indent.length - (lineEnd(source, line) - line)
     return missing > 0 ? edit(lineEnd(source, line), lineEnd(source, line), ' '.repeat(missing)) : edit(line + indent.length, line + indent.length, '')
   }

@@ -325,6 +325,13 @@ reStructuredText.
 | `- item`, `1. item`, `> quote` | Lists and quotes |
 | `% comment`, HTML, front matter, `---` | Their source, in a box |
 
+The third backtick typed at the start of a line opens a fence: the fence that
+closes it is written below, and gets longer or shorter with the one that is
+typed. A menu has what it can be: code, first, which goes to its content, or
+a directive, written as `{name}`. Until `Enter`, or the `}` of a directive, the
+fence is the text that was typed. Code that is emptied keeps its fence, with
+an empty line; `Backspace` in it removes the fence.
+
 Two spaces or more at the end of a line of text that goes on are a line break:
 they are kept when the file is saved. There are no substitutions to define in
 the file: `replace` is not offered.

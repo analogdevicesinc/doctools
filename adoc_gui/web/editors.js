@@ -268,7 +268,7 @@ export class CodeEditors {
             ...caretKeys,
             { key: 'ArrowUp', run: view => at(view).line.number === 1 && (on.leave(editor, -1), true) },
             { key: 'ArrowDown', run: view => at(view).line.number === at(view).doc.lines && (on.leave(editor, 1), true) },
-            { key: 'Backspace', run: view => view.state.doc.length === 0 && (on.leave(editor, -1), true) },
+            { key: 'Backspace', run: view => view.state.doc.length === 0 && (on.leave(editor, -1, true), true) },
             {
               // On the empty line at the end of the code: leave the code, as
               // Enter on the empty line at the end of any directive does

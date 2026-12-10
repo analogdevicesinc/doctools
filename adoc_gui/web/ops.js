@@ -408,10 +408,13 @@ function insertTextRaw(model, a, b, text) {
     // after a space, which is not kept in the file
     if (!item && owner.marker && a === owner.marker.e && (owner.kind === 'item' || owner.kind === 'cell') && !/^\s/.test(text))
       return edit(a, a, ` ${text}`)
+    // The language of a fence of Markdown, or '{name}', is right after it
+    if (item && item.s === item.e && owner.empty && owner.kind === 'caption' && owner.parent.type === 'fence')
+      return edit(a, a, text)
     // The argument of a directive, the value of an option and the text of a
     // substitution come after a space
     if (item && item.s === item.e && owner.empty && ['caption', 'option', 'value', 'linerow'].includes(owner.kind))
-      return edit(a, a, (source[a - 1] === ' ' ? '' : ' ') + text)
+      return edit(a, a, (source[a - 1] === ' ' || (isMd(model) && text[0] === ' ') ? '' : ' ') + text)
     // In a directive without a caption nor content: the text is its content
     if (!item && owner.kind === 'directive' && !hasContent(owner) && a <= owner.headEnd)
       return openContent(model, owner, text)
@@ -421,6 +424,9 @@ function insertTextRaw(model, a, b, text) {
       if (missing > 0) return edit(a, a, ' '.repeat(missing) + text)
     }
     if (!item && continuesRaw(model, a))
+      return edit(a, a, text)
+    // On the empty line of a fence of code of Markdown: its code
+    if (!item && owner.kind === 'directive' && owner.fence && owner.content !== 'rst' && a > owner.headEnd)
       return edit(a, a, text)
     if (!item && !owner.marker)
       return insertBlock(source, a, text)
@@ -1320,6 +1326,10 @@ export function insertText(model, a, b, text) {
     const heading = underline(model, a, text)
     if (heading) return heading
   }
+  if (a === b && text === '`' && isMd(model)) {
+    const fence = md.typeFence(model, a)
+    if (fence) return fence
+  }
   const owner = leafAt(model, a)?.block
   // Right after a role, a letter or a digit would undo the role: what ends
   // inline markup is followed by a space or by punctuation. The space is
@@ -1347,6 +1357,10 @@ function contentStart(model, directive) {
 
 // repeat: the key is held down
 export function deleteBackward(model, a, b, { repeat = false } = {}) {
+  if (a === b && isMd(model)) {
+    const fence = md.untypeFence(model, a)
+    if (fence) return fence
+  }
   // An option goes with its name: with the last character of the name, or
   // at the start of the name when it has no value
   if (a === b) {
@@ -1437,6 +1451,10 @@ const ONE_LINE = new Set(['caption', 'option', 'target', 'substitution', 'value'
 
 export function insertParagraph(model, a, b) {
   const owner = leafAt(model, a)?.block
+  if (a === b && isMd(model)) {
+    const fence = md.enterFence(model, a)
+    if (fence) return fence
+  }
   // From the caption of a directive, Enter goes to its content
   if (owner?.kind === 'caption' && owner.parent.takesContent) return openContent(model, owner.parent)
   if (owner?.kind === 'option') return optionValue(model, a)
