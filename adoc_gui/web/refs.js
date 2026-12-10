@@ -55,14 +55,15 @@ export function searchTargets(list, query) {
 }
 
 // The role written for a target: of an inventory when one is given, with the
-// selected text as its title when there is one.
+// selected text as its title when there is one; in Markdown, '{role}`target`'.
 // A page of the project is given from the top of the documentation: a
 // relative one would be looked for from the folder of the file.
-export function referenceText(inventory, role, name, title = '') {
+export function referenceText(inventory, role, name, title = '', markdown = false) {
   const prefix = inventory ? `external+${inventory}:` : ''
   const target = !inventory && role === 'doc' && !name.startsWith('/') ? `/${name}` : name
   const shown = title.replace(/\s+/g, ' ').trim().replace(/[`<>]/g, '')
-  return shown ? `:${prefix}${role}:\`${shown} <${target}>\`` : `:${prefix}${role}:\`${target}\``
+  const head = markdown ? `{${prefix}${role}}` : `:${prefix}${role}:`
+  return shown ? `${head}\`${shown} <${target}>\`` : `${head}\`${target}\``
 }
 
 // The question of the preview of a target. A page of the project is named

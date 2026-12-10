@@ -124,14 +124,17 @@ export function askName(container, { row: host, folder, value = '', select, plac
   })
 }
 
-// The path of a file from what was typed for it: in a folder, with .rst
-// when it is not there
-export function filePath(folder, typed) {
+// The path of a file from what was typed for it: in a folder, with the
+// suffix when it has none of .rst and .md
+export function filePath(folder, typed, suffix = '.rst') {
   const name = typed.trim().replace(/\\/g, '/').replace(/^\/+|\/+$/g, '')
   if (!name) return undefined
   const path = folder ? `${folder}/${name}` : name
-  return /\.rst$/i.test(path) ? path : `${path}.rst`
+  return /\.(rst|md)$/i.test(path) ? path : `${path}${suffix}`
 }
+
+// The suffix of the file of a path: .rst or .md
+export const suffixOf = path => /\.md$/i.test(path ?? '') ? '.md' : '.rst'
 
 // The folder of a file
 export const folderOf = path => path.split('/').slice(0, -1).join('/')

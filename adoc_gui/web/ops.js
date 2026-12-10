@@ -9,27 +9,44 @@ import { leafAt, blockAt, ancestor, contentReach } from './model.js'
 import { writeTable } from './table.js'
 import { linkOf, linkText } from './links.js'
 import { requiresArgument } from './directives.js'
+import * as md from './mdops.js'
 
 const INLINE = { bold: '**', italic: '*', code: '``' }
+const MD_INLINE = { bold: '**', italic: '*', code: '`' }
+
+// The model is the one of a Markdown source
+const isMd = model => model.format === 'md'
+
+// The indentation of the lines of a block that starts at s, as the text of
+// its first line: in Markdown, the '>' of a quote too
+const leadOf = (model, s) => {
+  const lead = model.source.slice(lineStart(model.source, s), s)
+  return isMd(model) ? lead.replace(/[^>\s]/g, ' ') : ' '.repeat(lead.length)
+}
 
 // A text as it is saved: without the spaces at the end of its lines. The
 // editor keeps them while it is typed in: the space before the next word,
-// the place of the text of an empty cell.
-export const withoutTrailing = text => text.replace(/[ \t]+(?=\n|$)/g, '')
+// the place of the text of an empty cell. In Markdown, two spaces or more
+// after text that goes on, on the next line, are a line break: they stay.
+export const withoutTrailing = (text, markdown = false) => markdown
+  ? text.replace(/[ \t]+(?=\n|$)/g, (spaces, at) =>
+    /^ {2,}$/.test(spaces) && at > 0 && !/[ \t\n]/.test(text[at - 1]) && /^\n[ \t]*[^ \t\n]/.test(text.slice(at + spaces.length))
+      ? spaces : '')
+  : text.replace(/[ \t]+(?=\n|$)/g, '')
 
 export function applyEdit(source, edit) {
   return source.slice(0, edit.start) + edit.text + source.slice(edit.end)
 }
 
-const edit = (start, end, text, caret = start + text.length) => ({ start, end, text, caret })
+export const edit = (start, end, text, caret = start + text.length) => ({ start, end, text, caret })
 
-const lineStart = (source, offset) => source.lastIndexOf('\n', offset - 1) + 1
-const lineEnd = (source, offset) => {
+export const lineStart = (source, offset) => source.lastIndexOf('\n', offset - 1) + 1
+export const lineEnd = (source, offset) => {
   const at = source.indexOf('\n', offset)
   return at === -1 ? source.length : at
 }
-const isBlank = text => /^[ \t]*$/.test(text)
-const lineOf = (source, offset) => source.slice(lineStart(source, offset), lineEnd(source, offset))
+export const isBlank = text => /^[ \t]*$/.test(text)
+export const lineOf = (source, offset) => source.slice(lineStart(source, offset), lineEnd(source, offset))
 
 // Step over a whole character, not half of a surrogate pair
 const before = (source, offset) => {
@@ -75,6 +92,7 @@ export function openContent(model, directive, text = '') {
     while (first.kind === 'raw' && caret < first.e && source[caret] === ' ') caret++
     return { start: caret, end: caret, text: '', caret }
   }
+  if (isMd(model)) return md.openContent(model, directive, text)
   const indent = ' '.repeat(directive.s - lineStart(source, directive.s) + 3)
   const reach = contentReach(model, directive)
   if (reach > directive.headEnd && !text) return { start: reach, end: reach, text: '', caret: reach }
@@ -117,6 +135,7 @@ export function unfinishedAt(model, offset) {
 // A new option for a directive, after the ones it has. Its name is selected,
 // to type the name over it.
 export function addOption(model, directive) {
+  if (isMd(model)) return md.addOption(model, directive)
   const { source } = model
   const indent = ' '.repeat(directive.s - lineStart(source, directive.s) + 3)
   const at = directive.headEnd
@@ -135,6 +154,7 @@ function optionValue(model, offset) {
 
 // A new label before a heading, its name is selected to type over it
 export function addLabel(model, heading) {
+  if (isMd(model)) return md.addLabel(model, heading)
   const { source } = model
   const at = lineStart(source, heading.s)
   // Indented as the heading: a heading in a directive has its label in it
@@ -174,6 +194,7 @@ function removeOption(model, option) {
 
 // A new tab at the end of a tab set, the caret goes to its empty title
 export function addTab(model, tabSet) {
+  if (isMd(model)) return md.addTab(model, tabSet)
   const { source } = model
   const items = tabSet.children.filter(c => c.kind === 'directive' && c.name === 'tab-item')
   const last = items[items.length - 1]
@@ -207,7 +228,7 @@ export function removeDirective(model, directive) {
 // as it: in a list item, in a directive. On an empty line, there.
 // make(indent): { text, caret }, the lines of the block, each indented, and
 // where the caret goes in them.
-function addBlock(model, offset, make) {
+export function addBlock(model, offset, make) {
   const { source } = model
   const item = leafAt(model, offset)
   let anchor = item ? item.block : undefined
@@ -237,6 +258,7 @@ function addBlock(model, offset, make) {
 // with, its options and its content. The caret goes to its argument, or to
 // where its content is written.
 export function addDirective(model, offset, name, lines = []) {
+  if (isMd(model)) return md.addDirective(model, offset, name, lines)
   return addBlock(model, offset, indent => {
     const head = `${indent}.. ${name}::`
     return { text: head + lines.map(line => line ? `\n${indent}   ${line}` : '\n').join(''), caret: head.length }
@@ -247,6 +269,7 @@ export function addDirective(model, offset, name, lines = []) {
 // of headers: a 'list' table (the list-table directive) or a 'grid' table.
 // The caret goes to its first cell.
 export function addTable(model, offset, kind, rows, columns) {
+  if (isMd(model)) return md.addTable(model, offset, kind, rows, columns)
   return addBlock(model, offset, indent => {
     if (kind === 'grid') {
       const width = 10
@@ -287,7 +310,7 @@ export function setLink(model, a, b, text, target) {
   const shown = text.replace(/\s+/g, ' ').trim()
   const address = target.replace(/\s+/g, '')
   if (!address) return at.link ? guard(model, edit(at.a, at.b, shown || at.link.text)) : undefined
-  const written = linkText(shown, address, at.link ? at.link.anonymous : true)
+  const written = linkText(shown, address, at.link ? at.link.anonymous : true, isMd(model))
   // The spaces of the selection stay around the link
   const picked = model.source.slice(at.a, at.b)
   const head = at.link ? '' : picked.match(/^\s*/)[0]
@@ -322,6 +345,7 @@ export function addDefinition(model, offset) {
 // it, to write what it points to. A name that ends with '+' or '-' is the
 // start of a role, which is completed after it.
 export function addRole(model, a, b, name) {
+  if (isMd(model)) return md.addRole(model, a, b, name)
   const { source } = model
   if (/[+-]$/.test(name)) return edit(a, b, `:${name}`)
   const selected = source.slice(a, b)
@@ -334,6 +358,7 @@ export function addRole(model, a, b, name) {
 // its indentation, where the caret goes. The empty lines at the end of the
 // content are not kept.
 export function leaveDirective(model, directive) {
+  if (isMd(model)) return md.leaveDirective(model, directive)
   const { source } = model
   const column = directive.s - lineStart(source, directive.s)
   const last = [...model.leaves].reverse().find(l => within(l.block, directive) && source.slice(l.s, l.e).trim() !== '')
@@ -554,6 +579,7 @@ function insertParagraphRaw(model, a, b) {
     }
     // After the line of a directive: go to its content
     if (owner.kind === 'directive' && a <= owner.headEnd) return openContent(model, owner)
+    if (isMd(model)) return md.leaveAtEnd(model, a)
     // On the empty line at the end of the content of a directive: leave the
     // directive, the line goes to the indentation of the directive
     const outer = owner.kind === 'directive' ? owner : ancestor(owner, 'directive')
@@ -571,11 +597,12 @@ function insertParagraphRaw(model, a, b) {
   }
 
   // Split the paragraph, the new one keeps the indentation
-  const indent = ' '.repeat(owner.s - lineStart(source, owner.s))
+  const indent = leadOf(model, owner.s)
+  const gap = `\n${indent.trimEnd()}\n${indent}`
   // At its very start: an empty line before it, where the caret stays, to
   // write between it and what is before, a directive or another paragraph.
   // Empty lines are not shown: the paragraph only going down would not be seen.
-  if (a === b && a === owner.s) return edit(a, a, `\n\n${indent}`, a)
+  if (a === b && a === owner.s) return edit(a, a, gap, a)
   let from = a
   while (from > owner.s && (source[from - 1] === ' ' || source[from - 1] === '\t')) from--
   let to = b
@@ -589,17 +616,17 @@ function insertParagraphRaw(model, a, b) {
     // At the end: an empty line to type in
     const le = lineEnd(source, b)
     const blank = le === source.length || isBlank(lineOf(source, le + 1))
-    const text = `\n\n${indent}` + (blank ? '' : '\n')
-    return edit(from, le, text, from + 2 + indent.length)
+    const text = gap + (blank ? '' : '\n')
+    return edit(from, le, text, from + gap.length)
   }
-  return edit(from, to, `\n\n${indent}`)
+  return edit(from, to, gap)
 }
 
 // kind: bold, italic or code. Wraps the selection, or removes the markup
 // when the selection is exactly the text of a leaf of that kind.
 function toggleInlineRaw(model, a, b, kind) {
   const { source } = model
-  const mark = INLINE[kind]
+  const mark = (isMd(model) ? MD_INLINE : INLINE)[kind]
   const names = { bold: 'strong', italic: 'emphasis', code: 'literal' }
   const item = leafAt(model, b)
   if (item && item.kind === names[kind] && (a === b || (a === item.s && b === item.e))) {
@@ -669,6 +696,7 @@ function adornmentOf(model, level) {
 export function headingAt(model, offset) {
   const { source } = model
   const owner = leafAt(model, offset)?.block ?? blockAt(model, offset)
+  if (isMd(model)) return md.headingAt(model, offset, owner)
   const heading = ancestor(owner, 'heading')
   const block = heading?.marks?.length ? heading : owner
   const before = (block?.parent?.children ?? []).filter(other => other.kind === 'heading' && other.s < block.s).pop()
@@ -688,6 +716,7 @@ export function setHeading(model, offset, level) {
   const { source } = model
   const at = headingAt(model, offset)
   if (!at || level === at.level || level < 0 || level > at.max) return undefined
+  if (isMd(model)) return md.setHeading(model, offset, at, level)
   const { block } = at
   const title = block.title ?? { s: block.s, e: lineEnd(source, block.s) }
   const marks = block.marks ?? []
@@ -752,7 +781,7 @@ const textOf = (model, table) => table.children.map(row =>
 
 // Write a grid or simple table again. at: [row, column, line, offset in the line]
 function rewrite(model, table, rows, at, headers = table.headers) {
-  const { text, offsets } = writeTable(table.format, rows, { headers, indent: table.indent, gap: table.gap })
+  const { text, offsets } = writeTable(table.format, rows, { headers, indent: table.indent, gap: table.gap, align: table.align })
   const caret = table.s + offsets[at[0]][at[1]][at[2]] + at[3]
   return { start: table.s, end: table.e, text, caret }
 }
@@ -859,6 +888,7 @@ export const UNDERLINES = new Set(['=', '-', '~', '^', '"', "'", '#', '+'])
 
 function underline(model, offset, marker) {
   const { source } = model
+  if (isMd(model)) return undefined
   if (!UNDERLINES.has(marker) || !isBlank(lineOf(source, offset))) return undefined
   // The line before is blank, and the one before it is the paragraph
   const blank = lineStart(source, offset) - 1
@@ -1009,6 +1039,11 @@ export const WIDTH = 79
 // enumerator, a directive or a comment, an adornment
 const MARKUP_START = /^(?:[-*+•](?:\s|$)|#\.|\(?\w{1,3}[.)](?:\s|$)|\.\.(?:\s|$)|([=\-~^"'#+*:_`.])\1+(?:\s|$)|>>>|\|)/
 
+// The same in Markdown: a heading, a quote, a comment, a label, a fence,
+// a table or the underline of a title
+const MD_MARKUP_START = /^(?:[-*+](?:\s|$)|\d{1,9}[.)](?:\s|$)|#{1,6}(?:\s|$)|>|%|\(\S*\)=|([=\-~`:_*])\1+|\||<|\$\$|\[\S*\]:)/
+const markupStart = (model, word) => (isMd(model) ? MD_MARKUP_START : MARKUP_START).test(word)
+
 // A line that starts an item of a list
 const ITEM_START = /^[ \t]*(?:[-*+•]|#\.|\(?\w{1,3}[.)])(?:\s|$)/
 
@@ -1041,7 +1076,7 @@ function refill(model, change) {
   const start = lineStart(edited, caret)
   if (lineEnd(edited, caret) - start <= WIDTH) return change
 
-  const indent = ' '.repeat(owner.s - lineStart(model.source, owner.s))
+  const indent = leadOf(model, owner.s)
   const ownerStart = moved(owner.s)
   const ownerEnd = moved(owner.s + model.source.slice(owner.s, owner.e).trimEnd().length)
   if (caret < ownerStart || caret > ownerEnd) return undefined
@@ -1101,8 +1136,8 @@ function refill(model, change) {
     // What would be markup at the start of a line takes the word before
     // it down with it
     const down = [next]
-    while (MARKUP_START.test(down[0]) && line.length > 1) down.unshift(line.pop())
-    if (MARKUP_START.test(down[0])) {
+    while (markupStart(model, down[0]) && line.length > 1) down.unshift(line.pop())
+    if (markupStart(model, down[0])) {
       line.push(...down)
       length = Infinity
       continue
@@ -1148,7 +1183,7 @@ function breakLine(model, change) {
   const kept = model.leaves
     .filter(l => l.block === owner && (l.kind === 'role' || l.kind === 'link' || l.kind === 'literal'))
     .map(l => ({ s: moved(l.os), e: l.oe >= change.start ? l.oe + delta : l.oe }))
-  const indent = ' '.repeat(owner.s - lineStart(model.source, owner.s))
+  const indent = leadOf(model, owner.s)
   let caret = change.caret
 
   for (let step = 0; step < 8; step++) {
@@ -1161,7 +1196,7 @@ function breakLine(model, change) {
       if (source[at] !== ' ' || source[at - 1] === ' ') continue
       if (kept.some(span => span.s < at && at < span.e)) continue
       const rest = source.slice(at + 1, end).trimStart()
-      if (!rest || MARKUP_START.test(rest)) continue
+      if (!rest || markupStart(model, rest)) continue
       breaks.push(at)
     }
     // The last place that fits, else the first one after
@@ -1236,7 +1271,7 @@ export function fold(model, a, b = a, width = WIDTH) {
     if (word) words.push(word)
 
     const column = owner.s - lineStart(source, owner.s)
-    const indent = ' '.repeat(column)
+    const indent = leadOf(model, owner.s)
     // Lines that are not indented as its text: it is not what it seems to
     // be, as a list item whose text goes on below its bullet
     const rest = source.slice(owner.s, end).split('\n').slice(1)
@@ -1262,8 +1297,8 @@ export function fold(model, a, b = a, width = WIDTH) {
       // What would be markup at the start of a line takes the word before
       // it down with it
       const moved = [next]
-      while (MARKUP_START.test(moved[0]) && line.length > 1) moved.unshift(line.pop())
-      if (MARKUP_START.test(moved[0])) {
+      while (markupStart(model, moved[0]) && line.length > 1) moved.unshift(line.pop())
+      if (markupStart(model, moved[0])) {
         line.push(...moved)
         length = Infinity
         continue
@@ -1289,7 +1324,7 @@ export function insertText(model, a, b, text) {
   // Right after a role, a letter or a digit would undo the role: what ends
   // inline markup is followed by a space or by punctuation. The space is
   // written with it.
-  if (a === b && /^[\p{L}\p{N}]/u.test(text) && /[`|_]/.test(model.source[a - 1] ?? '') &&
+  if (a === b && !isMd(model) && /^[\p{L}\p{N}]/u.test(text) && /[`|_]/.test(model.source[a - 1] ?? '') &&
       model.leaves.some(l => ((l.kind === 'role' && !l.bare) || l.kind === 'substitution') && l.oe === a))
     text = ` ${text}`
   // The colon that ends the name of an option goes to its value
@@ -1325,7 +1360,7 @@ export function deleteBackward(model, a, b, { repeat = false } = {}) {
   // Between the quotes of a role with nothing left in it: both quotes go,
   // one alone would be left behind
   if (a === b && model.source[a - 1] === '`' && model.source[a] === '`' &&
-      /(^|[\s([{<'"\-/])(:[\w+.-]+)+:`$/.test(model.source.slice(lineStart(model.source, a), a)))
+      (isMd(model) ? /\{[\w:+.-]+\}`$/ : /(^|[\s([{<'"\-/])(:[\w+.-]+)+:`$/).test(model.source.slice(lineStart(model.source, a), a)))
     return guard(model, edit(a - 1, a + 1, '', a - 1))
   // At the start of a line of a line block: it joins the line before; the
   // only line of a block is a paragraph again

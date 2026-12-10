@@ -4,7 +4,8 @@
 > Doctools is not an official product of Analog Devices Inc. It is a collection
 > of open-source tools and is provided without support or warranty.
 
-Edit reStructuredText in the browser, as the document and not as markup.
+Edit reStructuredText, and Markdown as MyST reads it, in the browser, as the
+document and not as markup.
 
 ```
 make vendor        # once: fetch the parser, build CodeMirror (needs npm)
@@ -69,7 +70,7 @@ The page has three parts:
   a file, what is not saved of the open one is saved first. The check box of a
   folder selects it for the sparse build, see below. The `+` at its top, and
   the right click on a file, a folder or the panel, make a new file: type its
-  name in the tree, `.rst` is added, and `folder/name` makes the folder too;
+  name in the tree, `.rst` is added (`.md` from a Markdown file), and `folder/name` makes the folder too;
   it starts with a title from its name. The right click on a file also
   renames it (`F2` for the open one), moves it (*Move to…*: type its path,
   or drag the file to a folder) and deletes it, once it is confirmed. `Enter`
@@ -101,7 +102,7 @@ The page has three parts:
   coloured by its language; up from its first line and down from its last
   one leave it.
 - **Side pane**, at the right, with two tabs:
-  - *Source*: the `.rst` text, also editable, in a code editor (CodeMirror),
+  - *Source*: the `.rst` or `.md` text, also editable, in a code editor (CodeMirror),
     coloured from the parsed document. The block of the caret of the page and the
     last edit are highlighted, not the block that is written in the source. It scrolls with the document, in both directions.
   - *Live view*: the built page of the file, from the documentation server;
@@ -300,6 +301,32 @@ a tree that is updated incrementally can differ from a fresh one.
   of the target of a reference from its page. Only the pages the backend
   resolves a reference to are read. `files.py` makes, moves and deletes the
   `.rst` files, below the folder of the documentation only.
+
+## Markdown
+
+A `.md` file is read as MyST reads it (`myst_parser` in `conf.py`), without
+tree-sitter: `web/mdmodel.js` reads its blocks from the lines and its inline
+markup from the text, into the same model, and `web/mdops.js` writes what
+Markdown writes in its own way. The page, the source, the build, the live
+view, the completion and the references are the same as for
+reStructuredText.
+
+| Markdown | Shown as |
+|----------|----------|
+| `# Title`, `Title` over `===` or `---` | Headings; the selector of the toolbar writes `#` as many times as the level |
+| `(label)=` | A label, as `.. _label:` |
+| ```` ```{name} argument ````, `:::{name}`, then `:option: value` lines or a `---` block of them | A directive, as in reStructuredText. Its content is not indented, a fence of the same length closes it; one that holds another is longer, and the fences around a directive that is added are made longer as needed. *Enter* on the empty line at the end of its content goes after the fence |
+| ```` ```python ```` | Code, as `code-block`, its language as the argument |
+| `**strong**`, `*emphasis*`, `` `literal` `` | Text, the markup is hidden; `Ctrl+E` writes one backtick |
+| `` {role}`target` `` | A role; it is completed after `{`, and *Role* and *References* write it so |
+| `[text](address)`, `<address>`, `[text][name]` | Links; a new one is `[text](address)`, or `<address>` alone |
+| Tables of bars, with the line of `---` below their head | Tables, written again aligned; *Table* makes one, or a `list-table` |
+| `- item`, `1. item`, `> quote` | Lists and quotes |
+| `% comment`, HTML, front matter, `---` | Their source, in a box |
+
+Two spaces or more at the end of a line of text that goes on are a line break:
+they are kept when the file is saved. There are no substitutions to define in
+the file: `replace` is not offered.
 
 ## What is rendered
 

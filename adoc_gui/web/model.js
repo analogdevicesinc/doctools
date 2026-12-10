@@ -580,6 +580,8 @@ export function leafAt(model, offset) {
 // The end of the empty lines after a directive that are indented as its
 // content: the place of the content that is not written yet
 export function contentReach(model, directive) {
+  // A fence closes it in Markdown
+  if (model.format === 'md') return directive.e
   const { source } = model
   const column = directive.s - (source.lastIndexOf('\n', directive.s - 1) + 1)
   let reach = directive.e

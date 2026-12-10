@@ -86,12 +86,14 @@ function about(name) {
 // kind: 'directive' or 'role'; more: the names the backend gives; query: what
 // is searched, in the names and in what they are
 // substitutions: the ones of the document, [{ name, detail }], listed with
-// the roles: they are inline too
-export function pickerGroups(kind, more = [], query = '', substitutions = []) {
+// the roles: they are inline too;
+// markdown: the file is Markdown, where a substitution is not defined in the
+// file
+export function pickerGroups(kind, more = [], query = '', substitutions = [], markdown = false) {
   const groups = kind === 'directive'
     ? DIRECTIVE_GROUPS.map(([title, names]) => ({ title, items: names.map(name => ({ name, detail: about(name) })) }))
     : ROLE_GROUPS.map(([title, roles]) => ({ title, items: roles.map(([name, detail]) => ({ name, detail })) }))
-  if (kind === 'directive') {
+  if (kind === 'directive' && !markdown) {
     groups.find(group => group.title === 'Structure').items.push({ name: 'replace', detail: 'a substitution: |name| is replaced by a text' })
   } else if (substitutions.length) {
     groups.push({

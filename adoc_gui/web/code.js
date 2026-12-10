@@ -51,7 +51,8 @@ export function codeOf(model, directive) {
   const { source } = model
   if (!block) {
     const column = directive.s - model.lineStarts[rowOf(model, directive.s)]
-    return { directive, block, row: undefined, indent: column + 3, text: '' }
+    // The content of a fence of Markdown is not indented
+    return { directive, block, row: undefined, indent: column + (directive.fence ? 0 : 3), text: '' }
   }
   const lines = block.inlines.filter(l => l.kind === 'raw').map(l => source.slice(l.s, l.e))
   return { directive, block, row: rowOf(model, block.s), indent: block.indent, text: lines.join('\n') }
@@ -189,7 +190,9 @@ export function sourceMarks(model) {
   const walk = block => {
     if (block.kind === 'directive') {
       const head = `.. ${block.name}::`
-      if (source.startsWith(head, block.s))
+      if (block.head)
+        marks.push({ from: block.head.s, to: block.head.e, name: 't-directive' })
+      else if (source.startsWith(head, block.s))
         marks.push({ from: block.s, to: block.s + head.length, name: 't-directive' })
       if (CODE_DIRECTIVES.has(block.name)) {
         const code = codeOf(model, block)

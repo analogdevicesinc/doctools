@@ -127,7 +127,7 @@ export function readTable(source, start, end) {
 // The text of a table, from the text of the lines of its cells.
 // rows: [[[line, ...], ...], ...]. Returns { text, offsets } where
 // offsets[row][column][line] is where that line starts in the text.
-export function writeTable(format, rows, { headers = 0, indent = 0, gap = 2 } = {}) {
+export function writeTable(format, rows, { headers = 0, indent = 0, gap = 2, align = [] } = {}) {
   const columns = Math.max(...rows.map(row => row.length))
   const widths = Array.from({ length: columns }, (_, c) =>
     Math.max(MIN_WIDTH, ...rows.flatMap(row => (row[c] ?? ['']).map(line => line.length))))
@@ -141,6 +141,29 @@ export function writeTable(format, rows, { headers = 0, indent = 0, gap = 2 } = 
     length += text.length + 1
   }
   const lineStart = () => length + (out.length ? indent : 0)
+
+  if (format === 'pipe') {
+    // Markdown: a line a row, the head is the first one, then the line of
+    // the columns, with the colons of their alignment
+    const ruleOf = (w, c) => {
+      const side = align[c] ?? ''
+      const left = side === 'left' || side === 'center' ? ':' : '-'
+      const right = side === 'right' || side === 'center' ? ':' : '-'
+      return left + '-'.repeat(w) + right
+    }
+    rows.forEach((row, r) => {
+      const start = lineStart()
+      let column = 0
+      offsets.push(widths.map(w => {
+        const at = [start + column + 2]
+        column += w + 3
+        return at
+      }))
+      push('|' + widths.map((w, c) => ` ${(row[c]?.[0] ?? '').padEnd(w)} `).join('|') + '|')
+      if (r === 0) push('|' + widths.map(ruleOf).join('|') + '|')
+    })
+    return { text: out.join('\n'), offsets }
+  }
 
   if (format === 'grid') {
     const rule = char => '+' + widths.map(w => char.repeat(w + 2)).join('+') + '+'

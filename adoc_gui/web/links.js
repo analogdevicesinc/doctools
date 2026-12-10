@@ -10,6 +10,12 @@
 //
 // A link that is added is of the first kind: it does not name anything, so
 // it cannot clash with another one.
+//
+// And the ones of Markdown:
+//
+//     [text](address)      embedded
+//     <address>            an address as it is
+//     [text][name]         named: the address is in '[name]: address'
 
 const EMBEDDED = /^`(?:([^`]*?)\s*)?<([^<>`]+)>`(__?)$/s
 const QUOTED = /^`([^`]+)`(__?)$/s
@@ -45,6 +51,7 @@ function targetsOf(source) {
 // not give it; at: where the address is written, for the last two kinds
 export function linkOf(model, leaf) {
   if (leaf?.kind !== 'link') return undefined
+  if (model.format === 'md') return markdownLinkOf(model, leaf)
   const { source } = model
   const written = source.slice(leaf.os, leaf.oe)
   const base = { s: leaf.os, e: leaf.oe }
@@ -68,6 +75,32 @@ export function linkOf(model, leaf) {
   return { ...base, kind: 'anonymous', text, anonymous: true, ...pick(targets.anonymous[order.indexOf(leaf)]) }
 }
 
+// The definitions of the links of a Markdown document: '[name]: address'
+function definitionsOf(source) {
+  const named = new Map()
+  const pattern = /^ {0,3}\[([^\]\n]+)\]:[ \t]*<?([^\s>]+)>?/gm
+  let match
+  while ((match = pattern.exec(source)) !== null)
+    if (!named.has(nameOf(match[1]))) named.set(nameOf(match[1]), { target: match[2], at: match.index })
+  return { named, anonymous: [] }
+}
+
+function markdownLinkOf(model, leaf) {
+  const written = model.source.slice(leaf.os, leaf.oe)
+  const base = { s: leaf.os, e: leaf.oe }
+  const text = model.source.slice(leaf.s, leaf.e).replace(/\s+/g, ' ').trim()
+  if (written.startsWith('<')) {
+    const address = written.slice(1, -1)
+    return { ...base, kind: 'address', text: address, target: MAIL.test(address) ? `mailto:${address}` : address, anonymous: true }
+  }
+  const embedded = /\]\(\s*<?([^\s>)]*(?:\([^\s)]*\))?[^\s>)]*)>?(?:\s+["'(].*)?\)$/s.exec(written)
+  if (embedded) return { ...base, kind: 'embedded', text: leaf.bare ? '' : text, target: embedded[1], anonymous: true }
+  const reference = /\]\[([^\]]*)\]$/.exec(written)
+  const name = reference?.[1] || text
+  const targets = model.linkTargets ??= definitionsOf(model.source)
+  return { ...base, kind: 'named', text, anonymous: false, ...pick(targets.named.get(nameOf(name))) }
+}
+
 // The address of a name of the document, as '|name|_' links to: { target, at }
 export function namedTarget(model, name) {
   const targets = model.linkTargets ??= targetsOf(model.source)
@@ -78,8 +111,13 @@ const pick = found => found ? { target: found.target, at: found.at } : {}
 const isAnonymousReference = written => !EMBEDDED.test(written) && /__$/.test(written) && !isAddress(written)
 
 // A link as it is written: the address alone when there is no other text
-export function linkText(text, target, anonymous = true) {
+export function linkText(text, target, anonymous = true, markdown = false) {
   const address = target.replace(/\s+/g, '')
+  if (markdown) {
+    const shown = text.replace(/\s+/g, ' ').replace(/[[\]]/g, '').trim()
+    if (!shown || shown === address) return isAddress(address) ? `<${address}>` : `[](${address})`
+    return `[${shown}](${address})`
+  }
   const shown = text.replace(/\s+/g, ' ').replace(/[`<>]/g, '').trim()
   if (!shown || shown === address) return isAddress(address) ? address : `\`<${address}>\`${anonymous ? '__' : '_'}`
   return `\`${shown} <${address}>\`${anonymous ? '__' : '_'}`

@@ -1,5 +1,6 @@
 import { Parser, Language } from './vendor/web-tree-sitter.js'
 import { buildModel, leafAt, blockAt } from './model.js'
+import { buildMarkdownModel } from './mdmodel.js'
 import {
   applyEdit, withoutTrailing, insertText, deleteBackward, deleteForward, insertParagraph, toggleInline, tableStep, openContent, intoContent, addOption, addLabel, removeSide, addTab, shiftItem, removeDirective, leaveDirective, headingAt, setHeading, addDirective, addRole, addTable,
   linkAt, setLink, addSubstitution, addDefinition, unfinishedAt, fold
@@ -23,7 +24,7 @@ import { SparseSelection } from './sparse.js'
 import { ContextMenu } from './contextmenu.js'
 import { proseOf, sourceRange } from './grammar.js'
 import { lineChanges } from './gitdiff.js'
-import { renderTree, foldersOf, ancestorsOf, askName, filePath, folderOf } from './nav.js'
+import { renderTree, foldersOf, ancestorsOf, askName, filePath, folderOf, suffixOf } from './nav.js'
 
 const SAVE_DELAY_MS = 400
 const POLL_MS = 1500
@@ -70,6 +71,9 @@ const state = {
 
 // Source ----------------------------------------------------------------------
 
+// The open file is Markdown, as MyST reads it
+const isMarkdown = () => suffixOf(state.path) === '.md'
+
 // The smallest edit that turns one text into the other
 function diff(before, after) {
   let start = 0
@@ -89,11 +93,15 @@ function diff(before, after) {
 // content of directives), and a fresh parse of a document takes milliseconds.
 function setSource(source, edit) {
   const before = state.source
-  const tree = state.parser.parse(source)
   state.tree?.delete()
-  state.tree = tree
+  state.tree = undefined
   state.source = source
-  state.model = buildModel(state.parser, tree, source)
+  if (isMarkdown()) {
+    state.model = buildMarkdownModel(source)
+  } else {
+    state.tree = state.parser.parse(source)
+    state.model = buildModel(state.parser, state.tree, source)
+  }
   state.lastEdit = edit && { start: edit.start, removed: before.slice(edit.start, edit.end), text: edit.text }
   if (edit) moveDiagnostics(before, edit)
 }
@@ -360,7 +368,7 @@ function renderPicker(first = false) {
     })
     search.focus()
   }
-  const groups = pickerGroups(pickerKind, pickerMore, search.value, substitutionNames(state.source))
+  const groups = pickerGroups(pickerKind, pickerMore, search.value, isMarkdown() ? [] : substitutionNames(state.source), isMarkdown())
   const count = groups.reduce((n, group) => n + group.items.length, 0)
   pickerIndex = Math.max(Math.min(pickerIndex, count - 1), 0)
   let index = 0
@@ -475,7 +483,7 @@ function renderTablePicker() {
   })
   const kinds = element('div', 'picker-kinds')
   for (const [kind, label, title] of [['list', 'List table', 'The list-table directive: a list of rows'],
-    ['grid', 'Grid table', 'A table drawn with + - |']]) {
+    isMarkdown() ? ['grid', 'Pipe table', 'A table drawn with | and -, a line a row'] : ['grid', 'Grid table', 'A table drawn with + - |']]) {
     const button = element('button', '', label)
     button.type = 'button'
     button.title = title
@@ -548,7 +556,7 @@ function editLink(at) {
   if (elsewhere) {
     text.readOnly = target.readOnly = true
     nodes.push(element('div', 'link-note', link.at === undefined
-      ? `No address is written for this link: it needs a line “${link.kind === 'named' ? `.. _${link.text}: https://…` : '__ https://…'}”.`
+      ? `No address is written for this link: it needs a line “${isMarkdown() ? `[${link.text}]: https://…` : link.kind === 'named' ? `.. _${link.text}: https://…` : '__ https://…'}”.`
       : `Its address is written at line ${lineOf(link.at)} of the document.`))
     if (link.at !== undefined) {
       button('text-button plain', 'Go to it', () => {
@@ -1384,7 +1392,7 @@ function gitChanges() {
   if (head === null || head === undefined) return undefined
   if (gitCache?.source !== state.source || gitCache?.head !== head)
     // As the file is saved: the spaces at the end of the lines are not changes
-    gitCache = { source: state.source, head, changes: lineChanges(head, withoutTrailing(state.source)) }
+    gitCache = { source: state.source, head, changes: lineChanges(head, withoutTrailing(state.source, isMarkdown())) }
   return gitCache.changes
 }
 
@@ -1781,6 +1789,8 @@ function renderStatus() {
   for (let node = state.tree?.rootNode.descendantForIndex(Math.max(Math.min(offset, state.source.length) - 1, 0));
     node; node = node.parent)
     path.unshift(node.type)
+  if (!state.tree)
+    for (let block = blockAt(state.model, offset); block; block = block.parent) path.unshift(block.name ?? block.type)
   const leaf = leafAt(state.model, offset)
   const edit = state.lastEdit
   status.textContent = [
@@ -2090,7 +2100,7 @@ function contextAtCaret() {
   const { source } = state
   const lineStart = source.lastIndexOf('\n', focus - 1) + 1
   const lineEnd = source.indexOf('\n', focus)
-  return completionAt(source.slice(lineStart, focus), source.slice(focus, lineEnd === -1 ? source.length : lineEnd))
+  return completionAt(source.slice(lineStart, focus), source.slice(focus, lineEnd === -1 ? source.length : lineEnd), isMarkdown())
 }
 
 // A role or a directive is being typed, or the directive of the caret is
@@ -2141,6 +2151,7 @@ function optionAtCaret() {
 // directive: its folders and its images are chosen from a menu, without the
 // documentation server. { request, partial, start, end } or undefined
 const IMAGE_LINE = /^[ \t]*\.\.[ \t]+(image|figure|svg)::[ \t]+(\S*)$/
+const MD_IMAGE_LINE = /^[ \t]*(?:`{3,}|:{3,})\{(image|figure|svg)\}[ \t]+(\S*)$/
 function imagePathAtCaret() {
   const { anchor, focus } = state.caret
   if (anchor !== focus || !state.path) return undefined
@@ -2148,7 +2159,7 @@ function imagePathAtCaret() {
   const lineStart = source.lastIndexOf('\n', focus - 1) + 1
   let lineEnd = source.indexOf('\n', focus)
   if (lineEnd === -1) lineEnd = source.length
-  const found = IMAGE_LINE.exec(source.slice(lineStart, focus))
+  const found = (isMarkdown() ? MD_IMAGE_LINE : IMAGE_LINE).exec(source.slice(lineStart, focus))
   // The rest of the path, after the caret, is replaced
   const rest = /^\S*/.exec(source.slice(focus, lineEnd))[0]
   if (!found || source.slice(focus + rest.length, lineEnd).trim()) return undefined
@@ -3055,7 +3066,7 @@ async function poll() {
       const file = await (await api(path)).json()
       if (path !== state.path) {
         // Another file was opened meanwhile
-      } else if (file.mtime !== state.mtime && !state.dirty && file.text !== withoutTrailing(state.source)) {
+      } else if (file.mtime !== state.mtime && !state.dirty && file.text !== withoutTrailing(state.source, isMarkdown())) {
         remember()
         setSource(file.text, diff(state.source, file.text))
         paint()
@@ -3189,8 +3200,10 @@ async function newFile(folder = '') {
     store('expanded', [...state.expanded])
     drawTree()
   }
-  const typed = await typeName({ folder: folder ? rowOf(folder) : undefined, placeholder: 'name.rst' })
-  const path = typed && filePath(folder, typed)
+  // Of the kind of the open file, unless another suffix is typed
+  const suffix = suffixOf(state.path)
+  const typed = await typeName({ folder: folder ? rowOf(folder) : undefined, placeholder: `name${suffix}` })
+  const path = typed && filePath(folder, typed, suffix)
   if (!path) return
   const answer = await changeFiles({ action: 'new', path })
   if (answer) await openFile(answer.path).then(() => setScreen('editor'))
@@ -3224,10 +3237,11 @@ async function renameFile(path, whole = false) {
   if (!row || naming) return
   const folder = folderOf(path)
   const value = whole ? path : path.slice(folder ? folder.length + 1 : 0)
-  // The name is selected, without .rst
-  const select = [whole && folder ? folder.length + 1 : 0, value.length - '.rst'.length]
+  // The name is selected, without its suffix
+  const suffix = suffixOf(path)
+  const select = [whole && folder ? folder.length + 1 : 0, value.length - suffix.length]
   const typed = await typeName({ row, value, select })
-  if (typed) await moveFile(path, filePath(whole ? '' : folder, typed))
+  if (typed) await moveFile(path, filePath(whole ? '' : folder, typed, suffix))
 }
 
 async function deleteFile(path) {
@@ -3482,7 +3496,8 @@ function sourceOf(page) {
   if (sources === null || sources === undefined || !state.files) return undefined
   const name = decodeURIComponent(page.split(/[?#]/)[0]).replace(/\/index\.html$/, '/').replace(/^\/+|\/+$/g, '')
   const prefix = sources === '.' || sources === '' ? '' : `${sources}/`
-  const candidates = name === '' ? ['index.rst'] : [`${name}.rst`, `${name}/index.rst`]
+  const candidates = name === '' ? ['index.rst', 'index.md']
+    : [`${name}.rst`, `${name}.md`, `${name}/index.rst`, `${name}/index.md`]
   const has = path => {
     let node = state.files
     const parts = path.split('/')
@@ -3956,7 +3971,7 @@ refsList.addEventListener('click', ev => {
   hideCard()
   // It is written in the page: the page is shown
   setScreen('editor')
-  commit(insertText(state.model, a, b, referenceText(inventory, role, String(entry.name), selected)))
+  commit(insertText(state.model, a, b, referenceText(inventory, role, String(entry.name), selected, isMarkdown())))
 })
 
 // What a reference points to, beside the panel, on the pointer

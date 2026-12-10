@@ -16,7 +16,7 @@ export const SLIDES = [
   {
     title: 'Write the document, not the markup',
     text: [
-      'The page in the middle is your document, as it will be read. Type in it as in a word processor: the reStructuredText is written for you, and saved as you type.',
+      'The page in the middle is your document, as it will be read. Type in it as in a word processor: the reStructuredText, or the Markdown, is written for you, and saved as you type.',
       'The files are at the left. The source, the live view, the references and the changes are at the right.'
     ],
     icon: box(14, 16, 50, 88, 6, 'i-panel') + line(22, 28, 30) + line(22, 40, 24) + line(22, 52, 28) +
