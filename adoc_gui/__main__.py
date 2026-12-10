@@ -352,6 +352,16 @@ def find_index(directory: Path = Path('.')) -> Path | None:
     return None
 
 
+def sparse_paths(sparse: list, workspace: Path | None) -> list[str]:
+    """The folders of --sparse, relative to the workspace, where the build runs."""
+    paths = set()
+    for path in map(Path, sparse):
+        if workspace and path.resolve().is_relative_to(workspace):
+            path = path.resolve().relative_to(workspace)
+        paths.add(path.as_posix().strip('/'))
+    return sorted(paths - {'', '.'})
+
+
 def run(file: Path | None = None, port: int = 8300, serve: bool = False,
         directory: Path = Path('.'), docs_port: int = 8080, sparse: list | None = None) -> int:
     """Edit a file in the browser, until Ctrl+C. file: else the index.rst of
@@ -373,7 +383,7 @@ def run(file: Path | None = None, port: int = 8300, serve: bool = False,
 
     docs = Docs(file, port=docs_port)
     if sparse:
-        docs.sparse = sorted({str(path).strip('/') for path in sparse if str(path).strip('/')})
+        docs.sparse = sparse_paths(sparse, docs.workspace)
     # The files that can be opened: the ones of the documentation, or of the folder
     root = docs.workspace or file.parent
     # The port, else the next free one: another editor can be running
