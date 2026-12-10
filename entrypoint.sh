@@ -10,6 +10,13 @@ if [[ ${1-} == --run ]]; then
     exec /usr/bin/setpriv \
 	--nnp --bounding-set=-all --inh-caps=-all --ambient-caps=-all \
         "$@"
+elif [[ -v network_pasta ]] ; then
+    unset network_pasta
+    attempt=100
+    until [ -s /run/netconfig/$$.ready ] ; do
+      ((--attempt > 0)) || exit 1
+      sleep .01
+    done
 fi
 
 github_token_=$github_token
