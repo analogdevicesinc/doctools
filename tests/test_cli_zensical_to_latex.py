@@ -31,8 +31,10 @@ def built_site(tmp_path):
     ''', encoding='utf-8')
     (site / 'guide' / 'index.html').write_text('''
         <article><h1>Guide</h1><h6 id="detail">A <em>deep</em> heading</h6>
-          <a href="#detail">Local fragment</a><a href="../#home">Back</a>
-          <img src="../figure%201.png">
+          <ol><li>Choose an option.
+            <a href="#detail">Local fragment</a><a href="../#home">Back</a>
+            <img src="../figure%201.png" data-height-in="2.00">
+          </li></ol>
         </article>
     ''', encoding='utf-8')
     (site / 'tour').mkdir()
@@ -109,7 +111,9 @@ def test_cli_writes_self_contained_latex(built_site, monkeypatch, tmp_path):
     assert r'\label{p-index--home}' in tex
     assert 'Test subtitle' in tex and '1.0' in tex
     assert r'\begin{adiadmonition}{adm-note}{Read me}{\faInfoCircle}' in tex
-    assert 'assets/image-1.png' in tex
+    assert r'\Needspace*{\dimexpr 2.00in+3\baselineskip\relax}Choose an option.' in tex
+    image_lines = [line for line in tex.splitlines() if 'assets/image-1.png' in line]
+    assert image_lines and all(r'\hfil\penalty0\hfilneg{}' in line for line in image_lines)
     assert str(tmp_path) not in tex
     assert (out / '_cover.pdf').read_bytes().startswith(b'%PDF-')
     assert 'latexmk -xelatex' in (out / 'Makefile').read_text(encoding='utf-8')
