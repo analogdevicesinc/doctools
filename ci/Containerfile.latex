@@ -1,32 +1,28 @@
-FROM texlive/texlive:latest-small
+FROM opensuse/tumbleweed:latest
 
 ENV version=v1
-ARG GITHUB_TOKEN
+ARG fetch_fonts_sh=https://raw.githubusercontent.com/analogdevicesinc/doctools/refs/heads/main/ci/fetch-fonts.sh
 
-RUN tlmgr install \
-          wrapfig \
-          framed \
-          needspace \
-          capt-of \
-          fncychap \
-          tabulary \
-          titlesec \
-          pict2e \
-          ellipse \
-          ifoddpage \
-          adjustbox \
-          collectbox \
-          varwidth \
-          fvextra \
-          wrapstuff \
-          zref \
-          tcolorbox \
-          tikzfill \
-          pdfcol \
-          fontawesome5
+RUN zypper dup -y
+RUN zypper install -y --no-recommends \
+    ca-certificates ca-certificates-mozilla curl fontconfig gzip make tar unzip \
+    texlive-collection-latex texlive-latexmk texlive-xetex \
+    texlive-booktabs texlive-caption texlive-capt-of texlive-cmap texlive-ellipse \
+    texlive-enumitem texlive-eso-pic texlive-float texlive-fncychap \
+    texlive-fontawesome5 texlive-fontspec texlive-footnotehyper texlive-framed \
+    texlive-fvextra texlive-graphics-def texlive-lineno texlive-listings \
+    texlive-microtype texlive-needspace texlive-parskip texlive-pdfcol \
+    texlive-pict2e texlive-tabulary texlive-tcolorbox texlive-tikzfill \
+    texlive-titlesec texlive-unicode-math texlive-upquote texlive-varwidth \
+    texlive-wrapfig texlive-wrapstuff texlive-xcolor texlive-zref \
+    texlive-adjustbox texlive-collectbox texlive-ifoddpage
 
-RUN curl -sL -H "Authorization:${GITHUB_TOKEN:+Bearer $GITHUB_TOKEN}" \
-   https://raw.githubusercontent.com/analogdevicesinc/doctools/refs/heads/main/ci/fetch-fonts.sh | \
-   bash -s -- ~/.local/share/fonts ttf
+RUN remove="$(rpm -qa --qf '%{NAME}\n' 'texlive-tex4ht*' 'java-*-openjdk*' 'javapackages-*')" && \
+    if [ -n "$remove" ]; then rpm -e --nodeps $remove; fi && \
+    zypper clean -a && rpm -e zypper
 
-RUN fc-cache -f
+WORKDIR /workdir
+ADD ${fetch_fonts_sh} ./fetch-fonts.sh
+RUN bash ./fetch-fonts.sh /usr/local/share/fonts/doctools ttf && rm ./fetch-fonts.sh && fc-cache -f
+
+CMD ["bash"]
