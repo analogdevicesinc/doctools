@@ -5,7 +5,6 @@ Translated to python from
 That is a fork from sphinx provided search.
 """
 
-import asyncio
 import json
 import logging
 import pickle
@@ -15,10 +14,10 @@ import time
 from concurrent.futures import ThreadPoolExecutor
 from email.utils import parsedate_to_datetime
 from html.parser import HTMLParser
-from io import StringIO
+from io import StringIO, TextIOWrapper
 from pathlib import Path
 from urllib.error import HTTPError, URLError
-from urllib.parse import urljoin, urlparse
+from urllib.parse import quote, urljoin, urlparse, urlsplit
 from urllib.request import urlopen
 
 import snowballstemmer
@@ -34,24 +33,16 @@ from .search_utils import (
     STOPWORDS,
     SearchResultsCache,
     calculate_limit_from_terminal,
-    calculate_wrapped_lines,
-    clear_line,
     fetch_batch,
     fetch_last_modified,
     get_terminal_size,
     make_clickable_link,
-    move_cursor_down,
-    move_cursor_up,
     strip_ansi,
-    truncate_text,
 )
 from .string_search import (
     error_format_src_not_applicable,
     error_format_src_requires_index_1,
     error_format_src_requires_index_2,
-    format_available,
-    format_desc_converted_markdown,
-    format_desc_source_rest_markdown,
 )
 
 if Version(__sphinx_version__) < Version('9.0.0'):
@@ -60,6 +51,7 @@ else:
     from sphinx.ext.intersphinx._load import _fetch_inventory_data, _load_inventory
 
 repos = open_repos()
+repos.pop('analogdevicesinc.github.io', None)
 
 logger = logging.getLogger(__name__)
 
@@ -159,7 +151,7 @@ def fetch_repo_data_batch(repo_sources, last_modified_map):
 
             inventory = fetch_intersphinx_inventory(base_url, inv_last_modified)
             return repo_url, (index_data, inventory, base_url)
-        except URLError as e:
+        except (URLError, ValueError) as e:
             logger.warning(f"Failed to fetch {repo_name or repo_url}: {e}")
             return repo_url, (None, None, base_url)
 
@@ -260,24 +252,21 @@ def load_search_results():
     return _results_cache.load()
 
 
-def fetch_url_content(url, format='md'):
-    """Fetch content from URL in specified format."""
+def encode_url_path(url):
+    parts = urlsplit(url)
+    return parts._replace(path=quote(parts.path, safe="/%:@!$&'()*+,;=")).geturl()
+
+
+def fetch_url_content(url, format='md', document=None):
+    """Fetch a published document as Markdown or HTML."""
     if format == 'src':
         print(error_format_src_not_applicable)
         print(error_format_src_requires_index_1)
         print(error_format_src_requires_index_2)
         sys.exit(1)
 
-    print()
-    print(f"{BLUE}Format:{RESET} {format.upper()}", end='')
-    if format == 'md':
-        print(format_desc_converted_markdown)
-    elif format == 'html':
-        print(" (html)")
-
-    logger.debug(format_available)
-    print(f"\n{BLUE}Fetching:{RESET} {url}\n")
-
+    url = encode_url_path(url)
+    document = document or url
     try:
         with urlopen(url, timeout=30) as response:
             html_content = response.read().decode('utf-8')
@@ -291,21 +280,18 @@ def fetch_url_content(url, format='md'):
         logger.error(f"{e}")
         sys.exit(1)
 
-    terminal_width, _ = get_terminal_size()
-    print("─" * terminal_width)
-
     if format == 'html':
-        print(html_content)
-    elif format == 'md':
+        print_content('HTML', document, html_content)
+    else:
         markdown = convert_html_to_markdown(url, html_content)
         if markdown is None:
             logger.error("Failed to convert HTML to Markdown")
             sys.exit(1)
-        print(markdown)
+        print_content('Markdown', document, markdown)
 
 
 def fetch_source_file(index, format='src'):
-    """Fetch and display file from previous search results in specified format."""
+    """Fetch a result from the previous cached search."""
     results = load_search_results()
 
     if results is None:
@@ -319,61 +305,15 @@ def fetch_source_file(index, format='src'):
             break
 
     if result is None:
-        logger.error(f"No result found at index {index}. Valid indices: 1-{len(results)}")
+        logger.error(f"No result found at index {index}. Valid indices: 0-{len(results) - 1}")
         sys.exit(1)
 
-    result_url = result['url']
-
-    print()
-    print(f"{BLUE}Format:{RESET} {format.upper()}", end='')
-    if format == 'md':
-        print(format_desc_converted_markdown)
-    elif format == 'src':
-        print(format_desc_source_rest_markdown)
-    elif format == 'html':
-        print(" (html)")
-    logger.debug(format_available)
-
-    if format == 'html':
-        print(f"\n{BLUE}Fetching from:{RESET} [{index}] {result['title']}")
-        print(f"{BLUE}URL:{RESET} {result_url}\n")
-
-        try:
-            with urlopen(result_url, timeout=30) as response:
-                html_content = response.read().decode('utf-8')
-        except (URLError, UnicodeDecodeError) as e:
-            logger.error(f"Failed to fetch HTML - {e}")
-            sys.exit(1)
-
-        terminal_width, _ = get_terminal_size()
-        print("─" * terminal_width)
-        print(html_content)
-        return
-
-    elif format == 'md':
-        print(f"\n{BLUE}Fetching from:{RESET} [{index}] {result['title']}")
-        print(f"{BLUE}URL:{RESET} {result_url}\n")
-
-        try:
-            with urlopen(result_url, timeout=30) as response:
-                html_content = response.read().decode('utf-8')
-        except (URLError, UnicodeDecodeError) as e:
-            logger.error(f"Failed to fetch HTML - {e}")
-            sys.exit(1)
-
-        markdown = convert_html_to_markdown(result_url, html_content)
-        if markdown is None:
-            logger.error("Failed to convert HTML to Markdown")
-            sys.exit(1)
-
-        terminal_width, _ = get_terminal_size()
-        print("─" * terminal_width)
-        print(markdown)
-        return
-
-    # format == 'src' - fetch source file
     repo_name = result['repo']
     docname = result['docname']
+    document = f'{repo_name}/{docname}' if repo_name else None
+    if format != 'src':
+        fetch_url_content(result['url'], format=format, document=document)
+        return
 
     if not repo_name or repo_name not in repos:
         logger.error(f"Unknown source location for '{repo_name or 'unknown'}'.")
@@ -389,10 +329,6 @@ def fetch_source_file(index, format='src'):
     # or could be other extensions
     source_extensions = ['.rst', '.md']
 
-    print(f"\n{BLUE}Fetching from:{RESET} [{index}] {result['title']}")
-    print(f"{BLUE}Repository:{RESET} {repo_name}")
-    print(f"{BLUE}Document:{RESET} {docname}\n")
-
     source_url = None
     content = None
 
@@ -404,11 +340,11 @@ def fetch_source_file(index, format='src'):
             full_path = f"{docname}{ext}"
 
         # Use source_hostname_raw template
-        test_url = source_hostname_raw.format(
+        test_url = encode_url_path(source_hostname_raw.format(
             repository=repo_name,
             branch=branch,
             pathname=full_path
-        )
+        ))
 
         try:
             response = urlopen(test_url)
@@ -416,7 +352,7 @@ def fetch_source_file(index, format='src'):
             source_url = test_url
             break
         except HTTPError as e:
-            logger.error(str(e))
+            logger.debug(str(e))
 
     if content is None:
         logger.error(f"Could not fetch source file. Tried extensions: {', '.join(source_extensions)}")
@@ -457,14 +393,14 @@ def fetch_source_file(index, format='src'):
 
             resolved_path = '/'.join(path_parts)
 
-            included_url = source_hostname_raw.format(
+            included_url = encode_url_path(source_hostname_raw.format(
                 repository=repo_name,
                 branch=branch,
                 pathname=resolved_path
-            )
+            ))
 
             try:
-                print(f"{BLUE}Following include directive to:{RESET} {include_path}\n")
+                logger.debug(f"Following include directive to: {include_path}")
                 response = urlopen(included_url)
                 content = response.read().decode('utf-8')
                 source_url = included_url
@@ -477,10 +413,17 @@ def fetch_source_file(index, format='src'):
             except (URLError, UnicodeDecodeError) as e:
                 logger.warning(f"Could not fetch included file: {e}. Showing original content.")
 
+    source_format = 'Markdown' if urlsplit(source_url).path.lower().endswith('.md') else 'reST'
+    print_content(f'Source ({source_format})', document, content)
+
+
+def print_content(format_label, document, content):
     terminal_width, _ = get_terminal_size()
-    print(f"{BLUE}Source URL:{RESET} {source_url}\n")
-    print("─" * terminal_width)
-    print(content)
+    print(f'Format: {format_label}')
+    print(f'Document: {document}')
+    print()
+    print('-' * terminal_width)
+    print(content, end='' if content.endswith('\n') else '\n')
 
 
 def get_inventory_cache_path(base_url):
@@ -676,34 +619,25 @@ def fetch_intersphinx_inventory(base_url, remote_last_modified=None):
         return None
 
 
-def get_intersphinx_references(inventory, docname, repo_name, base_url):
-    """Get intersphinx references for a document."""
-    if not inventory:
-        return {'doc_ref': None, 'label_refs': []}
+def get_document_links(inventory, docname, repo_name, base_url):
+    """Resolve the published document URL and its intersphinx references."""
+    data = inventory.data if inventory else {}
+    doc_item = data.get('std:doc', {}).get(docname)
+    doc_uri = doc_item.uri if doc_item else f'{docname}.html'
+    doc_ref = None
+    if doc_item:
+        role = f'external+{repo_name}' if repo_name else 'std'
+        doc_ref = f":{role}:doc:`{docname}`"
 
-    result = {'doc_ref': None, 'label_refs': []}
+    label_refs = []
+    label_prefix = f'{doc_uri}#'
+    for label_name, inv_item in data.get('std:label', {}).items():
+        if inv_item.uri.startswith(label_prefix):
+            full_url = encode_url_path(urljoin(base_url, inv_item.uri))
+            role = f'external+{repo_name}:ref' if repo_name else 'std:label'
+            label_refs.append((f":{role}:`{label_name}`", label_name, full_url))
 
-    if 'std:doc' in inventory.data and docname in inventory.data['std:doc']:
-        if repo_name:
-            result['doc_ref'] = f":external+{repo_name}:doc:`{docname}`"
-        else:
-            result['doc_ref'] = f":std:doc:`{docname}`"
-
-    if 'std:label' in inventory.data:
-        doc_uri_prefix = f"{docname}.html#"
-
-        for label_name, inv_item in inventory.data['std:label'].items():
-            if inv_item.uri.startswith(doc_uri_prefix):
-                full_url = urljoin(base_url, inv_item.uri)
-
-                if repo_name:
-                    ref_text = f":external+{repo_name}:ref:`{label_name}`"
-                else:
-                    ref_text = f":std:label:`{label_name}`"
-
-                result['label_refs'].append((ref_text, label_name, full_url))
-
-    return result
+    return encode_url_path(urljoin(base_url, doc_uri)), doc_ref, label_refs
 
 
 def get_base_url(searchindex_url):
@@ -892,89 +826,43 @@ def format_results_sync(results, base_url, limit):
     return formatted[:limit]
 
 
-async def fetch_single_summary(url, query_terms, anchor, executor):
-    """Fetch and extract summary for a single result."""
-    loop = asyncio.get_event_loop()
-
-    def fetch_sync():
-        try:
-            with urlopen(url, timeout=10) as response:
-                html_content = response.read().decode('utf-8')
-                return get_summary(html_content, query_terms, anchor)
-        except HTTPError:
-            return None
-
-    return await loop.run_in_executor(executor, fetch_sync)
+def fetch_single_summary(url, query_terms):
+    anchor = urlparse(url).fragment
+    try:
+        with urlopen(url, timeout=10) as response:
+            html_content = response.read().decode('utf-8')
+            return get_summary(html_content, query_terms, anchor)
+    except (OSError, UnicodeDecodeError):
+        return None
 
 
-async def update_result_summary(result_num, url, query_terms, anchor, result_line_counts, terminal_width, executor):
-    """Fetch summary and update the display for one result."""
-    summary = await fetch_single_summary(url, query_terms, anchor, executor)
-
-    if not sys.stdout.isatty():
-        if summary:
-            print(f"  [{result_num}] {summary}")
-        return
-
-    max_chars_per_line = terminal_width - 2
-    if summary:
-        visible_summary = strip_ansi(summary)
-
-        has_second_line = len(visible_summary) > max_chars_per_line
-        line1 = truncate_text(summary, max_chars_per_line, query_terms, add_ellipsis=not has_second_line)
-
-        if has_second_line:
-            remaining_visible = visible_summary[max_chars_per_line:]
-            line2 = truncate_text(remaining_visible, max_chars_per_line, query_terms, add_ellipsis=True)
-        else:
-            line2 = ""
-    else:
-        line1 = "(no summary)"
-        line2 = ""
-
-    # Calculate lines to move back from bottom
-    # We need to:
-    # 1. Skip all results AFTER this one: sum(result_line_counts[result_num:])
-    # 2. Skip this result's blank line: +1
-    # 3. Skip this result's second summary line: +1
-    # Total: sum(result_line_counts[result_num:]) + 3
-
-    # Note: result_num is 1-indexed (1, 2, 3, ...), but result_line_counts is 0-indexed
-    # result_line_counts[result_num:] correctly gives all results after this one
-    lines_back = sum(result_line_counts[result_num:]) + 3
-
-    # Move cursor to first summary line for this result
-    move_cursor_up(lines_back)
-
-    # Clear and write first summary line
-    clear_line()
-    sys.stdout.write(f"  {line1}")
-    sys.stdout.write('\033[0m\n')
-
-    # Clear and write second summary line
-    clear_line()
-    sys.stdout.write(f"  {line2}")
-    sys.stdout.write('\033[0m')
-    sys.stdout.flush()
-
-    # Move cursor back to bottom
-    move_cursor_down(lines_back - 1)
-
-
-async def fetch_and_display_summaries(formatted_results, query_terms, base_url, result_line_counts, terminal_width):
-    """Fetch summaries asynchronously and update display."""
+def display_search_results(results, query, verbose, show_repo):
+    tty = sys.stdout.isatty()
     with ThreadPoolExecutor(max_workers=10) as executor:
-        tasks = []
-        for i, (title, url, score) in enumerate(formatted_results):
-            anchor = None
-            if '#' in url:
-                url_parts = url.split('#', 1)
-                anchor = '#' + url_parts[1]
+        summaries = [executor.submit(fetch_single_summary, result[1], query) for result in results]
+        for i, (title, url, score, repo_name, doc_ref, label_refs, _) in enumerate(results):
+            if i:
+                print()
 
-            task = update_result_summary(i, url, query_terms, anchor, result_line_counts, terminal_width, executor)
-            tasks.append(task)
+            if show_repo and repo_name:
+                title = f'[{repo_name}] {title}'
+            if verbose:
+                title = f'[Score: {score}] {title}'
+            if tty:
+                title = f'{BLUE}{title}{RESET}'
+            print(f'[{i}] {title}')
+            print(url)
 
-        await asyncio.gather(*tasks)
+            refs = [make_clickable_link(full_url, ref_text) for ref_text, _, full_url in label_refs]
+            if doc_ref:
+                refs.append(make_clickable_link(url, doc_ref))
+            if refs:
+                refs_line = ' '.join(refs)
+                print(f'{DIM}{refs_line}{NC}' if tty else refs_line)
+
+            summary = summaries[i].result()
+            if summary:
+                print(f'  {summary if tty else strip_ansi(summary)}')
 
 
 def search():
@@ -990,12 +878,13 @@ def search():
 
         # Search
         adoc search ad9084 profile
-        adoc search --repo documentation -- user guide
-        adoc search --repo documentation,hdl,no-OS -- axi
+        adoc search --repo system-level -- user guide
+        adoc search --repo system-level,hdl,no-OS -- axi
         adoc search --url https://analogdevicesinc.github.io/hdl/2023_R2 -- ad4630
         adoc search --repo hdl --limit 10 -- axi
 
-        # Fetch by index from previous search
+        # Fetch by index from the previous search
+        adoc search ad9084 --fetch 1
         adoc search --fetch 3                     # Default: converted markdown
         adoc search --fetch 3 --format src        # Source file (.rst or .md)
         adoc search --fetch 3 --format html       # html
@@ -1006,21 +895,24 @@ def search():
     Format options:
         html: Page html
         src:  Source file (.rst or .md)
-        md:   Page html onverted to Markdown (default)
+        md:   Page html converted to Markdown (default)
     """
     args = get_arguments_search()
 
+    if isinstance(sys.stdout, TextIOWrapper) and sys.stdout.errors == 'strict':
+        sys.stdout.reconfigure(errors='backslashreplace')
+
     if args.fetch is not None:
-        if isinstance(args.fetch, str) and (args.fetch.startswith('http://') or args.fetch.startswith('https://')):
+        if args.fetch.startswith(('http://', 'https://')):
             fetch_url_content(args.fetch, format=args.format)
-        else:
-            try:
-                index = int(args.fetch)
-                fetch_source_file(index, format=args.format)
-            except ValueError:
-                logger.error("--fetch must be either an integer index or a full URL")
-                print(f"Got: {args.fetch}")
-                sys.exit(1)
+            return
+        try:
+            fetch_index = int(args.fetch)
+        except ValueError:
+            logger.error("--fetch must be either an integer index or a full URL")
+            print(f"Got: {args.fetch}")
+            sys.exit(1)
+        fetch_source_file(fetch_index, format=args.format)
         return
 
     if not args.query:
@@ -1049,7 +941,6 @@ def search():
     if repo:
         if repo.strip() == 'all':
             repo_names = sorted(repos.keys())
-            print(f"Searching {len(repo_names)} repositories...")
         else:
             repo_names = [r.strip() for r in repo.split(',')]
 
@@ -1096,11 +987,9 @@ def search():
             results = search_index(index_data, query, stemmer)
 
             for (docname, anchor), (title, score) in results.items():
-                result_url = urljoin(base_url, f"{docname}.html")
+                result_url, doc_ref, label_refs = get_document_links(inventory, docname, repo_name, base_url)
                 if anchor:
                     result_url += f"#{anchor}"
-
-                refs = get_intersphinx_references(inventory, docname, repo_name, base_url)
 
                 all_results.append({
                     'repo': repo_name,
@@ -1109,148 +998,19 @@ def search():
                     'score': score,
                     'anchor': anchor,
                     'docname': docname,
-                    'doc_ref': refs['doc_ref'],
-                    'label_refs': refs['label_refs']
+                    'doc_ref': doc_ref,
+                    'label_refs': label_refs
                 })
 
-        if not all_results:
-            print(f"\nNo results found for \"{query_str}\"")
-            return
-
         all_results.sort(key=lambda x: (-x['score'], x['title'].lower()))
-        total = len(all_results)
-        print(f"\nFound {total} result{'s' if total != 1 else ''} for \"{query_str}\"")
-
-        all_results = all_results[:limit]
-
-        formatted_results = [(r['title'], r['url'], r['score'], r['repo'], r['doc_ref'], r['label_refs'], r['docname']) for r in all_results]
-        showing = len(formatted_results)
-
-        if showing < total:
-            print(f"Top {showing} results:\n")
-        else:
-            print()
-
-        terminal_width, _ = get_terminal_size()
-
-        result_line_counts = []
-        for i, (title, url, score, repo_name, doc_ref, label_refs, docname) in enumerate(formatted_results):
-            if sys.stdout.isatty():
-                blue = BLUE
-                reset = RESET
-            else:
-                blue = ""
-                reset = ""
-
-            number_prefix = f"[{i}] "
-
-            if args.verbose:
-                if len(repo_sources) > 1 and repo_name:
-                    title_line = f"{number_prefix}{blue}[Score: {score}] [{repo_name}] {title}{reset}"
-                else:
-                    title_line = f"{number_prefix}{blue}[Score: {score}] {title}{reset}"
-            else:
-                if len(repo_sources) > 1 and repo_name:
-                    title_line = f"{number_prefix}{blue}[{repo_name}] {title}{reset}"
-                else:
-                    title_line = f"{number_prefix}{blue}{title}{reset}"
-
-            refs_parts = []
-
-            if label_refs:
-                clickable_refs = []
-                for ref_text, label_name, full_url in label_refs:
-                    clickable_ref = make_clickable_link(full_url, ref_text)
-                    clickable_refs.append(clickable_ref)
-                refs_parts.extend(clickable_refs)
-
-            if doc_ref:
-                clickable_doc_ref = make_clickable_link(url, doc_ref)
-                refs_parts.append(clickable_doc_ref)
-
-            if refs_parts:
-                max_width = terminal_width
-                included_refs = []
-                current_length = 0
-
-                for ref in refs_parts:
-                    visible_ref = strip_ansi(ref)
-                    ref_length = len(visible_ref)
-
-                    separator_length = 1 if included_refs else 0
-
-                    # Check if adding this ref would exceed width
-                    if current_length + separator_length + ref_length <= max_width:
-                        included_refs.append(ref)
-                        current_length += separator_length + ref_length
-                    else:
-                        # Would exceed width, stop adding refs
-                        break
-
-                # Build the final refs line
-                if included_refs:
-                    # If we dropped refs and " ..." doesn't fit, drop refs from the end
-                    if len(included_refs) < len(refs_parts):
-                        ellipsis_length = 4  # len(" ...")
-                        while included_refs and current_length + ellipsis_length > max_width:
-                            dropped_ref = included_refs.pop()
-                            visible_dropped = strip_ansi(dropped_ref)
-                            if included_refs:
-                                current_length -= len(visible_dropped) + 1  # +1 for " "
-                            else:
-                                current_length -= len(visible_dropped)
-
-                    if included_refs:
-                        refs_text = ' '.join(included_refs)
-                        if len(included_refs) < len(refs_parts):
-                            refs_text += " ..."
-                        refs_line = f"{DIM}{refs_text}{NC}"
-                    else:
-                        refs_line = ""
-                else:
-                    refs_line = ""
-            else:
-                refs_line = ""
-
-            url_line = f"{url}"
-
-            # In non-TTY mode, summaries are printed at the bottom
-            if sys.stdout.isatty():
-                summary_line1 = "  ..."
-                summary_line2 = "  "
-                show_summary_lines = True
-            else:
-                summary_line1 = ""
-                summary_line2 = ""
-                show_summary_lines = False
-
-            # Calculate how many physical lines this result will take
-            # Structure: title + url + refs (may wrap if long) + [summary x2] + blank
-            lines_count = calculate_wrapped_lines(title_line, terminal_width)
-            lines_count += calculate_wrapped_lines(url_line, terminal_width)
-            lines_count += calculate_wrapped_lines(refs_line, terminal_width)
-            if show_summary_lines:
-                lines_count += 2  # two summary lines (TTY only)
-            lines_count += 1  # blank line
-
-            result_line_counts.append(lines_count)
-
-            print(title_line)
-            print(url_line)
-            print(refs_line)
-            if show_summary_lines:
-                print(summary_line1)
-                print(summary_line2)
-            print()
-
+        formatted_results = [(r['title'], r['url'], r['score'], r['repo'], r['doc_ref'], r['label_refs'], r['docname']) for r in all_results[:limit]]
         save_search_results(formatted_results)
 
-        formatted_for_async = [(title, url, score) for title, url, score, _, _, _, _ in formatted_results]
-        asyncio.run(fetch_and_display_summaries(formatted_for_async, query, None, result_line_counts, terminal_width))
+        if not all_results:
+            print(f'No results found for "{query_str}"')
+            return
 
-        if sys.stdout.isatty():
-            print()
-
+        display_search_results(formatted_results, query, args.verbose, show_repo=len(repo_sources) > 1)
         logger.debug("Fetch source with: adoc search --fetch <index>")
 
     except URLError as e:
