@@ -185,8 +185,20 @@ Environment:
 		echo
 		echo "${bold}[$((++count))/${#patches[@]}] ${blue}$subject${reset}"
 
-		if [[ "$subject" =~ ^(fixup|squash|amend)!\  && -z $(fixup_target "$subject") ]]; then
+		target=
+		[[ ! "$subject" =~ ^(fixup|squash|amend)!\  ]] || target=$(fixup_target "$subject")
+		if [[ "$subject" =~ ^(fixup|squash|amend)!\  && -z "$target" ]]; then
 			echo "  ${yellow}warning:${reset} target commit not in the last $history commits, was the branch rewritten after the review?"
+		fi
+
+		email=$(git mailinfo /dev/null /dev/null < "$patch" 2> /dev/null | sed -n 's/^Email: //p')
+		if [[ "$subject" == amend!* && -n "$email" ]]; then
+			email="$email" awk '
+				/^(---|diff --git )/ { body = 1 }
+				!body && index($0, "Signed-off-by: ") == 1 &&
+					substr($0, length($0) - length(ENVIRON["email"]) - 1) == "<" ENVIRON["email"] ">" { next }
+				{ print }
+			' "$patch" > "$patch.tmp" && mv "$patch.tmp" "$patch"
 		fi
 
 		if [[ -n $(git status --porcelain --untracked-files=no) ]]; then
@@ -194,7 +206,7 @@ Environment:
 			stashed=1
 		fi
 
-		if ! error=$(git am -q -3 "$patch" 2>&1); then
+		if ! error=$(git am -q -3 --empty=keep "$patch" 2>&1); then
 			git am --abort 2> /dev/null
 			error=$(git apply --check "$patch" 2>&1) || true
 			stash_pop
@@ -206,6 +218,15 @@ Environment:
 		pending=1
 
 		git show --stat --patch HEAD
+
+		if [[ "$subject" == amend!* && -n "$target" ]]; then
+			git log -1 --format=%B "$target" | git stripspace > "$patches_dir/old-message"
+			git log -1 --format=%b HEAD | git stripspace > "$patches_dir/new-message"
+			echo
+			git -C "$patches_dir" diff --no-index --quiet old-message new-message &&
+				echo "  ${yellow}warning:${reset} message unchanged, nothing to amend" ||
+				git -C "$patches_dir" diff --no-index old-message new-message
+		fi
 
 		echo
 		echo "Keep patch?"
