@@ -67,14 +67,78 @@ local function breakable_code(code)
   return pandoc.RawInline("latex", tex)
 end
 
+local function inline_image(inline)
+  if inline.t == "Image" then
+    return inline
+  end
+  if inline.t == "Link" and #inline.content == 1 and inline.content[1].t == "Image" then
+    return inline.content[1]
+  end
+end
+
+local function wrap_images(inlines)
+  for i = #inlines, 2, -1 do
+    if inline_image(inlines[i]) then
+      -- Stretch the preceding line only if TeX takes the break.
+      inlines:insert(i, pandoc.RawInline("latex", "\\hfil\\penalty0\\hfilneg{}"))
+    end
+  end
+  return inlines
+end
+
+-- Reserve room for a step and its screenshot to stay on the same page.
+local function image_height(block)
+  if not block or (block.t ~= "Para" and block.t ~= "Plain" and block.t ~= "Figure") then
+    return nil
+  end
+  local height
+  local function from(img)
+    height = height or tonumber(img.attributes["height-in"] or img.attributes["data-height-in"])
+  end
+  if block.t == "Figure" then
+    block:walk({ Image = from })
+    return height
+  end
+  local has_text = false
+  for _, inline in ipairs(block.content) do
+    local img = inline_image(inline)
+    if img then
+      from(img)
+    elseif inline.t ~= "Space" and inline.t ~= "SoftBreak" and inline.t ~= "LineBreak" then
+      has_text = true
+    end
+  end
+  return height, has_text
+end
+
+local function keep_text_with_image(blocks)
+  for i, block in ipairs(blocks) do
+    local h, has_text = image_height(block)
+    local next_h, next_has_text = image_height(blocks[i + 1])
+    if not h and has_text and not next_has_text then
+      h = next_h
+    elseif not has_text or (h and h < 0.5) then
+      h = nil
+    end
+    if h then
+      -- A raw block adds a paragraph break that can detach a pending list label.
+      block.content:insert(1, pandoc.RawInline("latex", string.format(
+        "\\Needspace*{\\dimexpr %.2fin+3\\baselineskip\\relax}", math.min(h, 8.5))))
+    end
+  end
+  return blocks
+end
+
 function Pandoc(doc)
   if not FORMAT:match("latex") then
     return doc
   end
+  doc = doc:walk({ Blocks = keep_text_with_image })
   doc = doc:walk({
     traverse = "topdown",
     Header = function(h) return h, false end,
     Code = breakable_code,
+    Inlines = wrap_images,
   })
   doc.blocks:insert(1, pandoc.RawBlock("latex", "\\clearpage\\pagenumbering{arabic}"))
   return doc
