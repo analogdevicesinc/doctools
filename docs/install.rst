@@ -250,20 +250,17 @@ an extensively developed Language Server Protocol for sphinx. See
 
 .. _latex:
 
-PDF LaTeX support
-~~~~~~~~~~~~~~~~~
+LaTeX support
+~~~~~~~~~~~~~
 
-Beyond the HTML harmonic theme, limited LaTeX support is available.
+Beyond the HTML harmonic theme, LaTeX support is available.
 The LaTeX build is divided in two steps, the LaTeX files generation,
 and then the PDF generation.
 For the LaTeX files generation, install ``cairosvg`` with ``pip|pipx|uvx``.
 
-For the PDF generation, execute the same steps as provided in the
-:git+doctools:`ci/Containerfile.latex`. Without the ``tlmgr`` util, most
-distros ship the same packages suffixed with ``texlive-``, e.g.,
-``wrapfig`` -> ``texlive-wrapfig``.
-
-With the container (~1.6 GB), the end-to-end usage is:
+For the LaTeX PDF generation, :git+doctools:`ci/Containerfile.latex` provides
+all dependencies. With the pre-built container (~580 MB), the end-to-end usage
+is:
 
 .. shell::
 
@@ -271,19 +268,39 @@ With the container (~1.6 GB), the end-to-end usage is:
    # pip or pipx or uvx
    $ pip install adi-doctools[pdf]
    # podman or docker
-   $ podman build -t adi/doctools_latex:latest \
-       -f https://raw.githubusercontent.com/analogdevicesinc/doctools/main/ci/Containerfile.latex
+   $ podman pull docker.cloudsmith.io/adi/containers/adi/doctools-latex:v1
    # Build latex to _build/latex
    $ sphinx-build -M latex "docs" "docs/_build" -j auto
    # Build pdf inside the container
-   $ podman run --rm -v "$PWD/_build/latex:/work" -w /work adi/doctools_latex:latest make
+   $ podman run --rm -v "$PWD/_build/latex:/work" -w /work adi/doctools-latex:latest make
 
-Due to unicode support, ``latex_engine`` is set to ``xelatex`` internally if
-the value is Sphinx default's ``pdflatex``.
+Zensical support
+++++++++++++++++
+
+The beloved PDF theme can also be used with `Zensical <https://zensical.org/>`__
+by executing a miscellaneous transform to latex first.
+
+.. shell::
+
+   $ zensical build -f mkdocs.yml
+   $ adoc misc zensical-to-latex
+   # podman or docker
+   $ podman pull docker.cloudsmith.io/adi/containers/adi/doctools-latex:v1
+   # Build pdf inside the container
+   $ podman run --rm -v "$PWD/_build/latex:/work" -w /work adi/doctools-latex:latest make
+
+Useful notes
+++++++++++++
+
+Without the ``tlmgr`` util, most distros ship the same packages suffixed with
+``texlive-``, e.g., ``wrapfig`` -> ``texlive-wrapfig``.
 
 If you are adding support to LaTeX for a directive or role,
 see :git+doctools:`224f5755415c <commit/224f5755415c80e0f128156246dfae0fb9083e4c+>`
 for an example on how to add 'visitors' for ``latex`` builder.
+
+Due to unicode support, ``latex_engine`` is set to ``xelatex`` internally if
+the value is Sphinx default's ``pdflatex``.
 
 .. _development-install:
 
