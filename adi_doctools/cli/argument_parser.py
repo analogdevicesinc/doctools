@@ -1,6 +1,7 @@
 import argparse
 import logging
 import sys
+from pathlib import Path
 
 logger = logging.getLogger(__name__)
 
@@ -36,9 +37,22 @@ Commands:
     search       Search Analog Devices Sphinx documentation.
     search-wiki  Search Analog Devices DokuWiki (legacy).
     doc2vector   Vectorize documentation.
+    misc         Run documentation conversions.
 
 'adoc COMMAND --help' list available subcommands
 """)
+
+
+def get_arguments_misc():
+    parser = argparse.ArgumentParser(prog='adoc misc', description='Run documentation conversions.')
+    commands = parser.add_subparsers(required=True)
+    latex = commands.add_parser(
+        'zensical-to-latex', help='Convert a built Zensical or MkDocs site to LaTeX.',
+        description='Write LaTeX sources, assets, and a Makefile to _build/latex.',
+    )
+    latex.add_argument('-f', '--config', type=Path, help='Config file (default: zensical.toml or mkdocs.yml)')
+    latex.add_argument('--version', default='', help='Cover version')
+    return parser.parse_args()
 
 
 def get_arguments_serve():

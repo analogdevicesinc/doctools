@@ -1,7 +1,7 @@
 import logging as logging_
 import sys
 
-from .argument_parser import get_command, show_help
+from .argument_parser import get_arguments_misc, get_command, show_help
 from .logging import set_logging
 
 logger = logging_.getLogger(__name__)
@@ -39,6 +39,13 @@ def main_doc2vector():
     doc2vector()
 
 
+def main_misc():
+    args = get_arguments_misc()
+    from .zensical_to_latex import zensical_to_latex
+
+    return zensical_to_latex(args)
+
+
 def entry_point():
     set_logging()
     cmd = get_command()
@@ -55,6 +62,8 @@ def entry_point():
         main_search_wiki()
     elif cmd == 'doc2vector':
         main_doc2vector()
+    elif cmd == 'misc':
+        sys.exit(main_misc())
     elif cmd == 'help':
         show_help()
     else:
