@@ -8,12 +8,21 @@ import re
 from pathlib import Path, PurePosixPath
 
 
+# The sources of the documentation: reStructuredText, and Markdown (MyST)
+SOURCES = ('.rst', '.md')
 TRAILING = re.compile(r'[ \t]+(?=\n|$)')
+# In Markdown, two spaces or more at the end of a line of text that goes on
+# are a line break
+HARD_BREAK = re.compile(r'(?<=[^ \t\n]) {2,}(?=\n[ \t]*[^ \t\n])')
 
 
-def sanitize(text: str) -> str:
-    """A text as it is saved: without the spaces at the end of its lines."""
-    return TRAILING.sub('', text)
+def sanitize(text: str, markdown: bool = False) -> str:
+    """A text as it is saved: without the spaces at the end of its lines,
+    but the line breaks of Markdown."""
+    if not markdown:
+        return TRAILING.sub('', text)
+    breaks = [match.span() for match in HARD_BREAK.finditer(text)]
+    return TRAILING.sub(lambda match: match[0] if match.span() in breaks else '', text)
 
 
 def sanitize_file(file: Path) -> bool:
@@ -23,7 +32,7 @@ def sanitize_file(file: Path) -> bool:
         text = file.read_text(encoding='utf-8')
     except (OSError, UnicodeDecodeError):
         return False
-    clean = sanitize(text)
+    clean = sanitize(text, file.suffix == '.md')
     if clean == text:
         return False
     temporary = file.with_name(f'.{file.name}.doctools-tmp')
@@ -46,8 +55,8 @@ def inside(root: Path, relative) -> Path:
     if not parts or any(part in ('/', '..', '.') or part.startswith(('.', '_')) or part != part.strip()
                         for part in parts):
         raise FileError(f'Not a name for a file: {relative}')
-    if not parts[-1].endswith('.rst') or parts[-1] == '.rst':
-        raise FileError('The name of a file ends with .rst')
+    if not parts[-1].endswith(SOURCES) or parts[-1] in SOURCES:
+        raise FileError('The name of a file ends with .rst or .md')
     target = root.joinpath(*parts)
     # Not through a link that leaves the root
     if root != target.parent.resolve() and root not in target.parent.resolve().parents:
@@ -80,7 +89,7 @@ def tidy(root: Path, folder: Path):
 
 
 def title_of(name: str) -> str:
-    words = name.removesuffix('.rst').replace('-', ' ').replace('_', ' ').strip()
+    words = name.removesuffix('.rst').removesuffix('.md').replace('-', ' ').replace('_', ' ').strip()
     return (words[:1].upper() + words[1:]) or 'Title'
 
 
@@ -91,7 +100,7 @@ def new_file(root: Path, relative) -> Path:
     try:
         target.parent.mkdir(parents=True, exist_ok=True)
         with open(target, 'x', encoding='utf-8') as file:
-            file.write(f'{title}\n{"=" * len(title)}\n')
+            file.write(f'# {title}\n' if target.suffix == '.md' else f'{title}\n{"=" * len(title)}\n')
     except OSError as err:
         raise FileError(err.strerror or str(err)) from err
     return target

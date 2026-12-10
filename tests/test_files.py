@@ -24,6 +24,12 @@ class Files(unittest.TestCase):
         with self.assertRaises(FileError):
             new_file(self.root, 'guide/first-steps.rst')
 
+    def test_a_new_markdown_file_has_a_title(self):
+        file = new_file(self.root, 'guide/first-steps.md')
+        self.assertEqual(file.read_text(encoding='utf-8'), '# First steps\n')
+        with self.assertRaises(FileError):
+            new_file(self.root, 'guide/.md')
+
     def test_a_file_is_renamed_and_moved(self):
         new_file(self.root, 'guide/a.rst')
         self.assertEqual(move_file(self.root, 'guide/a.rst', 'guide/b.rst'), self.root / 'guide' / 'b.rst')
@@ -77,6 +83,10 @@ class TrailingSpaces(unittest.TestCase):
         self.assertEqual(sanitize('One  \n\n   \n* - \n  -\t\nlast '), 'One\n\n\n* -\n  -\nlast')
         self.assertEqual(sanitize('  indented\n   code  x\n'), '  indented\n   code  x\n')
 
+    def test_markdown_keeps_its_line_breaks(self):
+        from adoc_gui.files import sanitize
+        self.assertEqual(sanitize('One  \nTwo  \n\nThree \n  \nlast  ', True), 'One  \nTwo\n\nThree\n\nlast')
+
     def test_a_file_loses_them(self):
         from adoc_gui.files import sanitize_file
         with tempfile.TemporaryDirectory() as folder:
@@ -89,6 +99,10 @@ class TrailingSpaces(unittest.TestCase):
             binary.write_bytes(b'\xff\xfe \n')
             self.assertFalse(sanitize_file(binary))
             self.assertEqual(binary.read_bytes(), b'\xff\xfe \n')
+            markdown = Path(folder) / 'c.md'
+            markdown.write_text('One  \nTwo \n', encoding='utf-8')
+            self.assertTrue(sanitize_file(markdown))
+            self.assertEqual(markdown.read_text(encoding='utf-8'), 'One  \nTwo\n')
 
     def test_the_log_has_the_commits_with_their_messages(self):
         import shutil
@@ -174,3 +188,24 @@ class ImagePaths(unittest.TestCase):
         self.assertEqual(self.ask('../../../'), {'dirs': [], 'files': [], 'up': False})
         self.assertEqual(self.ask('/../../'), {'dirs': [], 'files': [], 'up': False})
         self.assertEqual(self.ask('nowhere/'), {'dirs': [], 'files': [], 'up': False})
+
+
+class Tree(unittest.TestCase):
+    def test_the_markdown_files_of_the_documentation(self):
+        from adoc_gui.__main__ import list_tree
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            (root / 'docs' / 'guide').mkdir(parents=True)
+            (root / 'docs' / 'conf.py').write_text('', encoding='utf-8')
+            for name in ('README.md', 'docs/index.rst', 'docs/guide/page.md'):
+                (root / name).write_text('', encoding='utf-8')
+            files = []
+
+            def walk(node):
+                files.extend(file['path'] for file in node['files'])
+                for sub in node['dirs']:
+                    walk(sub)
+            walk(list_tree(root))
+            # Not the README.md of the repository, it is not a page
+            self.assertEqual(sorted(files), ['docs/guide/page.md', 'docs/index.rst'])
+

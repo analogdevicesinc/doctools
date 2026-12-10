@@ -10,7 +10,7 @@ import shutil
 import subprocess
 from pathlib import Path
 
-from .files import sanitize_file
+from .files import SOURCES, sanitize_file
 
 TIMEOUT = 15
 
@@ -165,7 +165,7 @@ class Git:
         except ValueError:
             return {'error': 'the file is not in the repository'}
         # Spaces at the end of lines are not staged: the file loses them first
-        if not staged and file.suffix == '.rst' and sanitize_file(file) and hunk is not None:
+        if not staged and file.suffix in SOURCES and sanitize_file(file) and hunk is not None:
             return {'error': 'the change is not there anymore'}
         if hunk is None:
             args = ['restore', '--staged', '--', relative] if staged else ['add', '--', relative]

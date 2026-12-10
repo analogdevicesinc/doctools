@@ -66,7 +66,8 @@ it was seen.
 
 The page has three parts:
 
-- **Files**, at the left: the `.rst` files of the documentation. A click opens
+- **Files**, at the left: the `.rst` and `.md` files of the documentation (a
+  `.md` file in the folder of `conf.py`, not a `README.md` beside it). A click opens
   a file, what is not saved of the open one is saved first. The check box of a
   folder selects it for the sparse build, see below. The `+` at its top, and
   the right click on a file, a folder or the panel, make a new file: type its
@@ -295,7 +296,7 @@ a tree that is updated incrementally can differ from a fresh one.
 - `git.py` runs `git`: the branch, the state of the files, the text of the
   open file in the last commit, the changes and their staging (`git apply
   --cached` of one change), and the commit.
-- `__main__.py` serves the page and reads and writes the `.rst` files of the
+- `__main__.py` serves the page and reads and writes the `.rst` and `.md` files of the
   documentation, on `127.0.0.1` only; `docs.py` runs the backend of Doctools, the same process
   the editor extensions use; `preview.py` reads the title and the first text
   of the target of a reference from its page. Only the pages the backend

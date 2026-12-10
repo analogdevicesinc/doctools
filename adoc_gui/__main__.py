@@ -21,7 +21,7 @@ from pathlib import Path
 from urllib.parse import parse_qs, urlsplit
 
 from .docs import Docs
-from .files import FileError, delete_file, image_entries, move_file, new_file, sanitize
+from .files import SOURCES, FileError, delete_file, image_entries, move_file, new_file, sanitize
 from .git import Git
 
 WEB = Path(__file__).resolve().parent / 'web'
@@ -32,7 +32,8 @@ try:
 except ImportError:
     FONTS = None
 MAX_SIZE = 16 * 1024 * 1024
-INDEX_CANDIDATES = ['index.rst', 'docs/index.rst', 'doc/index.rst', 'docs/source/index.rst', 'doc/source/index.rst']
+INDEX_CANDIDATES = [f'{folder}index{suffix}' for folder in ('', 'docs/', 'doc/', 'docs/source/', 'doc/source/')
+                    for suffix in SOURCES]
 
 mimetypes.add_type('application/wasm', '.wasm')
 mimetypes.add_type('text/javascript', '.js')
@@ -42,8 +43,10 @@ IGNORED_FOLDERS = {'node_modules', 'venv', 'env', '__pycache__'}
 MAX_DEPTH = 12
 
 
-def list_tree(directory: Path, relative: str = '', depth: int = 0) -> dict:
-    """The folders that hold .rst files, and those files."""
+def list_tree(directory: Path, relative: str = '', depth: int = 0, docs: bool = False) -> dict:
+    """The folders that hold .rst files, and those files. The .md files too,
+    in the folder of a conf.py: the others, as a README.md, are not pages."""
+    docs = docs or (directory / 'conf.py').is_file()
     node = {'name': directory.name, 'path': relative, 'dirs': [], 'files': []}
     try:
         entries = sorted(os.scandir(directory), key=lambda entry: entry.name.lower())
@@ -56,10 +59,10 @@ def list_tree(directory: Path, relative: str = '', depth: int = 0) -> dict:
         path = f'{relative}/{name}' if relative else name
         if entry.is_dir():
             if depth < MAX_DEPTH:
-                sub = list_tree(Path(entry.path), path, depth + 1)
+                sub = list_tree(Path(entry.path), path, depth + 1, docs)
                 if sub['dirs'] or sub['files']:
                     node['dirs'].append(sub)
-        elif name.endswith('.rst'):
+        elif name.endswith('.rst') or (docs and name.endswith('.md')):
             node['files'].append({'name': name, 'path': path})
     return node
 
@@ -107,7 +110,7 @@ def make_handler(first: Path, root: Path, docs: Docs, repo: Git | None = None):
                 opened['first'] = root / other
             return opened['first']
         target = (root / relative).resolve()
-        if root not in target.parents or target.suffix != '.rst' or not target.is_file():
+        if root not in target.parents or target.suffix not in SOURCES or not target.is_file():
             return None
         return target
 
@@ -287,7 +290,7 @@ def make_handler(first: Path, root: Path, docs: Docs, repo: Git | None = None):
             temporary = file.with_name(f'.{file.name}.doctools-tmp')
             # Without the spaces at the end of the lines: the page keeps them
             # while it is typed in, the file does not have them
-            temporary.write_text(sanitize(text), encoding='utf-8')
+            temporary.write_text(sanitize(text, file.suffix == '.md'), encoding='utf-8')
             os.replace(temporary, file)
             self.reply_json(200, self.file_info(file, with_text=False))
 
