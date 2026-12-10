@@ -1,5 +1,17 @@
 #!/bin/bash
 
+set -e
+
+if [[ ${1-} == --run ]]; then
+    shift
+    /usr/bin/mount -t tmpfs \
+        -o size=4k,ro,nosuid,nodev,noexec tmpfs "$CREDENTIALS_DIRECTORY"
+    unset CREDENTIALS_DIRECTORY
+    exec /usr/bin/setpriv \
+	--nnp --bounding-set=-all --inh-caps=-all --ambient-caps=-all \
+        "$@"
+fi
+
 github_token_=$github_token
 runner_token_=$runner_token
 owner_repository_=$owner_repository
@@ -12,7 +24,6 @@ if [ -n "$CREDENTIALS_DIRECTORY" ]; then
    [ -f "$CREDENTIALS_DIRECTORY/runner_token" ] && runner_token_=$(cat "$CREDENTIALS_DIRECTORY/runner_token")
 fi
 
-unset CREDENTIALS_DIRECTORY
 unset github_token
 unset runner_token
 unset owner_repository
@@ -34,8 +45,6 @@ readonly runner_dir
 node="$runner_dir/externals/node24/bin/node"
 [ -x "$node" ] || node="$runner_dir/externals/node20/bin/node"
 readonly node
-
-set -e
 
 function get_runner_token () {
     if [[ ! -z "$github_token_" ]]; then
@@ -94,7 +103,7 @@ export ACTIONS_RUNNER_HOOK_JOB_STARTED="$JOB_STARTED"
 
 (cd "$runner_dir" ; ./config.sh \
     --url https://github.com/$owner_repository_ \
-    --token $runner_token_ \
+    --token "$runner_token_" \
     --name "$runner_name_" \
     --labels "$runner_labels_" \
     --no-default-labels \
@@ -112,4 +121,6 @@ function cleanup () {
 trap 'cleanup; exit 130' INT
 trap 'cleanup; exit 143' TERM
 
-$runner_dir/run.sh & wait $!
+/usr/bin/unshare --propagation unchanged --map-current-user --keep-caps --mount /bin/bash -p \
+    /usr/local/bin/entrypoint.sh --run "$runner_dir/run.sh" &
+wait $!
