@@ -182,32 +182,27 @@ Solely to match other tools like ``mkdocs serve``, ``webpack serve``,
 Search docs
 -----------
 
-Search Sphinx documentations. Works by fetching the ``searchindex.json`` and
-``objects.inv`` Uses the same search algorithm as Sphinx's JavaScript search.
+Search Sphinx documentation using each site's ``searchindex.js`` and
+``objects.inv``. By default, the command searches all documentation repositories,
+excluding the ADI Open Source landing page.
 
 For example:
 
 .. shell::
 
-   $ adoc search ad9084 profile
-    [1] [documentation] AD9084
-    https://analogdevicesinc.github.io/.../ad9084/index.html
-    :external+documentation:ref:`ad9084 iio-oscilloscope` ...
+   $ adoc search --repo system-level --limit 1 AD9084
+    [0] AD9084
+    https://analogdevicesinc.github.io/system-level/software/iio-oscilloscope/ad9084/
+    :external+system-level:ref:`ad9084 iio-oscilloscope` ...
       AD9084 Capture Window Main receivers are handled by the axi-ad9081-rx-hpc
       IIO device, The number of channels depend on the JESD mode (M) p...
-
-    [2] [scopy] AD9084
-    https://analogdevicesinc.github.io/scopy/plugins/ad9084/ad9084.html
-    :external+scopy:ref:`ad9084` :external+scopy:doc:`plugins/ad9084/ad9084`
-      AD9084 Overview The AD9084 instrument for Scopy enables integration
-      and control of the Apollo MxFE platform within the Scopy soft...
 
 More examples:
 
 .. shell::
 
-   $ adoc search --repo documentation -- user guide
-   $ adoc search --repo documentation,hdl,no-OS -- axi
+   $ adoc search --repo system-level -- user guide
+   $ adoc search --repo system-level,hdl,no-OS -- axi
    $ adoc search --url https://analogdevicesinc.github.io/hdl/2023_R2 -- ad4630
    $ adoc search --repo hdl --limit 10 -- axi
 
@@ -219,16 +214,32 @@ For a search, you can chain the ``adoc search --fetch`` command, for example:
 .. shell::
 
    $ adoc search --fetch 1
-     Fetching source for: [2] EVAL-AD4060/AD4062-ARDZ
-     Repository: documentation
-     Document: solutions/reference-designs/ad4062-ardz/index
+     Format: Markdown
+     Document: system-level/solutions/reference-designs/ad4062-ardz/index
 
-     Source URL: https://.../reference-designs/ad4062-ardz/index.rst
+     --------------------------------------------------------------------
+     ![](https://media.githubusercontent.com/media/.../eval-angle.png)
 
-     .. collection:: EVAL-AD4060/AD4062-ARDZ
-        :subtitle: Evaluating the AD4060/AD4062 Compact, Low Power, 12-Bit/16-Bit, 2 MSPS Easy Drive SAR ADCs
-        :image: eval-angle.png
-        :label: eval user-guide
+     # EVAL-AD4060/AD4062-ARD
+
+     Compact, Low Power, 12-Bit/16-Bit, 2 MSPS Easy Drive SAR ADCs.
+
+     ![](https://media.githubusercontent.com/.../ad4062-ardz/eval-angle.png)
+
+By default it outputs in markdown, use ``--format src`` for the original source, or
+``html`` for html, for example:
+
+.. shell::
+
+   $ adoc search --fetch 1 --format src
+     Format: Source (reST)
+     Document: system-level/solutions/reference-designs/ad4062-ardz/index
+
+   --------------------------------------------------------------------
+   .. collection:: EVAL-AD4060/AD4062-ARDZ
+      :subtitle: Evaluating the AD4060/AD4062 Compact, Low Power, ...
+      :image: eval-angle.png
+      :label: eval user-guide
 
 Search dokuwiki
 +++++++++++++++

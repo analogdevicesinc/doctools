@@ -130,13 +130,13 @@ def get_arguments_search():
     parser.add_argument('--url',
                         help='Explicit url to documentation (searchindex.js)')
     parser.add_argument('--repo',
-                        help='Repository name(s), comma-separated (e.g., "documentation,hdl,no-OS"), "all" searches all repositories')
+                        help='Comma-separated repository names (e.g., "system-level,hdl,no-OS"). Default: all')
     parser.add_argument('--limit', type=int, default=None,
                         help='Maximum number of results to show')
     parser.add_argument('-v', '--verbose', action='store_true',
                         help='Show result scores')
     parser.add_argument('-f', '--fetch', default=None,
-                        help='Fetch file by index from previous search results, or provide a full url')
+                        help='Fetch by zero-based index from the previous search, or by full URL.')
     parser.add_argument('--format', choices=['html', 'src', 'md'], default='md',
                         help='Format for fetched content: html (page html), src (source .rst/.md file), md (converted to markdown, default)')
 
