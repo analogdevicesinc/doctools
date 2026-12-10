@@ -9,7 +9,6 @@ RUN tlmgr install \
           needspace \
           capt-of \
           fncychap \
-          needspace \
           tabulary \
           titlesec \
           pict2e \
@@ -20,7 +19,11 @@ RUN tlmgr install \
           varwidth \
           fvextra \
           wrapstuff \
-          zref
+          zref \
+          tcolorbox \
+          tikzfill \
+          pdfcol \
+          fontawesome5
 
 RUN curl -sL -H "Authorization:${GITHUB_TOKEN:+Bearer $GITHUB_TOKEN}" \
    https://raw.githubusercontent.com/analogdevicesinc/doctools/refs/heads/main/ci/fetch-fonts.sh | \
