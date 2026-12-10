@@ -1011,7 +1011,7 @@ $chat-resize: left .2s ease, width .2s ease, padding .2s ease;
     top: calc(var(--chat-body-top) + 1rem);
     bottom: calc(var(--chat-bottom) + 1rem);
     left: calc(var(--llm-sidebar-left) - var(--chat-sidebar-gap) - var(--chat-sidebar-width));
-    z-index: 1;
+    z-index: 2;
     display: flex;
     flex-direction: column;
     width: var(--chat-sidebar-width);
