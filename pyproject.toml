@@ -30,6 +30,7 @@ dependencies = [
     "lxml",
     "pygments >= 2.7",
     "PyYAML",
+    "tomli; python_version < '3.11'",
 ]
 requires-python = ">=3.9"
 dynamic = ["version"]
