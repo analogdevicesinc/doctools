@@ -1,0 +1,140 @@
+{
+  "text": [
+    "> **Note**\n>\n> We are in the process of moving the reference design documentation from\n> wiki.analog.com to ADI Documentation repository.\n> We apologize for any inconvenience that may occur due to this migration.\n\n\nAnalog Devices has developed hundreds of reference designs to help solve our\ncustomer",
+    "> **Attention**\n>\n> Work-in-progress, not all content available at the\n> wiki\n> has been imported yet.\n\n\nSoftware, documentation and reference designs for Analog Devices\nproducts.\n\nThe System Level documentation provides developers using Analog Devices\nproducts with software and documentation, inclu",
+    "Reference Designs\n\nReference designs combining mixed signal hardware, software and\nalgorithms.\n\nProducts\n\nEvaluation boards, embedded processors and lab tools for hardware\ndevelopment.\n\nADC Platforms\n\nIntegrated evaluation and demonstration platforms for data converter\nsystems.\n\nApplication Software",
+    "Kuiper\n\nDebian-based Linux distribution with tools and drivers for evaluation\nhardware.\n\nKernel and devicetrees\n\nBuild guides for the Linux kernel and devicetrees across supported\nplatforms.\n\nLinux drivers\n\nLinux kernel drivers for connecting devices and accessing their\nfunctionality.\n\nSoftware\n\nLib",
+    "Tutorials & Workshops\n\nHands-on tutorials and workshops covering mixed signal basics and\nsystem design.\n\nUniversity Program\n\nLearning tools and practical courses for the next generation of design\nengineers.\n",
+    "Alif Ensemble E8 DevKit, and its rework for automated test setups.\n",
+    "The Ensemble E8 DevKit (DK-E8)\nfrom Alif Semiconductor is a single board development kit for the Ensemble E4,\nE6 and E8 series.\n\nFeatures:\n\n- Ensemble E8 fusion processor (AE822FA0E5597LS0): two Cortex-A32 cores, two\n  Cortex-M55 cores (High-Performance and High-Efficiency), two Ethos-U55 and\n  one ",
+    "1. The DK-E8, and a USB-C cable\n2. Host PC (Windows or Linux)\n",
+    "1. The Alif Security Toolkit (SETOOLS), from the\n  Alif software and tools\n  page, to program the MRAM\n2. UART terminal application (PuTTY/TeraTerm/Minicom)\n",
+    "1. Connect the PRG USB connector to the host PC. It powers the board, and its\n  serial port is the virtual COM port of the J-Link OB.\n2. Set **SW4** to **SE** and program the MRAM with SETOOLS, see\n  Programming the MRAM.\n3. Set **SW4** to the UART of the console of your application, see\n  UART sele",
+    "The complete user guide of the DK-E8 is the\nEnsemble E8 DevKit user guide. This\nsection only describes what is needed to set up the board.\n",
+    "The J-Link OB has one virtual COM port. Switch **SW4** selects the UART it is\nconnected to. Which UART an application uses for its console depends on the\nsoftware.\n|SW4|UART|Pins|\n|SE (top)|Secure Enclave UART||\n|U2 (center)|UART2|P1_0 (RX), P1_1 (TX)|\n|U4 (bottom)|UART4|P12_1, P12_2|\n",
+    "The Ensemble E8 boots from its on-chip MRAM. After reset, the Secure Enclave\nreads the application table of contents (ATOC) in the MRAM. The ATOC lists the\nimages, where they are in the MRAM and the cores they start on, and a device\nconfiguration that the Secure Enclave applies before it starts the ",
+    "The J-Link OB is soldered on the board, so its serial number identifies the\nboard. On Linux, the J-Link OB enumerates as `1366:1024`, and its virtual\nCOM port appears as\n`/dev/serial/by-id/usb-SEGGER_J-Link_<serial>-if00`.\n",
+    "The board is powered through a diode-OR: **D1** brings in VBUS from **J2**\n(MCU USB) and **D2** brings in VBUS from **J3** (PRG USB). Both feed\n`VIN_RAW`, the input of the regulator that makes `V_3V3` and `V_1V8_R`.\n\nSo while a USB cable is connected to J3, for the J-Link OB, turning off the\npower o",
+    "The J-Link OB connects only one UART at a time. To use the consoles separately,\nconnect to the UART pins on the headers, for example UART2 on pins 12 (P1_0,\nRX) and 14 (P1_1, TX) of **J8**.\n\n> **Warning**\n>\n> The I/O of the Ensemble E8 is 1.8 V. Use a USB to UART adapter with 1.8 V\n> I/O.\n",
+    "- Ensemble E8 DevKit user guide\n- Ensemble E8 DevKit schematic\n",
+    "> **Warning**\n>\n> All the products described on this page include ESD (electrostatic discharge) sensitive devices. Electrostatic charges as high as 4000V readily accumulate on the human body or test equipment and can discharge without detection.\n> Although the boards feature ESD protection circuitry",
+    "Please go to Help and Support page.\n"
+  ],
+  "url": [
+    "solutions/reference-designs",
+    "",
+    "#apps-solutions",
+    "#firmware-software",
+    "#learning",
+    "solutions/reference-designs/alif-dk-e8",
+    "solutions/reference-designs/alif-dk-e8#overview",
+    "solutions/reference-designs/alif-dk-e8#hardware-prerequisites",
+    "solutions/reference-designs/alif-dk-e8#software-prerequisites",
+    "solutions/reference-designs/alif-dk-e8#quick-start",
+    "solutions/reference-designs/alif-dk-e8#hardware",
+    "solutions/reference-designs/alif-dk-e8#uart-selection-sw4",
+    "solutions/reference-designs/alif-dk-e8#programming-the-mram",
+    "solutions/reference-designs/alif-dk-e8#board-identification",
+    "solutions/reference-designs/alif-dk-e8#remote-power-cycling-d2",
+    "solutions/reference-designs/alif-dk-e8#separate-consoles",
+    "solutions/reference-designs/alif-dk-e8#helpful-documents",
+    "solutions/reference-designs/alif-dk-e8#warning",
+    "solutions/reference-designs/alif-dk-e8#help-and-support"
+  ],
+  "hierarchy": [
+    [
+      "Reference Designs"
+    ],
+    [
+      "System Level Documentation"
+    ],
+    [
+      "System Level Documentation",
+      "Apps & Solutions"
+    ],
+    [
+      "System Level Documentation",
+      "Firmware & Software"
+    ],
+    [
+      "System Level Documentation",
+      "Learning"
+    ],
+    [
+      "Reference Designs",
+      "Alif Ensemble E8 DevKit (DK-E8)"
+    ],
+    [
+      "Reference Designs",
+      "Alif Ensemble E8 DevKit (DK-E8)",
+      "Overview"
+    ],
+    [
+      "Reference Designs",
+      "Alif Ensemble E8 DevKit (DK-E8)",
+      "Prerequisites",
+      "Hardware prerequisites"
+    ],
+    [
+      "Reference Designs",
+      "Alif Ensemble E8 DevKit (DK-E8)",
+      "Prerequisites",
+      "Software prerequisites"
+    ],
+    [
+      "Reference Designs",
+      "Alif Ensemble E8 DevKit (DK-E8)",
+      "Quick start"
+    ],
+    [
+      "Reference Designs",
+      "Alif Ensemble E8 DevKit (DK-E8)",
+      "Hardware"
+    ],
+    [
+      "Reference Designs",
+      "Alif Ensemble E8 DevKit (DK-E8)",
+      "Hardware",
+      "UART selection (SW4)"
+    ],
+    [
+      "Reference Designs",
+      "Alif Ensemble E8 DevKit (DK-E8)",
+      "Hardware",
+      "Programming the MRAM"
+    ],
+    [
+      "Reference Designs",
+      "Alif Ensemble E8 DevKit (DK-E8)",
+      "Hardware",
+      "Board identification"
+    ],
+    [
+      "Reference Designs",
+      "Alif Ensemble E8 DevKit (DK-E8)",
+      "Hardware",
+      "Remote power cycling (D2)"
+    ],
+    [
+      "Reference Designs",
+      "Alif Ensemble E8 DevKit (DK-E8)",
+      "Hardware",
+      "Separate consoles"
+    ],
+    [
+      "Reference Designs",
+      "Alif Ensemble E8 DevKit (DK-E8)",
+      "Helpful documents"
+    ],
+    [
+      "Reference Designs",
+      "Alif Ensemble E8 DevKit (DK-E8)",
+      "Warning"
+    ],
+    [
+      "Reference Designs",
+      "Alif Ensemble E8 DevKit (DK-E8)",
+      "Help and support"
+    ]
+  ]
+}
