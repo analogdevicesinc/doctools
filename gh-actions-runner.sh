@@ -10,6 +10,8 @@ node24_version=24.24.0
 node24_version_sha=dde10a3a9dc4b3a942ecd0aef322dd9ed3ad869eebe7988cfba8101efd6ea937
 k8s_version=0.9.0
 k8s_version_sha=78509114bdf3e6027b51e887c41ddccc7d581acf768c4ced1fbb21dc8c971b52
+caddy_version=2.11.9
+caddy_version_sha=5b8cb7faf8726a2028ad96a66e54e6e81e8f361bc6175e5d22bbd997cc5177fb
 
 curl -o actions-runner.tar.gz -L https://github.com/actions/runner/releases/download/v${runner_version}/actions-runner-linux-x64-${runner_version}.tar.gz && \
     sha256sum actions-runner.tar.gz && \
@@ -40,3 +42,8 @@ curl -o actions-runner-k8s.zip -L https://github.com/actions/runner-container-ho
     sha256sum actions-runner-k8s.zip && \
     echo "${k8s_version_sha} actions-runner-k8s.zip" | sha256sum -c
 unzip actions-runner-k8s.zip && rm actions-runner-k8s.zip
+
+curl -o caddy.tar.gz -L https://github.com/caddyserver/caddy/releases/download/v${caddy_version}/caddy_${caddy_version}_linux_amd64.tar.gz && \
+    sha256sum caddy.tar.gz && \
+    echo "${caddy_version_sha} caddy.tar.gz" | sha256sum -c
+tar -xzf caddy.tar.gz -C /usr/local/bin caddy && rm caddy.tar.gz
