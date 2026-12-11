@@ -2,14 +2,14 @@
 
 set -e
 
-runner_version=2.338.2
-runner_version_sha=baebf204307bac6193480852732f0aba2ae97b6c5597c244f4d5558390147c40
+runner_version=2.339.0
+runner_version_sha=f0838d46be1acab720e7d01fdb60ff7b3b5b6c763c3de9d045aadfcbbb4a1599
 node20_version=20.20.2
 node20_version_sha=19e56f0825510207dd904f087fe52faa0a4eb6b2aab5f0ea7a33830d04888b8b
-node24_version=24.23.0
-node24_version_sha=87245483164e626bcc267117435d5642609c53df37a26cc51d9545cc9956b49a
-k8s_version=0.8.1
-k8s_version_sha=2c3c4526f8a8d517373a2a0daa6122d7887bdc465c54945c6d716db87d9d9b4f
+node24_version=24.24.0
+node24_version_sha=dde10a3a9dc4b3a942ecd0aef322dd9ed3ad869eebe7988cfba8101efd6ea937
+k8s_version=0.9.0
+k8s_version_sha=78509114bdf3e6027b51e887c41ddccc7d581acf768c4ced1fbb21dc8c971b52
 
 curl -o actions-runner.tar.gz -L https://github.com/actions/runner/releases/download/v${runner_version}/actions-runner-linux-x64-${runner_version}.tar.gz && \
     sha256sum actions-runner.tar.gz && \
