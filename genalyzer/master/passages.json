@@ -1,0 +1,979 @@
+{
+  "text": [
+    "We provide an installer for Windows. You can download it from the releases page. There are installers built for each main branch commit. These are downloadable from the Actions of each commit.\n",
+    "For now we do not provide binaries for Linux or macOS. You can build the library from source. Here is the process for Ubuntu/macOS. If you are using another distribution, you will need to adapt the commands. Please send a PR if you have the commands for another distribution.\n",
+    "```bash\nsudo apt-get update\nsudo apt-get install build-essential cmake libfftw3-dev git\n```\n\n\n```bash\nbrew install cmake fftw\n```\n",
+    "```bash\ngit clone https://github.com/analogdevicesinc/genalyzer.git\ncd genalyzer\n```\n",
+    "```bash\nsudo apt-get install python3-dev python3-pip\nsudo pip3 install numpy\n```\n\n\n```bash\npip3 install numpy\n```\n",
+    "```bash\nsudo pip3 install -r requirements_doc.txt\n```\n",
+    "```bash\nmkdir build\ncd build\ncmake ..\nmake\nsudo make install\n```\n",
+    "|Option|Description|Default|\n|`BUILD_DOC`|Build the documentation|`OFF`|\n|`BUILD_TESTS_EXAMPLES`|Build the tests and examples|`OFF`|\n|`COVERAGE`|Enable coverage tracing when testing|`OFF`|\n",
+    "Functions to assist with using the pyadi-iio library for interfacing with ADI hardware.\n",
+    "**genalyzer.pai.fft(*interface*, *data*, *navg=1*, *window=Window.NO_WINDOW*, *axis_type=FreqAxisType.DC_CENTER*, *axis_fmt=FreqAxisFormat.FREQ*, *rx_device=None*)**\n:   Perform FFT based off pyadi-iio interface.\n:   This function performs an FFT on data acquired from a pyadi-iio device and\n:   gene",
+    "**genalyzer.fft_analysis(*test_key*, *a*, *nfft*, *axis_type=FreqAxisType.DC_LEFT*)**\n:   Returns all Fourier analysis results\n:   Args:`test_key` (`string`) : Key value to the Fourier Analysis object created (through gn_fa_create)\n:   `a` (`ndarray`) : FFT data of type \u2018complex128\u2019 or \u2018float64\u2019\n:  ",
+    "**genalyzer.downsample(*a*, *ratio*, *interleaved=False*)**\n:   Decimate a waveform by keeping every Nth sample.\n:   Keeps every ratio-th sample from the input. If interleaved is True, the\n:   input is treated as interleaved I/Q pairs and decimation preserves pair\n:   alignment.\n:   Args:`a` (`ndarr",
+    "**genalyzer.fft(*a*, **args*)**\n:   Compute FFT\n:   Args:`a` (`ndarray`) : Input array of type `complex128`, `float64`, `int16`, `int32`, or `int64`\n:   `args` (`list`)Additional arguments\n:   If `a` is of type `complex128` or `float64`, then compute the FFT of interleaved normalized samples with th",
+    "Genalyzer Logo\n\n\nGenalyzer Logo\n\n\nBuild Status\n\n\nWindows Build Status\n\n\nDoc\n\n\nEngineerZone\n\n\nAnalog Wiki\n\n\nGenalyzer is a C++ library that facilitates the computation of commonly used data-converter RF performance metrics in a standards-complaint manner. Genalyzer supports generation of waveforms fo",
+    "Contents:\n\n- Introduction\n- Installation\n  Windows\n  Linux/macOS\n\n  - Windows\n  - Linux/macOS\n- Spectral Analysis\n  Tone Generation\n  Compute FFT\n  Run Spectral Analysis\n\n  - Tone Generation\n  - Compute FFT\n  - Run Spectral Analysis\n- Windowing and Single Side Bins\n  Leakage\n  Spectral Analysis\n\n  -",
+    "- Index\n- Module Index\n- Search Page\n",
+    "- pygenalizer\n  Enumerations\n  `CodeFormat()`\n  `DnlSignal()`\n  `FaCompTag()`\n  `FaSsb()`\n  `FreqAxisFormat()`\n  `FreqAxisType()`\n  `InlLineFit()`\n  `RfftScale()`\n  `Window()`\n  Fourier Analysis\n  `fft_analysis()`\n  Fourier Analysis Configuration\n  `fa_analysis_band()`\n  `fa_clk()`\n  `fa_conv_offset",
+    "Three runnable patterns for the three target use cases. Each example here is exercised verbatim by `tests/test_mcp_workflows.py`.\n",
+    "Capture IQ samples from hardware (e.g. via pyadi-iio), save them as `.npy`, and run the one-shot analyzer.\n\n```python\nimport numpy as np\nfrom genalyzer.mcp.fourier import analyze_spectrum\n\n# iq_samples: complex128 ndarray captured at 250 MSPS\nnp.save(\"/tmp/adc_capture.npy\", iq_samples)\n\nresult = ana",
+    "Describe a converter, synthesize a clean tone, apply the quantizer, and verify the measured metrics against the spec.\n\n```python\nfrom genalyzer.mcp.fourier import analyze_spectrum\nfrom genalyzer.mcp.generators import generate_real_tone\nfrom genalyzer.mcp.quantize import quantize\n\ntone = generate_rea",
+    "Sweep a parameter (frequency, NFFT, bits, \u2026) from an MCP-driven script, gathering deterministic JSON without plot overhead.\n\n```python\nfrom genalyzer.mcp.fourier import analyze_spectrum\nfrom genalyzer.mcp.generators import generate_test_tone\n\nfreqs = [10e6, 30e6, 60e6, 90e6]\nsample_rate = 250e6\nresu",
+    "Table of Contents\n\n- Enumerations\n  `CodeFormat()`\n  `DnlSignal()`\n  `FaCompTag()`\n  `FaSsb()`\n  `FreqAxisFormat()`\n  `FreqAxisType()`\n  `InlLineFit()`\n  `RfftScale()`\n  `Window()`\n\n  - `CodeFormat()`\n  - `DnlSignal()`\n  - `FaCompTag()`\n  - `FaSsb()`\n  - `FreqAxisFormat()`\n  - `FreqAxisType()`\n  - `",
+    "This page is auto-generated from the docstrings of each submodule under `genalyzer.mcp`.\n",
+    "Waveform generator MCP tools.\n\n**genalyzer.mcp.generators.generate_gaussian_noise(*num_points: int*, *mean: float = 0.0*, *std: float = 0.1*, *seed: int | None = None*, *output_path: str | None = None*) \u2192 dict**\n:   Generate AWGN samples and save to .npy.\n:   Useful for NSD (noise spectral density) ",
+    "Quantize MCP tool \u2014 applies N-bit quantization to a waveform.\n\n**genalyzer.mcp.quantize.quantize(*npy_path: str*, *bits: int*, *fullscale: float = 1.0*, *noise: float = 0.0*, *output_path: str | None = None*) \u2192 dict**\n:   Quantize a time-domain waveform to N-bit codes, saving as .npy.\n:   Args:npy_p",
+    "Fourier-domain analysis MCP tools.\n\n**genalyzer.mcp.fourier.analyze_spectrum(*npy_path: str*, *sample_rate: float*, *nfft: int | None = None*, *num_tones: int = 1*, *max_harmonics: int = 6*, *window: str = 'no_window'*, *ssb: int = 12*, *wo: int = 0*, *plot: bool = False*) \u2192 dict**\n:   All-in-one sp",
+    "Histogram and code-density MCP tools.\n\n**genalyzer.mcp.histogram.analyze_histogram(*npy_path: str*, *nbits: int*, *code_format: str = 'twos_complement'*, *plot: bool = False*) \u2192 dict**\n:   Compute histogram analysis metrics from integer code samples.\n:   Returns the four native `gn.hist_analysis` su",
+    "DNL / INL MCP tools.\n\n**genalyzer.mcp.linearity.analyze_dnl(*npy_path: str*, *nbits: int*, *signal_type: str = 'tone'*, *code_format: str = 'twos_complement'*, *plot: bool = False*) \u2192 dict**\n:   All-in-one DNL analysis from a raw code-samples .npy file.\n:   Loads samples, builds a histogram, compute",
+    "Time-domain waveform MCP tools.\n\n**genalyzer.mcp.waveform.analyze_waveform(*npy_path: str*, *plot: bool = False*) \u2192 dict**\n:   All-in-one time-domain waveform analysis.\n:   Currently identical to compute_waveform_stats; plot=True renders a\n:   scope-style PNG of the first 10_000 samples next to the ",
+    "File IO layer for MCP tools. Handles .npy and .csv transparently.\n\n**genalyzer.mcp.io.load_array(*path: str*) \u2192 ndarray**\n:   Load a 1-D numpy array from a .npy or .csv file.\n:   Returns a real-valued array for single-column CSV and .npy real arrays,\n:   or a complex-valued array for two-column CSV ",
+    "To help with testing and reporting, Genalyzer provides a pytest plugin that allows you to create and attach plots directly to your test reports. This is particularly useful for visualizing signal analysis results during automated testing.\n",
+    "To use the pytest plugin, install the optional `pytest` dependency:\n\n```bash\npip install genalyzer[pytest]\n```\n",
+    "To use the pytest plugin, you need to include the `gn_plot_manager` in your test functions. This fixture provides methods to create and attach plots to your test reports.\n\nHere is an example of how to use the `gn_plot_manager` in a test function:\n\n```python\nimport numpy as np\n\ndef test_signal_analys",
+    "The `gn_plot_manager` fixture provides the following methods:\n\nSpecial plot implementations for pytest-genalyzer.\n\n**genalyzer.pytest.plots.add_plot(*self*, *fig*, *name=None*)**\n:   Add a plotly figure to the current test report.\n:   Args:`fig` (`plotly.graph_objects.Figure`): The plotly figure to ",
+    "Genalyzer provides a Model Context Protocol (MCP) server that exposes spectral and code-density analysis tools to AI assistants and other MCP clients. Tools cover all five genalyzer analysis domains \u2014 Fourier, histogram, DNL, INL, and time-domain waveform \u2014 plus generators and a quantizer for end-to",
+    "```bash\npip install genalyzer[mcp]\n```\n\n\nThe MCP server also requires the native `libgenalyzer` library. See Installation for build instructions.\n",
+    "```bash\ngenalyzer-mcp\n```\n\n\nOr as a module:\n\n```bash\npython -m genalyzer.mcp.server\n```\n",
+    "```json\n{\n  \"mcpServers\": {\n    \"genalyzer\": {\n      \"command\": \"genalyzer-mcp\"\n    }\n  }\n}\n```\n",
+    "All tools read `.npy` or `.csv` inputs (auto-detected by extension). Every `analyze_*` tool accepts a `plot: bool = False` flag; set to `True` to render an annotated PNG next to the input.\n|Tool|Layer|Purpose|\n|`generate_test_tone`|Generator|Complex sinusoid|\n|`generate_real_tone`|Generator|Real sin",
+    "- Workflows\n- API Reference\n",
+    "Genalyzer ships managed **.NET (C#) bindings** that wrap the native C ABI with a\nthin, zero-dependency P/Invoke layer. The library multi-targets `net9.0`,\n`net6.0`, and `net4.7`, and mirrors the same analysis domains exposed by the C\nand Python bindings.\n\nThe binding sources live in\n`bindings/csharp",
+    "The managed assembly requires the native `libgenalyzer` shared library at\nruntime. Build it from the repository root (see Installation):\n\n```bash\ncmake -S . -B build -DBUILD_SHARED_LIBS=ON -DCMAKE_BUILD_TYPE=Release\ncmake --build build --target genalyzer\n```\n\n\nThen build the binding either with the ",
+    "On `net6.0`+ the binding installs a `DllImportResolver` that finds\n`libgenalyzer` by probing, in order:\n\n1. the **`GENALYZER_LIB_PATH`** environment variable (a library file or a\n  directory containing it),\n2. the application base directory (next to `Genalyzer.dll`),\n3. the OS loader path (`PATH` / ",
+    "```csharp\nusing System;\nusing Genalyzer;\n\nApiUtilities.Initialize();\n\n// Time-domain generation and analysis.\ndouble[] wave = Waveforms.Sin(8192, fs: 8192.0, ampl: 1.0, freq: 64.0);\nvar stats = Waveforms.WfAnalysis(wave);\nConsole.WriteLine($\"max={stats[\"max\"]:F3}  rms={stats[\"rms\"]:F3}\");\n\n// Simpli",
+    "|Type|Purpose|\n|`Waveforms`|Generate (`Sin`, `Cos`, `Ramp`, `Gaussian`) and analyze time-domain waveforms|\n|`FourierTransforms`|`Fft` / `Rfft` of real and complex data|\n|`FourierAnalysis`|Object-based spectral analysis: configure, analyze, query results|\n|`GenalyzerConfig`|Simplified-beta one-object",
+    "The xUnit suite (`bindings/csharp/tests`, targeting `net6.0` and `net9.0`) runs via:\n\n```bash\ncd bindings/csharp\nexport GENALYZER_LIB_PATH=\"$PWD/../../build/bindings/c/src\"\ndotnet test tests/Genalyzer.Tests.csproj\n```\n\n\nIt is also registered with CTest (`ctest -R csharp_tests`) when configured with\n",
+    "**genalyzer.cos(*nsamples*, *fs*, *ampl*, *freq*, *phase=0.0*, *td=0.0*, *tj=0.0*)**\n:   Generate a cosine waveform sampled at rate fs.\n:   The waveform is: ampl * cos(2*pi*freq*(t + td) + phase), where\n:   t = [0, 1/fs, 2/fs, \u2026]. Time delay td shifts the waveform in time.\n:   If tj > 0, random Gaus",
+    "**genalyzer.fa_analysis_band(*test_key*, *center*, *width*)**\n:   Set the analysis band, limiting metric computations to a specific frequency range.\n:   Only spectral content within [center - width/2, center + width/2] is included\n:   in SNR, SINAD, and other metrics.\n:   Args:`test_key` (`str`) : T",
+    "Genalyzer is a C++ library that facilitates the computation of commonly used data-converter RF performance metrics in a standards-complaint manner. Genalyzer supports generation of waveforms for characterizing data-converters as well as the computation of performance metrics given the time- or frequ",
+    "In this tutorial, we will use Genalyzer to conduct spectral analysis of a waveform. The waveform we analyze will be a `300 KHz` complex sinusoidal tone sampled at `3 MSPS`. The only impairment in this waveform will be quantization noise. At the end of this tutorial, the reader will have gained an un",
+    "Genalyzer supports sine, cosine, ramp, and Gaussian random waveforms. It also contains a waveform analysis utility to summarize a waveform, generated or otherwise. For example, in the spectral-analysis example Python script, to generate a cosine-waveform, we called `cos()` as follows:\n\n```python\n# s",
+    "Next, we compute FFT of the sinusoidal tone since spectral analysis of a waveform is in essence an analysis of its FFT.\n\nGenalyzer\u2019s `fft()` supports several usecases depending on whether the samples are represented in floating- or fixed-point, and on whether the samples are represented as complex-v",
+    "Conducting spectral analysis using Genalyzer involves two steps: configuration and analysis.\n",
+    "We configure Genalyzer for spectral analysis by creating a *test* followed by associating *components* to this *test*.\n",
+    "In the spectral-analysis example Python script, to create a *test*, we called `fa_create()` as follows:\n\n```python\n# Fourier analysis configuration\ntest_label = \"fa\"\ngn.fa_create(test_label)\n```\n\n\nThe `test_label` `string` is key to all further configuration, and for computing and retrieving the met",
+    "The next step is to identify a tone, give it a label, tag it with a component tag, and add it to the *test* being run. In this working example, we will consider only the signal tone for illustration purposes. We pick the label, `A` for the signal component and associate it with the test labeled `fa`",
+    "In the spectral-analyis example Python script, FFT analysis is run by the following line:\n\n```python\n# Fourier analysis execution\nresults = gn.fft_analysis(test_label, fft_cplx, nfft, axis_type)\n```\n\n\nSee more details on `fft_analysis()` here.\n\n> **Note**\n>\n> The enumerations for frequency-axis type",
+    "The first table we look at is the `labels` table.\n\n> **annots[\u201clabels\u201d] from console output**\n>\n> +------------------+--------------------+-------------------+\n> |   frequency (Hz) |   magnitude (dBFs) | component label   |\n> +==================+====================+===================+\n> |       0 ",
+    "Next, we look at the `tone_boxes` table.\n\n> **annots[\u201ctone_boxes\u201d] from console output**\n>\n> +--------------------------+--------------+\n> |   box left boundary (Hz) |   width (Hz) |\n> +==========================+==============+\n> |                      -50 |          100 |\n> +----------------------",
+    "Finally, we take a brief look at the `results` dictionary. This dictionary can be thought of as a comprehensive summary gathered by Genalyzer for the snapshot of the sinusoidal tone we wished to analyze.\n\nThe results dictionary printed to the console output is shown below. Note that since a random q",
+    "API reference for the Genalyzer C++ implementation library (`genalyzer_impl` namespace).\nThese are the core C++ functions that the C and Python bindings wrap.\n\nContents\n\n- C++ API Reference\n  Enumerations\n  Array Operations\n  Code Density\n  Fourier Analysis\n  Fourier Transforms\n  Fourier Utilities\n ",
+    "**namespace genalyzer_impl**\n:   Public enumerations for the genalyzer library. \n:   Enums\n:   enum class AnalysisType : int\n:   Type of analysis performed. \n:   *Values:*\n:   enumerator DNL\n:   Differential nonlinearity analysis. \n:   enumerator Fourier\n:   Fourier (spectral) analysis. \n:   enumera",
+    "**namespace genalyzer_impl**\n:   Public enumerations for the genalyzer library. \n:   Functions\n:   void abs(const real_t *in_data, size_t in_size, real_t *out_data, size_t out_size)\n:   Compute the absolute value (magnitude) of each complex number. \n:   Input is an interleaved real/imaginary array o",
+    "**namespace genalyzer_impl**\n:   Public enumerations for the genalyzer library. \n:   Functions\n:   size_t code_density_size(int n, CodeFormat format)\n:   Return the number of histogram bins for a given ADC resolution and code format. \n:   Parameters:\n:   **n** \u2013 ADC resolution in bits. \n:   **format",
+    "**class fourier_analysis : public genalyzer_impl::object**\n:   Central class for Fourier-analysis-based RF performance metrics. \n:   Computes SNR, SINAD, SFDR, THD, and other spectral metrics for data-converter outputs. Users configure the analysis by defining signal components, setting sample/data ",
+    "**namespace genalyzer_impl**\n:   Public enumerations for the genalyzer library. \n:   Functions\n:   void fft(const real_t *i_data, size_t i_size, const real_t *q_data, size_t q_size, real_t *out_data, size_t out_size, size_t navg, size_t nfft, Window window)\n:   Compute the complex FFT of normalized ",
+    "**namespace genalyzer_impl**\n:   Public enumerations for the genalyzer library. \n:   Functions\n:   real_t alias(real_t fs, real_t freq, FreqAxisType axis_type)\n:   Compute the aliased frequency for a given sample rate. \n:   Maps the input frequency into the appropriate Nyquist zone based on the axis",
+    "**namespace genalyzer_impl**\n:   Public enumerations for the genalyzer library. \n:   namespace manager\n:   Public API for the global object manager. \n:   The manager stores named objects (e.g., fourier_analysis configurations) that can be retrieved, compared, serialized, and removed by key. \n:   Fun",
+    "**namespace genalyzer_impl**\n:   Public enumerations for the genalyzer library. \n:   Functions\n:   template<typename T>\n:   void downsample(const T *in_data, size_t in_size, T *out_data, size_t out_size, int ratio, bool interleaved)\n:   Decimate a waveform by keeping every Nth sample. \n:   If `inter",
+    "**namespace genalyzer_impl**\n:   Public enumerations for the genalyzer library. \n:   Functions\n:   void cos(real_t *data, size_t size, real_t fs, real_t ampl, real_t freq, real_t phase, real_t td, real_t tj)\n:   Generate a cosine waveform. \n:   Computes data[i] = ampl * cos(2*pi*freq*(i/fs + td) + p",
+    "Genalyzer uses automated linting and formatting tools to maintain consistent code quality across both C++ and Python codebases. These checks run automatically in CI on every push and pull request.\n",
+    "All C and C++ source files are formatted with clang-format using the project\u2019s `.clang-format` configuration. The configuration is based on the LLVM style with project-specific customizations including tab-based indentation and C++20 language standard.\n",
+    "```bash\n# Check formatting (dry run)\nfind include/ src/ bindings/c/ -name '*.hpp' -o -name '*.h' -o -name '*.cpp' -o -name '*.c' | xargs clang-format --dry-run --Werror\n\n# Apply formatting\nfind include/ src/ bindings/c/ -name '*.hpp' -o -name '*.h' -o -name '*.cpp' -o -name '*.c' | xargs clang-forma",
+    "clang-format also runs as a pre-commit hook. Install the hooks with:\n\n```bash\npip install pre-commit\npre-commit install\n```\n\n\nAfter installation, clang-format runs automatically on staged C/C++ files before each commit.\n",
+    "Ruff is used for Python linting and formatting. It replaces several traditional tools (flake8, isort, pyupgrade) with a single fast linter. Configuration is in `bindings/python/pyproject.toml` under `[tool.ruff]`.\n",
+    "|Rule set|Description|\n|`E`, `W`|pycodestyle errors and warnings|\n|`F`|pyflakes (unused imports, undefined names)|\n|`I`|isort (import sorting)|\n|`UP`|pyupgrade (Python version upgrades)|\n|`B`|flake8-bugbear (common bug patterns)|\n|`SIM`|flake8-simplify (code simplification)|\n|`RUF`|Ruff-specific rul",
+    "```bash\ncd bindings/python\n\n# Check for lint errors\nruff check genalyzer/\n\n# Auto-fix safe issues\nruff check --fix genalyzer/\n\n# Check formatting\nruff format --check genalyzer/\n\n# Apply formatting\nruff format genalyzer/\n```\n",
+    "ty is used for Python type checking. It is an extremely fast type checker from the same team that builds Ruff. Configuration is in `bindings/python/pyproject.toml` under `[tool.ty]`.\n\nThe type checker is configured to ignore unresolved imports (third-party dependencies may not be installed in all en",
+    "```bash\ncd bindings/python\n\n# Run type checks\nty check genalyzer/\n```\n",
+    "All three tools run automatically in CI through the GitHub Actions workflow defined in `.github/workflows/lint.yml`. The workflow runs on every push and pull request with three parallel jobs:\n\n1. **clang-format** - Verifies C/C++ formatting\n2. **ruff** - Checks Python linting and formatting\n3. **ty*",
+    "To enable additional Ruff rules, add the rule code to the `select` list in `bindings/python/pyproject.toml`. See the Ruff rule reference for available rules.\n\nTo adjust ty strictness, modify the `[tool.ty.rules]` section. See the ty rule reference for available rules.\n",
+    "This page contains the (beta) simplified API reference for the Genalyzer library.\n",
+    "- Set Functions\n- Get Functions\n- Config Functions\n- Generate Functions\n- Operation Functions\n",
+    "**int gn_config_set_ttype(tone_type ttype, gn_config *c)**\n:   set configuration struct member: tone_type \n:   Parameters:\n:   **ttype** \u2013 ENUM value to indicate input tone type. Options: REAL_COSINE, REAL_SINE, COMPLEX_EXP \n:   **c** \u2013 genalyzer Configuration struct \n:   Returns:\n:   0 on success, ",
+    "**int gn_config_get_npts(size_t *npts, gn_config *c)**\n:   get configuration struct member: npts \n:   Parameters:\n:   **npts** \u2013 Number of sample points in the generated waveform \n:   **c** \u2013 genalyzer Configuration struct \n:   Returns:\n:   0 on success, non-zero otherwise\n\n\n\n**int gn_config_get_sam",
+    "**int gn_config_free(gn_config *c)**\n:   free memory for configuration struct \n:   Parameters:\n:   **c** \u2013 genalyzer Configuration struct \n:   Returns:\n:   0 on success, non-zero otherwise\n\n\n\n> **Warning**\n>\n> doxygenfunction: Cannot find function \u201cgn_config\u201d in doxygen xml output for project \u201cGenal",
+    "**int gn_gen_ramp(double **out, gn_config *c)**\n:   Generate ramp based on supplied configuration. \n:   Parameters:\n:   **out** \u2013 Output array of ramp generated \n:   **c** \u2013 Configuration structure of test and waveform to generate\n\n\n\n**int gn_gen_real_tone(double **out, gn_config *c)**\n:   Generate ",
+    "**int gn_quantize(int32_t **out, const double *in, gn_config *c)**\n:   Quantize waveform based on supplied configuration. \n:   Parameters:\n:   **out** \u2013 [out] Quantized output waveform \n:   **in** \u2013 [in] Input waveform to be quantized \n:   **c** \u2013 [c] Configuration structure containing test paramete",
+    "In this tutorial, we study a common scenario that arises when spectral analysis is compromised due to *leakage*. We will then look at two ways to address this problem: applying a non-rectangular window function before computing the FFT and appropriately configuring the number of *single side bins* w",
+    "In the leakage and spectral-analysis example Python script, we generate the complex-sinusoidal waveform as follows:\n\n```python\n# signal configuration\nnpts = 30000 # number of points in the signal\nfs = 4e6 # sample-rate of the data\nfreq = 375000 # tone frequency\nphase = 0.0 # tone phase\nampl_dbfs = -",
+    "Note that in the above plot, the FFT of the time-domain waveform was computed as is with the underlying assumption that the waveform is periodic. In practice, as discussed above, this assumption is generally invalid and the snapshot of a waveform contains incomplete periods rendering the signal aper",
+    "Even though leakage has been minimized, the tone is not as sharp as when the snapshot of the waveform were periodic. This can be observed by zooming into the region around the `375 KHz` tone. This is shown in the plot below.\n\n![](../_images/fft4.png)\n\n*Zoomed-in FFT plot of a `375 KHz` complex sinus",
+    "Next, we run FFT analysis in the leakage and spectral-analysis example Python script as follows:\n\n```python\n# Fourier analysis execution\nresults = gn.fft_analysis(test_label, fft_cplx, nfft, axis_type)\n```\n\n\nThe resulting magnitude spectrum plot for the working example considered so far, with DC, si",
+    "**genalyzer.CodeFormat(*value*, *names=None*, ***, *module=None*, *qualname=None*, *type=None*, *start=1*)**\n:   Specifies the binary encoding format of ADC output codes.\n:   Attributes:`OFFSET_BINARY` : Offset Binary (unsigned, zero at midscale)\n:   `TWOS_COMPLEMENT` : Two\u2019s Complement (signed, zer",
+    "Genalyzer provides a `genalyzer` command that mirrors every MCP tool as a grouped subcommand. It is the simpler surface for AI clients and scripted pipelines that prefer plain stdio + JSON over the MCP protocol.\n",
+    "```bash\npip install genalyzer[cli]\n```\n\n\nLike the MCP server, the CLI requires the native `libgenalyzer` library. See Installation for build instructions.\n",
+    "```bash\ngenalyzer --version\ngenalyzer --help\ngenalyzer tools        # prints the 16 underlying MCP tool names\n```\n\n\nEvery subcommand accepts `--compact` for single-line JSON output (default is pretty-printed) and emits the tool\u2019s return dict on stdout.\n",
+    "genalyzer: parallel surface to the MCP server for AI clients.\n\nEvery subcommand wraps a genalyzer.mcp tool, accepts the same parameters\nas kebab-case CLI flags, and emits the tool\u2019s return dict as JSON on\nstdout. Use \u2013compact for single-line JSON.\n\nUsage\n\n```shell\ngenalyzer [OPTIONS] COMMAND [ARGS].",
+    "Fourier-domain analysis.\n\nUsage\n\n```shell\ngenalyzer fourier [OPTIONS] COMMAND [ARGS]...\n```\n",
+    "All-in-one spectral analysis: load data, compute FFT, and return metrics.\n\nWhen `plot=True`, an annotated spectrum PNG is also written next to\nthe input file.\n\nUsage\n\n```shell\ngenalyzer fourier analyze [OPTIONS]\n```\n\n\nOptions\n\n**--npy-path <npy_path>**\n:   **Required**\n\n\n\n**--sample-rate <sample_rat",
+    "Compute frequency analysis metrics from a pre-computed FFT .npy file.\n\nUse this when you already have an FFT artifact and want metrics from it,\nfor example in a sweep pipeline that reuses one FFT across many metric\nextractions.\n\nUsage\n\n```shell\ngenalyzer fourier fa-metrics [OPTIONS]\n```\n\n\nOptions\n\n*",
+    "Compute FFT of time-domain data stored in a .npy or .csv file.\n\n**Args:**\n:   npy_path: Path to input .npy or .csv file containing time-domain samples.\n:   sample_rate: Sample rate in Hz.\n:   nfft: FFT size. Defaults to the length of the input data.\n:   output_path: Path to save the FFT result .npy ",
+    "Synthetic waveform generators.\n\nUsage\n\n```shell\ngenalyzer generators [OPTIONS] COMMAND [ARGS]...\n```\n",
+    "Generate AWGN samples and save to .npy.\n\nUseful for NSD (noise spectral density) characterization and\nhistogram Gaussian-fit tests.\n\nUsage\n\n```shell\ngenalyzer generators gaussian-noise [OPTIONS]\n```\n\n\nOptions\n\n**--num-points <num_points>**\n:   **Required**\n\n\n\n**--mean <mean>**\n\n\n\n**--std <std>**\n\n\n\n",
+    "Generate a linear ramp from start to stop and save to .npy.\n\nUseful for DNL and INL characterization. The ramp covers the closed\ninterval [start, stop].\n\nUsage\n\n```shell\ngenalyzer generators ramp [OPTIONS]\n```\n\n\nOptions\n\n**--num-points <num_points>**\n:   **Required**\n\n\n\n**--start <start>**\n\n\n\n**--st",
+    "Generate a real-valued sinusoidal test tone and save to .npy.\n\nUse this for real-only ADC characterization. For complex (IQ) ADCs,\nprefer generate_test_tone.\n\nUsage\n\n```shell\ngenalyzer generators real-tone [OPTIONS]\n```\n\n\nOptions\n\n**--num-points <num_points>**\n:   **Required**\n\n\n\n**--sample-rate <sa",
+    "Generate a synthetic complex sinusoidal test tone and save to a .npy file.\n\n**Args:**\n:   num_points: Number of samples to generate.\n:   sample_rate: Sample rate in Hz.\n:   tone_freq: Tone frequency in Hz.\n:   amplitude: Amplitude (0.0 to 1.0, default 0.9).\n:   output_path: Path to save the .npy fil",
+    "Code-density histogram tools.\n\nUsage\n\n```shell\ngenalyzer histogram [OPTIONS] COMMAND [ARGS]...\n```\n",
+    "Compute histogram analysis metrics from integer code samples.\n\nReturns the four native `gn.hist_analysis` summary fields:\n`sum` (total sample count), `first_nz_index` / `last_nz_index`\n(first/last non-empty bin), and `nz_range` (span of populated codes).\nWhen plot=True, also render a histogram PNG n",
+    "Compute the code histogram of integer samples.\n\n**Args:**\n:   npy_path: Path to .npy/.csv with integer code samples.\n:   nbits: Bit depth of the quantizer that produced the data.\n:   code_format: \u201ctwos_complement\u201d (default) or \u201coffset_binary\u201d.\n:   output_path: Path to save histogram .npy. Auto-gener",
+    "DNL / INL tools.\n\nUsage\n\n```shell\ngenalyzer linearity [OPTIONS] COMMAND [ARGS]...\n```\n",
+    "All-in-one DNL analysis from a raw code-samples .npy file.\n\nLoads samples, builds a histogram, computes DNL, returns summary metrics\n(dnl_max, dnl_min, dnl_abs_max). When plot=True, also renders a DNL PNG.\n\nUsage\n\n```shell\ngenalyzer linearity analyze-dnl [OPTIONS]\n```\n\n\nOptions\n\n**--npy-path <npy_pa",
+    "All-in-one INL analysis from a raw code-samples .npy file.\n\nUsage\n\n```shell\ngenalyzer linearity analyze-inl [OPTIONS]\n```\n\n\nOptions\n\n**--npy-path <npy_path>**\n:   **Required**\n\n\n\n**--nbits <nbits>**\n:   **Required**\n\n\n\n**--signal-type <signal_type>**\n\n\n\n**--code-format <code_format>**\n\n\n\n**--fit <fi",
+    "Compute DNL from a histogram .npy produced by compute_histogram.\n\n**Args:**\n:   hist_npy_path: Path to a .npy histogram.\n:   signal_type: \u201ctone\u201d (default) or \u201cramp\u201d.\n:   output_path: Path to save DNL .npy. Auto-generated if omitted.\n\n\n\nUsage\n\n```shell\ngenalyzer linearity compute-dnl [OPTIONS]\n```\n\n\n",
+    "Compute INL from a DNL .npy produced by compute_dnl.\n\n**Args:**\n:   dnl_npy_path: Path to a .npy DNL array.\n:   fit: \u201cbest_fit\u201d (default) or \u201cend_point\u201d (maps to END_FIT).\n:   output_path: Path to save INL .npy. Auto-generated if omitted.\n\n\n\nUsage\n\n```shell\ngenalyzer linearity compute-inl [OPTIONS]\n",
+    "Quantize a time-domain waveform to N-bit codes, saving as .npy.\n\n**Args:**\n:   npy_path: Path to input .npy or .csv time-domain samples.\n:   bits: Number of quantizer bits (e.g. 12, 14, 16).\n:   fullscale: Full-scale range of the quantizer (default 1.0).\n:   noise: Optional additive-noise standard d",
+    "Print the 16 MCP tool names (one per line).\n\nUsage\n\n```shell\ngenalyzer tools [OPTIONS]\n```\n",
+    "Time-domain waveform tools.\n\nUsage\n\n```shell\ngenalyzer waveform [OPTIONS] COMMAND [ARGS]...\n```\n",
+    "All-in-one time-domain waveform analysis.\n\nCurrently identical to compute_waveform_stats; plot=True renders a\nscope-style PNG of the first 10_000 samples next to the input file.\n\nUsage\n\n```shell\ngenalyzer waveform analyze [OPTIONS]\n```\n\n\nOptions\n\n**--npy-path <npy_path>**\n:   **Required**\n\n\n\n**--plo",
+    "Compute time-domain statistics (min/max/mid/range/avg/rms/rmsac) on a real waveform.\n\nComplex inputs are reduced to their real part before analysis.\n\nUsage\n\n```shell\ngenalyzer waveform stats [OPTIONS]\n```\n\n\nOptions\n\n**--npy-path <npy_path>**\n:   **Required**\n\n\n\n**--compact, --pretty**\n:   Emit singl",
+    "The three workflow patterns documented in MCP Workflows have direct CLI equivalents. Each example uses `jq` to chain output paths between steps.\n",
+    "```bash\nTONE=$(genalyzer generators real-tone \\\n    --num-points 8192 --sample-rate 250e6 --tone-freq 30e6 --amplitude 0.9 \\\n    --compact | jq -r .output_path)\n\nQ=$(genalyzer quantize --npy-path \"$TONE\" --bits 12 --fullscale 2.0 --compact \\\n    | jq -r .output_path)\n\ngenalyzer fourier analyze --npy",
+    "```bash\ngenalyzer fourier analyze \\\n    --npy-path /tmp/adc_capture.npy \\\n    --sample-rate 250e6 \\\n    --window blackman_harris \\\n    --ssb 12 \\\n    --plot\n```\n",
+    "```bash\nfor f in 10e6 30e6 60e6 90e6; do\n    TONE=$(genalyzer generators test-tone --num-points 8192 --sample-rate 250e6 \\\n           --tone-freq \"$f\" --amplitude 0.9 --compact | jq -r .output_path)\n    genalyzer fourier analyze --npy-path \"$TONE\" --sample-rate 250e6 \\\n        --window blackman_harr",
+    "|Situation|Exit|\n|Tool returns a result dict|`0`|\n|Tool returns `{\"error\": \"...\"}`|`0` (stdout JSON carries the error for the agent)|\n|Unhandled exception inside the tool|`1` (stdout JSON with an `error` key)|\n|Click detects bad arguments (missing flag, wrong type)|`2`|\n",
+    "API reference for the Genalyzer C library bindings.\n",
+    "Contents\n\n- C API Reference\n  Table of Contents\n  Enumerations\n  API Utilities\n  Array Operations\n  Code Density\n  Code Density Helpers\n  Fourier Analysis\n  Fourier Analysis Configuration\n  Fourier Analysis Results\n  Fourier Analysis Helpers\n  Fourier Transforms\n  Fourier Transform Helpers\n  Fourier",
+    "***group* Enumerations**\n:   Typedefs\n:   typedef enum GnAnalysisType GnAnalysisType\n:   GnAnalysisType enumerates analysis types. \n:   typedef enum GnCodeFormat GnCodeFormat\n:   GnCodeFormat enumerates binary code formats. \n:   typedef enum GnDnlSignal GnDnlSignal\n:   GnDnlSignal enumerates signal ",
+    "***group* API Utilities**\n:   Functions\n:   int gn_analysis_results_key_sizes(size_t *key_sizes, size_t key_sizes_size, GnAnalysisType type)\n:   Get the size of each key string in an analysis results array. \n:   The library string termination setting determines whether or not a null terminator is in",
+    "***group* Array Operations**\n:   Functions\n:   int gn_abs(double *out, size_t out_size, const double *in, size_t in_size)\n:   Compute the magnitude of each element in an interleaved complex array. \n:   Parameters:\n:   **out** \u2013 [out] Output array pointer \n:   **out_size** \u2013 [in] Output array size \n:",
+    "***group* Code Density**\n:   Functions\n:   int gn_code_axis(double *out, size_t size, int n, GnCodeFormat format)\n:   Generate a code axis array for a given ADC resolution and code format. \n:   Parameters:\n:   **out** \u2013 [out] Array pointer \n:   **size** \u2013 [in] Array size \n:   **n** \u2013 [in] Resolution",
+    "***group* Helpers**\n:   Functions\n:   int gn_code_density_size(size_t *size, int n, GnCodeFormat format)\n:   Get the histogram array size for a given resolution and code format. \n:   Parameters:\n:   **size** \u2013 [out] Output array size \n:   **n** \u2013 [in] Code width (i.e. ADC resolution) \n:   **format**",
+    "***group* Fourier Analysis**\n:   Functions\n:   int gn_fft_analysis(char **rkeys, size_t rkeys_size, double *rvalues, size_t rvalues_size, const char *cfg_id, const double *in, size_t in_size, size_t nfft, GnFreqAxisType axis_type)\n:   Run Fourier analysis and return all results. \n:   The results con",
+    "***group* Configuration**\n:   Functions\n:   int gn_fa_analysis_band(const char *obj_key, double center, double width)\n:   Set the analysis band center and width in Hz. \n:   Parameters:\n:   **obj_key** \u2013 [in] Object key \n:   **center** \u2013 [in] Analysis band center \n:   **width** \u2013 [in] Analysis band w",
+    "***group* Results**\n:   Functions\n:   int gn_fa_result(double *result, const char **rkeys, size_t rkeys_size, const double *rvalues, size_t rvalues_size, const char *rkey)\n:   Look up a single numeric result by key from analysis results. \n:   Parameters:\n:   **result** \u2013 [out] Result associated with",
+    "***group* Helpers**\n:   Functions\n:   int gn_fa_load_key_size(size_t *size, const char *filename, const char *obj_key)\n:   Get the size of the object key string returned by gn_fa_load. \n:   The library string termination setting determines whether or not a null terminator is included in the size. Se",
+    "***group* Fourier Transforms**\n:   Functions\n:   int gn_fft(double *out, size_t out_size, const double *i, size_t i_size, const double *q, size_t q_size, size_t navg, size_t nfft, GnWindow window)\n:   Compute the complex FFT of normalized (double) I/Q data. \n:   Parameters:\n:   **out** \u2013 [out] Inter",
+    "***group* Helpers**\n:   Functions\n:   int gn_fft_size(size_t *out_size, size_t i_size, size_t q_size, size_t navg, size_t nfft)\n:   Get the output array size for complex FFT functions. \n:   Parameters:\n:   **out_size** \u2013 [out] Output array size \n:   **i_size** \u2013 [in] In-phase input array size \n:   *",
+    "***group* Fourier Utilities**\n:   Functions\n:   int gn_alias(double *out, double fs, double freq, GnFreqAxisType axis_type)\n:   Compute the aliased frequency for a given sample rate and axis type. \n:   Parameters:\n:   **out** \u2013 [out] Output pointer \n:   **fs** \u2013 [in] Sample rate (S/s) \n:   **freq** ",
+    "***group* Helpers**\n:   Functions\n:   int gn_freq_axis_size(size_t *size, size_t nfft, GnFreqAxisType axis_type)\n:   Get the size of the frequency axis array. \n:   Parameters:\n:   **size** \u2013 [out] Output array size \n:   **nfft** \u2013 [in] FFT size \n:   **axis_type** \u2013 [in] Frequency axis type \n:   Retu",
+    "***group* Manager**\n:   Functions\n:   int gn_mgr_clear()\n:   Remove all objects from the global object manager. \n:   Returns:\n:   Always returns 0 \n:   int gn_mgr_compare(bool *result, const char *obj_key1, const char *obj_key2)\n:   Compare two managed objects for equality. \n:   Parameters:\n:   **re",
+    "***group* Helpers**\n:   Functions\n:   int gn_mgr_save_filename_size(size_t *size, const char *obj_key, const char *filename)\n:   Get the size of the filename string returned by gn_mgr_save. \n:   The library string termination setting determines whether or not a null terminator is included in the siz",
+    "***group* Signal Processing**\n:   Functions\n:   int gn_downsample(double *out, size_t out_size, const double *in, size_t in_size, int ratio, bool interleaved)\n:   Decimate a normalized (double) waveform by keeping every Nth sample. \n:   Parameters:\n:   **out** \u2013 [out] Output array pointer \n:   **out",
+    "***group* Helpers**\n:   Functions\n:   int gn_downsample_size(size_t *out_size, size_t in_size, int ratio, bool interleaved)\n:   Get the output array size for downsample functions. \n:   Parameters:\n:   **out_size** \u2013 [out] Output array size \n:   **in_size** \u2013 [in] Input array size \n:   **ratio** \u2013 [i",
+    "***group* Waveforms**\n:   Functions\n:   int gn_cos(double *out, size_t size, double fs, double ampl, double freq, double phase, double td, double tj)\n:   Generate a cosine waveform with optional aperture jitter. \n:   Parameters:\n:   **out** \u2013 [out] Array pointer \n:   **size** \u2013 [in] Array size \n:   ",
+    "***class*genalyzer.simplified_beta.simplified_beta.GNConfig**\n:   Bases: `object`\n:   Configuration structure to handle library state\n\n\n\n***class*genalyzer.simplified_beta.simplified_beta.WaveformGen(*npts: int*, *freq: int*, *code_fmt: int*, *res: int*, *v_ref_n: float*, *v_ref_p: float*, *v_min: f"
+  ],
+  "url": [
+    "setup#windows",
+    "setup#linux-macos",
+    "setup#core-dependencies",
+    "setup#get-the-source-code",
+    "setup#optional-python-dependencies",
+    "setup#optional-documentation-dependencies",
+    "setup#build",
+    "setup#cmake-options",
+    "python/pyadi",
+    "python/pyadi#helpers",
+    "python/fourier_analysis",
+    "python/signal_processing",
+    "python/fourier_transforms",
+    "",
+    "",
+    "",
+    "python/genalyzer#component-apis",
+    "mcp/workflows",
+    "mcp/workflows#analyze-hardware-captures",
+    "mcp/workflows#simulate-and-verify-converter-designs",
+    "mcp/workflows#automated-characterization-pipelines",
+    "python/pygenalyzer",
+    "mcp/reference",
+    "mcp/reference#module-genalyzer.mcp.generators",
+    "mcp/reference#module-genalyzer.mcp.quantize",
+    "mcp/reference#module-genalyzer.mcp.fourier",
+    "mcp/reference#module-genalyzer.mcp.histogram",
+    "mcp/reference#module-genalyzer.mcp.linearity",
+    "mcp/reference#module-genalyzer.mcp.waveform",
+    "mcp/reference#module-genalyzer.mcp.io",
+    "pytest",
+    "pytest#installation",
+    "pytest#usage",
+    "pytest#addition-methods",
+    "mcp",
+    "mcp#installation",
+    "mcp#running-the-server",
+    "mcp#claude-desktop-configuration",
+    "mcp#tool-inventory",
+    "mcp#see-also",
+    "csharp",
+    "csharp#installation",
+    "csharp#locating-the-native-library",
+    "csharp#example",
+    "csharp#public-api-surface",
+    "csharp#testing",
+    "python/waveforms",
+    "python/fourier_configuration",
+    "introduction",
+    "spectral_analysis",
+    "spectral_analysis#tone-generation",
+    "spectral_analysis#compute-fft",
+    "spectral_analysis#run-spectral-analysis",
+    "spectral_analysis#configure-genalyzer",
+    "spectral_analysis#create-a-test",
+    "spectral_analysis#add-a-component-to-a-test",
+    "spectral_analysis#id1",
+    "spectral_analysis#tone-labels",
+    "spectral_analysis#tone-boxes",
+    "spectral_analysis#spectral-analysis-results",
+    "reference_cpp",
+    "reference_cpp#enumerations",
+    "reference_cpp#array-operations",
+    "reference_cpp#code-density",
+    "reference_cpp#fourier-analysis",
+    "reference_cpp#fourier-transforms",
+    "reference_cpp#fourier-utilities",
+    "reference_cpp#object-manager",
+    "reference_cpp#signal-processing",
+    "reference_cpp#waveforms",
+    "linting",
+    "linting#c-formatting-clang-format",
+    "linting#running-locally",
+    "linting#pre-commit-hook",
+    "linting#python-linting-ruff",
+    "linting#enabled-rule-sets",
+    "linting#id1",
+    "linting#python-type-checking-ty",
+    "linting#id2",
+    "linting#ci-integration",
+    "linting#adding-new-rules",
+    "reference_simplified",
+    "reference_simplified#function-groups",
+    "reference_simplified#set-functions",
+    "reference_simplified#get-functions",
+    "reference_simplified#config-functions",
+    "reference_simplified#generate-functions",
+    "reference_simplified#operation-functions",
+    "spectral_analysis_ssb",
+    "spectral_analysis_ssb#leakage",
+    "spectral_analysis_ssb#windowing-to-reduce-leakage",
+    "spectral_analysis_ssb#configure-single-side-bins",
+    "spectral_analysis_ssb#run",
+    "python/enumerations",
+    "cli",
+    "cli#installation",
+    "cli#running-the-cli",
+    "cli#genalyzer",
+    "cli#genalyzer-fourier",
+    "cli#genalyzer-fourier-analyze",
+    "cli#genalyzer-fourier-fa-metrics",
+    "cli#genalyzer-fourier-fft",
+    "cli#genalyzer-generators",
+    "cli#genalyzer-generators-gaussian-noise",
+    "cli#genalyzer-generators-ramp",
+    "cli#genalyzer-generators-real-tone",
+    "cli#genalyzer-generators-test-tone",
+    "cli#genalyzer-histogram",
+    "cli#genalyzer-histogram-analyze",
+    "cli#genalyzer-histogram-compute",
+    "cli#genalyzer-linearity",
+    "cli#genalyzer-linearity-analyze-dnl",
+    "cli#genalyzer-linearity-analyze-inl",
+    "cli#genalyzer-linearity-compute-dnl",
+    "cli#genalyzer-linearity-compute-inl",
+    "cli#genalyzer-quantize",
+    "cli#genalyzer-tools",
+    "cli#genalyzer-waveform",
+    "cli#genalyzer-waveform-analyze",
+    "cli#genalyzer-waveform-stats",
+    "cli#examples",
+    "cli#simulate-and-verify-a-12-bit-converter",
+    "cli#analyze-a-hardware-capture",
+    "cli#sweep-in-a-pipeline",
+    "cli#exit-codes",
+    "reference",
+    "reference#table-of-contents",
+    "reference#enumerations",
+    "reference#api-utilities",
+    "reference#array-operations",
+    "reference#code-density",
+    "reference#code-density-helpers",
+    "reference#fourier-analysis",
+    "reference#fourier-analysis-configuration",
+    "reference#fourier-analysis-results",
+    "reference#fourier-analysis-helpers",
+    "reference#fourier-transforms",
+    "reference#fourier-transform-helpers",
+    "reference#fourier-utilities",
+    "reference#fourier-utility-helpers",
+    "reference#manager",
+    "reference#manager-helpers",
+    "reference#signal-processing",
+    "reference#signal-processing-helpers",
+    "reference#waveforms",
+    "python/pygenalyzer.simplified"
+  ],
+  "hierarchy": [
+    [
+      "Installation",
+      "Windows"
+    ],
+    [
+      "Installation",
+      "Linux/macOS"
+    ],
+    [
+      "Installation",
+      "Linux/macOS",
+      "Core Dependencies"
+    ],
+    [
+      "Installation",
+      "Linux/macOS",
+      "Get the source code"
+    ],
+    [
+      "Installation",
+      "Linux/macOS",
+      "(Optional) Python Dependencies"
+    ],
+    [
+      "Installation",
+      "Linux/macOS",
+      "(Optional) Documentation Dependencies"
+    ],
+    [
+      "Installation",
+      "Linux/macOS",
+      "Build"
+    ],
+    [
+      "Installation",
+      "Linux/macOS",
+      "Build",
+      "CMake Options"
+    ],
+    [
+      "Python Bindings",
+      "pyadi-iio Interface Helpers"
+    ],
+    [
+      "Python Bindings",
+      "pyadi-iio Interface Helpers",
+      "Helpers"
+    ],
+    [
+      "Python Bindings",
+      "pygenalizer",
+      "Fourier Analysis"
+    ],
+    [
+      "Python Bindings",
+      "pygenalizer",
+      "Signal Processing"
+    ],
+    [
+      "Python Bindings",
+      "pygenalizer",
+      "Fourier Transforms"
+    ],
+    [
+      "genalyzer: Data Converter Library"
+    ],
+    [
+      "Reference"
+    ],
+    [
+      "Indices and tables"
+    ],
+    [
+      "Python Bindings",
+      "Component APIs"
+    ],
+    [
+      "MCP Server (ADI DataX\u2122)",
+      "Workflows"
+    ],
+    [
+      "MCP Server (ADI DataX\u2122)",
+      "Workflows",
+      "Analyze hardware captures"
+    ],
+    [
+      "MCP Server (ADI DataX\u2122)",
+      "Workflows",
+      "Simulate-and-verify converter designs"
+    ],
+    [
+      "MCP Server (ADI DataX\u2122)",
+      "Workflows",
+      "Automated characterization pipelines"
+    ],
+    [
+      "Python Bindings",
+      "pygenalizer"
+    ],
+    [
+      "MCP Server (ADI DataX\u2122)",
+      "API Reference"
+    ],
+    [
+      "MCP Server (ADI DataX\u2122)",
+      "API Reference",
+      "Generators"
+    ],
+    [
+      "MCP Server (ADI DataX\u2122)",
+      "API Reference",
+      "Quantize"
+    ],
+    [
+      "MCP Server (ADI DataX\u2122)",
+      "API Reference",
+      "Fourier"
+    ],
+    [
+      "MCP Server (ADI DataX\u2122)",
+      "API Reference",
+      "Histogram"
+    ],
+    [
+      "MCP Server (ADI DataX\u2122)",
+      "API Reference",
+      "Linearity (DNL / INL)"
+    ],
+    [
+      "MCP Server (ADI DataX\u2122)",
+      "API Reference",
+      "Waveform"
+    ],
+    [
+      "MCP Server (ADI DataX\u2122)",
+      "API Reference",
+      "IO helpers"
+    ],
+    [
+      "Pytest Integration"
+    ],
+    [
+      "Pytest Integration",
+      "Installation"
+    ],
+    [
+      "Pytest Integration",
+      "Usage"
+    ],
+    [
+      "Pytest Integration",
+      "Usage",
+      "Addition methods"
+    ],
+    [
+      "MCP Server (ADI DataX\u2122)"
+    ],
+    [
+      "MCP Server (ADI DataX\u2122)",
+      "Installation"
+    ],
+    [
+      "MCP Server (ADI DataX\u2122)",
+      "Running the server"
+    ],
+    [
+      "MCP Server (ADI DataX\u2122)",
+      "Running the server",
+      "Claude Desktop configuration"
+    ],
+    [
+      "MCP Server (ADI DataX\u2122)",
+      "Tool inventory"
+    ],
+    [
+      "MCP Server (ADI DataX\u2122)",
+      "See also"
+    ],
+    [
+      "C# Bindings"
+    ],
+    [
+      "C# Bindings",
+      "Installation"
+    ],
+    [
+      "C# Bindings",
+      "Locating the native library"
+    ],
+    [
+      "C# Bindings",
+      "Example"
+    ],
+    [
+      "C# Bindings",
+      "Public API surface"
+    ],
+    [
+      "C# Bindings",
+      "Testing"
+    ],
+    [
+      "Python Bindings",
+      "pygenalizer",
+      "Waveforms"
+    ],
+    [
+      "Python Bindings",
+      "pygenalizer",
+      "Fourier Analysis Configuration"
+    ],
+    [
+      "Introduction"
+    ],
+    [
+      "Spectral Analysis"
+    ],
+    [
+      "Spectral Analysis",
+      "Tone Generation"
+    ],
+    [
+      "Spectral Analysis",
+      "Compute FFT"
+    ],
+    [
+      "Spectral Analysis",
+      "Run Spectral Analysis"
+    ],
+    [
+      "Spectral Analysis",
+      "Run Spectral Analysis",
+      "Configure Genalyzer"
+    ],
+    [
+      "Spectral Analysis",
+      "Run Spectral Analysis",
+      "Configure Genalyzer",
+      "Create a test"
+    ],
+    [
+      "Spectral Analysis",
+      "Run Spectral Analysis",
+      "Configure Genalyzer",
+      "Add a component to a test"
+    ],
+    [
+      "Spectral Analysis",
+      "Run Spectral Analysis",
+      "Run Spectral Analysis"
+    ],
+    [
+      "Spectral Analysis",
+      "Run Spectral Analysis",
+      "Run Spectral Analysis",
+      "Tone labels"
+    ],
+    [
+      "Spectral Analysis",
+      "Run Spectral Analysis",
+      "Run Spectral Analysis",
+      "Tone boxes"
+    ],
+    [
+      "Spectral Analysis",
+      "Run Spectral Analysis",
+      "Run Spectral Analysis",
+      "Spectral analysis results"
+    ],
+    [
+      "C++ API Reference"
+    ],
+    [
+      "C++ API Reference",
+      "Enumerations"
+    ],
+    [
+      "C++ API Reference",
+      "Array Operations"
+    ],
+    [
+      "C++ API Reference",
+      "Code Density"
+    ],
+    [
+      "C++ API Reference",
+      "Fourier Analysis"
+    ],
+    [
+      "C++ API Reference",
+      "Fourier Transforms"
+    ],
+    [
+      "C++ API Reference",
+      "Fourier Utilities"
+    ],
+    [
+      "C++ API Reference",
+      "Object Manager"
+    ],
+    [
+      "C++ API Reference",
+      "Signal Processing"
+    ],
+    [
+      "C++ API Reference",
+      "Waveforms"
+    ],
+    [
+      "Code Quality Tools"
+    ],
+    [
+      "Code Quality Tools",
+      "C++ Formatting: clang-format"
+    ],
+    [
+      "Code Quality Tools",
+      "C++ Formatting: clang-format",
+      "Running locally"
+    ],
+    [
+      "Code Quality Tools",
+      "C++ Formatting: clang-format",
+      "Pre-commit hook"
+    ],
+    [
+      "Code Quality Tools",
+      "Python Linting: Ruff"
+    ],
+    [
+      "Code Quality Tools",
+      "Python Linting: Ruff",
+      "Enabled rule sets"
+    ],
+    [
+      "Code Quality Tools",
+      "Python Linting: Ruff",
+      "Running locally"
+    ],
+    [
+      "Code Quality Tools",
+      "Python Type Checking: ty"
+    ],
+    [
+      "Code Quality Tools",
+      "Python Type Checking: ty",
+      "Running locally"
+    ],
+    [
+      "Code Quality Tools",
+      "CI Integration"
+    ],
+    [
+      "Code Quality Tools",
+      "Adding new rules"
+    ],
+    [
+      "(Beta) Simplified API Reference"
+    ],
+    [
+      "(Beta) Simplified API Reference",
+      "Function Groups"
+    ],
+    [
+      "(Beta) Simplified API Reference",
+      "Set Functions"
+    ],
+    [
+      "(Beta) Simplified API Reference",
+      "Get Functions"
+    ],
+    [
+      "(Beta) Simplified API Reference",
+      "Config Functions"
+    ],
+    [
+      "(Beta) Simplified API Reference",
+      "Generate Functions"
+    ],
+    [
+      "(Beta) Simplified API Reference",
+      "Operation Functions"
+    ],
+    [
+      "Windowing and Single Side Bins"
+    ],
+    [
+      "Windowing and Single Side Bins",
+      "Leakage"
+    ],
+    [
+      "Windowing and Single Side Bins",
+      "Leakage",
+      "Windowing To Reduce Leakage"
+    ],
+    [
+      "Windowing and Single Side Bins",
+      "Spectral Analysis",
+      "Configure Single Side Bins"
+    ],
+    [
+      "Windowing and Single Side Bins",
+      "Spectral Analysis",
+      "Run"
+    ],
+    [
+      "Python Bindings",
+      "pygenalizer",
+      "Enumerations"
+    ],
+    [
+      "CLI"
+    ],
+    [
+      "CLI",
+      "Installation"
+    ],
+    [
+      "CLI",
+      "Running the CLI"
+    ],
+    [
+      "CLI",
+      "Command reference",
+      "genalyzer"
+    ],
+    [
+      "CLI",
+      "Command reference",
+      "genalyzer",
+      "fourier"
+    ],
+    [
+      "CLI",
+      "Command reference",
+      "genalyzer",
+      "fourier",
+      "analyze"
+    ],
+    [
+      "CLI",
+      "Command reference",
+      "genalyzer",
+      "fourier",
+      "fa-metrics"
+    ],
+    [
+      "CLI",
+      "Command reference",
+      "genalyzer",
+      "fourier",
+      "fft"
+    ],
+    [
+      "CLI",
+      "Command reference",
+      "genalyzer",
+      "generators"
+    ],
+    [
+      "CLI",
+      "Command reference",
+      "genalyzer",
+      "generators",
+      "gaussian-noise"
+    ],
+    [
+      "CLI",
+      "Command reference",
+      "genalyzer",
+      "generators",
+      "ramp"
+    ],
+    [
+      "CLI",
+      "Command reference",
+      "genalyzer",
+      "generators",
+      "real-tone"
+    ],
+    [
+      "CLI",
+      "Command reference",
+      "genalyzer",
+      "generators",
+      "test-tone"
+    ],
+    [
+      "CLI",
+      "Command reference",
+      "genalyzer",
+      "histogram"
+    ],
+    [
+      "CLI",
+      "Command reference",
+      "genalyzer",
+      "histogram",
+      "analyze"
+    ],
+    [
+      "CLI",
+      "Command reference",
+      "genalyzer",
+      "histogram",
+      "compute"
+    ],
+    [
+      "CLI",
+      "Command reference",
+      "genalyzer",
+      "linearity"
+    ],
+    [
+      "CLI",
+      "Command reference",
+      "genalyzer",
+      "linearity",
+      "analyze-dnl"
+    ],
+    [
+      "CLI",
+      "Command reference",
+      "genalyzer",
+      "linearity",
+      "analyze-inl"
+    ],
+    [
+      "CLI",
+      "Command reference",
+      "genalyzer",
+      "linearity",
+      "compute-dnl"
+    ],
+    [
+      "CLI",
+      "Command reference",
+      "genalyzer",
+      "linearity",
+      "compute-inl"
+    ],
+    [
+      "CLI",
+      "Command reference",
+      "genalyzer",
+      "quantize"
+    ],
+    [
+      "CLI",
+      "Command reference",
+      "genalyzer",
+      "tools"
+    ],
+    [
+      "CLI",
+      "Command reference",
+      "genalyzer",
+      "waveform"
+    ],
+    [
+      "CLI",
+      "Command reference",
+      "genalyzer",
+      "waveform",
+      "analyze"
+    ],
+    [
+      "CLI",
+      "Command reference",
+      "genalyzer",
+      "waveform",
+      "stats"
+    ],
+    [
+      "CLI",
+      "Examples"
+    ],
+    [
+      "CLI",
+      "Examples",
+      "Simulate-and-verify a 12-bit converter"
+    ],
+    [
+      "CLI",
+      "Examples",
+      "Analyze a hardware capture"
+    ],
+    [
+      "CLI",
+      "Examples",
+      "Sweep in a pipeline"
+    ],
+    [
+      "CLI",
+      "Exit codes"
+    ],
+    [
+      "C API Reference"
+    ],
+    [
+      "C API Reference",
+      "Table of Contents"
+    ],
+    [
+      "C API Reference",
+      "Enumerations"
+    ],
+    [
+      "C API Reference",
+      "API Utilities"
+    ],
+    [
+      "C API Reference",
+      "Array Operations"
+    ],
+    [
+      "C API Reference",
+      "Code Density"
+    ],
+    [
+      "C API Reference",
+      "Code Density Helpers"
+    ],
+    [
+      "C API Reference",
+      "Fourier Analysis"
+    ],
+    [
+      "C API Reference",
+      "Fourier Analysis Configuration"
+    ],
+    [
+      "C API Reference",
+      "Fourier Analysis Results"
+    ],
+    [
+      "C API Reference",
+      "Fourier Analysis Helpers"
+    ],
+    [
+      "C API Reference",
+      "Fourier Transforms"
+    ],
+    [
+      "C API Reference",
+      "Fourier Transform Helpers"
+    ],
+    [
+      "C API Reference",
+      "Fourier Utilities"
+    ],
+    [
+      "C API Reference",
+      "Fourier Utility Helpers"
+    ],
+    [
+      "C API Reference",
+      "Manager"
+    ],
+    [
+      "C API Reference",
+      "Manager Helpers"
+    ],
+    [
+      "C API Reference",
+      "Signal Processing"
+    ],
+    [
+      "C API Reference",
+      "Signal Processing Helpers"
+    ],
+    [
+      "C API Reference",
+      "Waveforms"
+    ],
+    [
+      "Python Bindings",
+      "pygenalizer.simplified (Beta)"
+    ]
+  ]
+}
