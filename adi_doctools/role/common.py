@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from types import ModuleType
+from urllib.parse import urlsplit
 
 from docutils import nodes
 from docutils.nodes import Node, system_message
@@ -23,7 +24,6 @@ dft_url = {
     'git_gui': 'https://github.com/analogdevicesinc/{repo}/tree',
     'git_raw': 'https://raw.githubusercontent.com/analogdevicesinc/{repo}',
     'git_other': 'https://github.com/analogdevicesinc/{repo}/{other}',
-    'git_down': 'https://analogdevicesinc.github.io/DownGit/#/home?url=',
     'adi': 'https://www.analog.com',
     'xilinx': 'https://www.xilinx.com',
     'intel': 'https://www.intel.com',
@@ -75,21 +75,6 @@ def color(class_name):
             options = {}
         node = nodes.inline(text=text, classes=[class_name])
         return [node], []
-
-    return role
-
-
-def datasheet():
-    def role(name, rawtext, text, lineno, inliner, options=None, content=None):
-        # DEPRECATED
-        if content is None:
-            content = []
-        if options is None:
-            options = {}
-        logger.warning("The datasheet role has been deprecated, use the adi role "
-                       "instead.",
-                       location=(inliner.document.settings.env.docname, lineno))
-        return [], []
 
     return role
 
@@ -160,17 +145,15 @@ def get_default_brach(repo, repos):
         return 'main'
 
 class GitRoleDispatcher(CustomReSTDispatcher):
-    """Custom dispatcher for (down)git role.
+    """Custom dispatcher for git role.
 
-    This enables :git-***: and :downgit-***: roles on parsing reST document.
+    This enables :git-***: roles on parsing reST document.
     """
     def role(
         self, role_name: str, language_module: ModuleType, lineno: int, reporter: Reporter,
     ) -> tuple[RoleFunction, list[system_message]]:
         if len(role_name) > 4 and (role_name.startswith(('git-', 'git+'))):
-            return git_role(role_name, False), []
-        elif len(role_name) > 8 and (role_name.startswith(('downgit-', 'downgit+'))):
-            return git_role(role_name, True), []
+            return git_role(role_name), []
         else:
             return super().role(role_name, language_module, lineno, reporter)
 
@@ -181,32 +164,31 @@ class git_role(SphinxRole):
     Prefers knowns repositories, but will generate for other repositories
     with a info note
     """
-    def __init__(self, orig_name: str, down: bool) -> None:
+    def __init__(self, orig_name: str) -> None:
         self.orig_name = orig_name
-        self.down = down
 
     def run(self) -> tuple[list[Node], list[system_message]]:
         assert self.name == self.orig_name.lower()
-        assert self.name.startswith('downgit' if self.down else 'git')
+        assert self.name.startswith('git')
 
         app = self.inliner.document.settings.env.app
         repos = app.lut['repos']
         config = app.config
         text, path = get_outer_inner(self.text)
-        url, text = self.resolve(config, repos, self.orig_name, text, path, self.down)
+        url, text = self.resolve(config, repos, self.orig_name, text, path)
 
         node = nodes.reference(self.rawtext, text, refuri=url,
                                classes=['icon', 'git'], **self.options)
         return [node], []
 
     @staticmethod
-    def resolve(config, repos, name, text, target, down):
-        repo_ = name[8 if down else 4:]
+    def resolve(config, repos, name, text, target):
+        repo_ = name[4:]
         repo = repo_.lower()
 
         if repo not in git_repos:
             alt_name = repo_
-            repo = name[8 if down else 4:]
+            repo = name[4:]
         else:
             alt_name = git_repos[repo][1]
             repo = git_repos[repo][0]
@@ -241,9 +223,8 @@ class git_role(SphinxRole):
             if target == '/':
                 target = ''
 
-            down_ = get_url_config('git_down', config) if down else ''
             url = get_url_config('git_'+type_, config).format(repo=repo)
-            url = down_ + url + '/' + branch + '/' + target
+            url = url + '/' + branch + '/' + target
         else:
             if text is None:
                     text = "ADI " + alt_name + " repository"
@@ -334,7 +315,22 @@ def install_dispatcher(app, docname: str, source: list[str]) -> None:
     dispatcher.enable()
 
 
+def link_hosts(config):
+    hosts = {}
+    for key in dft_url:
+        host = urlsplit(get_url_config(key, config)).hostname or ''
+        hosts[host.removeprefix('www.')] = 'git' if key.startswith('git_') else key
+    return sorted(hosts.items(), key=lambda item: -len(item[0]))
+
+
+def link_class(hosts, url):
+    host = urlsplit(url).hostname or ''
+    return next((cls for suffix, cls in hosts
+                 if host == suffix or host.endswith('.' + suffix)), 'link')
+
+
 def links_target_blank(app, doctree, fromdocname):
+    hosts = link_hosts(app.config)
     for node in doctree.traverse(nodes.reference):
         if ('refuri' in node and
             node['refuri'].startswith(('http://', 'https://'))):
@@ -342,14 +338,13 @@ def links_target_blank(app, doctree, fromdocname):
             if isinstance(node, download_reference):
                 node['classes'].append('icon')
             elif 'icon' not in node['classes']:
-                node['classes'].extend(('icon', 'link'))
+                node['classes'].extend(('icon', link_class(hosts, node['refuri'])))
 
 
 def common_setup(app):
     app.add_role("red",                 color('red'))
     app.add_role("green",               color('green'))
     app.add_role("badge",               color('badge'))
-    app.add_role("datasheet",           datasheet())
     app.add_role("ez",                  ez())
     app.add_role("adi",                 adi())
     app.add_role("dokuwiki",            dokuwiki())

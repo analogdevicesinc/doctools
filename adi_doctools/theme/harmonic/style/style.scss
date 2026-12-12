@@ -26,7 +26,7 @@ body {
     @include mixin_admonition.default-admonition(#651fff, "abstract");
     @include mixin_admonition.default-topic(#14B8A6, "pencil");
     @include mixin_links.links;
-    @include mixin_links.default-link(#14B8A6, "adi");
+    @include mixin_links.default-link(#666666, "link");
 }
 
 body {

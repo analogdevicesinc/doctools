@@ -90,12 +90,6 @@ Finally, you can do :code:`:git+repo:\`/\`` for a link to the root of the
 repository with pretty naming, for example, :code:`:git+hdl:\`/\`` is rendered
 as :git+hdl:`/`.
 
-DownGit
-+++++++
-
-Same as the :ref:`role git` but wrapping the address with the :git+DownGit:`+`
-fork.
-
 ADI
 +++
 
@@ -142,37 +136,14 @@ For Linux Software Drivers, it is :code:`:ez:\`linux-software-drivers\``.
 
 For Microcontroller no-OS Drivers it is :code:`:ez:\`microcontroller-no-os-drivers\``.
 
-Vendor
-++++++
+Vendor & Supplier
++++++++++++++++++
 
-The vendor role creates links to the vendor's website.
-The role syntax is :code:`:vendor:\`text <path>\``, for example,
-:code:`:xilinx:\`Zynq-7000 SoC Overview <support/documentation/data_sheets/ds190-Zynq-7000-Overview.pdf>\``
-gets rendered
-:xilinx:`Zynq-7000 SoC Overview <support/documentation/data_sheets/ds190-Zynq-7000-Overview.pdf>`.
+.. admonition:: Deprecated
+   :class: caution
 
-The text parameter is optional, if absent, the file name will be used as the text,
-for example,
-:code:`:intel:\`content/www/us/en/docs/programmable/683780/22-4/general-purpose-i-o-overview.html\``
-gets rendered
-:intel:`content/www/us/en/docs/programmable/683780/22-4/general-purpose-i-o-overview.html`
-(not very readable).
+   Since this creates a permanent of influx of new roles to add,
+   vendor/supplier roles are deprecated, use absolute urls instead.
 
-Supported vendors are: ``xilinx`` (AMD Xilinx), ``intel`` (Intel Altera),
-``mw`` (MathWorks), and ``digilent`` (Digilent).
-
-Supplier
-++++++++
-
-The supplier role creates links to a vendor's website search.
-The role syntax is :code:`:vendor:\`text <path>\``, for example,
-:code:`:digikey:\`AD9081-FMCA-EBZ\``
-gets rendered
-:digikey:`AD9081-FMCA-EBZ`.
-
-The text parameter is optional.
-
-Supported vendors are: ``digikey`` (Digikey), ``mouser`` (Mouser) and
-``arrow`` (Arrow).
-
-
+The vendor/supplier role creates links to the vendor's website, but are
+deprecated.

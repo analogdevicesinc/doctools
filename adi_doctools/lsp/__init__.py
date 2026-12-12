@@ -284,7 +284,7 @@ def completion_roles(app) -> tuple:
     result = []
     seen = set()
 
-    partial_roles = ['external+', 'git+', 'git-', 'downgit+', 'downgit-']
+    partial_roles = ['external+', 'git+', 'git-']
     for r in partial_roles:
         result.append({'name': r, 'partial': True})
         seen.add(r)
@@ -345,8 +345,8 @@ def handle_cmd(cmd: dict) -> dict:
         if not app:
             return {'error': 'Serve not running'}
 
-        if (role.startswith(('downgit-', 'downgit+', 'git-', 'git+'))):
-            target, title = git_role.resolve(app.config, app.lut['repos'], role, title, target, role.startswith('downgit'))
+        if (role.startswith(('git-', 'git+'))):
+            target, title = git_role.resolve(app.config, app.lut['repos'], role, title, target)
         elif role == 'adi':
             target, title = adi_resolve(app.config, title, target)
         elif role == 'dokuwiki' or role == 'dokuwiki+deprecated':
