@@ -22,8 +22,8 @@ export const ROLE_GROUPS = [
     ['download', 'a file to download'], ['external+', 'another documentation']
   ]],
   ['Links', [
-    ['git+', 'a file of a repository'], ['downgit+', 'a folder to download'], ['adi', 'analog.com'],
-    ['datasheet', 'a datasheet'], ['dokuwiki', 'the wiki'], ['ez', 'EngineerZone'], ['xilinx', 'AMD Xilinx'],
+    ['git+', 'a file of a repository'], ['adi', 'analog.com'],
+    ['dokuwiki', 'the wiki'], ['ez', 'EngineerZone'], ['xilinx', 'AMD Xilinx'],
     ['intel', 'Intel'], ['mw', 'MathWorks'], ['digilent', 'Digilent'], ['digikey', 'DigiKey'],
     ['mouser', 'Mouser'], ['arrow', 'Arrow']
   ]],
@@ -105,7 +105,7 @@ export function pickerGroups(kind, more = [], query = '', substitutions = [], ma
   // A role that is the start of others is listed by its start
   const starts = [...known].filter(name => name.endsWith('+') || name.endsWith('-'))
   const others = [...new Set(more.map(String))]
-    .filter(name => name !== 'replace' && !known.has(name) && !starts.some(start => name.startsWith(start)) && !/^git-|^downgit-/.test(name))
+    .filter(name => name !== 'replace' && !known.has(name) && !starts.some(start => name.startsWith(start)) && !/^git-/.test(name))
     .sort((x, y) => x.localeCompare(y))
   if (others.length) groups.push({ title: 'Others of the project', items: others.map(name => ({ name, detail: '' })) })
 
