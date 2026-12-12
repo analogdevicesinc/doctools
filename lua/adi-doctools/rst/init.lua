@@ -71,10 +71,7 @@ function M.resolve_role(role, title, target)
   -- `releases+` -> github.com/org/repo/releases
   -- `path/to/file.c` -> github.com/org/repo/tree/main/path/to/file.c
   -- `dev:path/to/file.c` -> github.com/org/repo/tree/dev/path/to/file.c
-  local variant, repo = role:match('^(git)%-([^%s]+)$')
-  if not variant then
-    variant, repo = role:match('^(downgit)%-([^%s]+)$')
-  end
+  local repo = role:match('^git%-([^%s]+)$')
   if repo then
     local org = config.options.github_org
     local pos = target:find('+', 1, true)
@@ -107,12 +104,10 @@ function M.resolve_role(role, title, target)
         file = target
       end
 
-      local down_prefix = (variant == 'downgit') and 'https://analogdevicesinc.github.io/DownGit/#/home?url=' or ''
-
       if type_ == 'gui' then
-        url = down_prefix .. 'https://github.com/' .. org .. '/' .. repo .. '/tree/' .. branch .. '/' .. file
+        url = 'https://github.com/' .. org .. '/' .. repo .. '/tree/' .. branch .. '/' .. file
       else
-        url = down_prefix .. 'https://raw.githubusercontent.com/' .. org .. '/' .. repo .. '/' .. branch .. '/' .. file
+        url = 'https://raw.githubusercontent.com/' .. org .. '/' .. repo .. '/' .. branch .. '/' .. file
       end
     else
       url = 'https://github.com/' .. org .. '/' .. repo .. '/' .. type_
