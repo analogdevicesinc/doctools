@@ -456,3 +456,57 @@ For all options, do:
 
    $adoc aggregate --help
 
+.. _miscellaneous:
+
+Miscellaneous
+-------------
+
+Some extra tools are provided to fix compatibility issues and support legacy
+methodologies.
+
+.. _miscellaneous zensical-to-latexpdf:
+
+MkDocs/Zensical output to LaTeX PDF
++++++++++++++++++++++++++++++++++++
+
+The beloved PDF theme can also be used with `Zensical <https://zensical.org/>`__
+by executing a miscellaneous transform to latex first.
+
+.. shell::
+
+   # mkdocs or zensical
+   $ zensical build -f mkdocs.yml
+   $ adoc misc zensical-to-latex
+   # podman or docker
+   $ podman pull docker.cloudsmith.io/adi/containers/adi/doctools-latex:v1
+   # Build pdf inside the container
+   $ podman run --rm -v "$PWD/_build/latex:/work" -w /work adi/doctools-latex:latest make
+
+.. _miscellaneous zensical-to-myst:
+
+MkDocs/Zensical to Sphinx+MyST converter
+++++++++++++++++++++++++++++++++++++++++
+
+Sphinx is a documentation builder created in 2008 and used by the Linux Kernel,
+Python, Matplotlib, PyTorch, Blender, among others.
+
+To migrate to it, Doctools provides ``zensical-to-myst`` utility:
+
+.. shell::
+
+   # Migrate
+   $ adoc misc zensical-to-myst --config-file mkdocs.yml
+   # Check build
+   $ adoc serve -d ./docs
+   # Clean-up and commit
+   $ git rm mkdocs.yml
+   $ git add .
+   $ git commit -sm "feat(docs): migrate to sphinx"
+
+It does minor transforms to convert the Markdown flavor from MkDocs flavor to
+MyST flavor. A minimal ``conf.py`` is added if missing. From the mkdocs YAML,
+``nav`` entries are placed as toctrees, and pages outside the nav receive the
+``orphan`` marker. mkdocstrings blocks become autodoc directives, and
+arithmatex math is kept with MyST ``dollarmath``. The glossary becomes a Sphinx
+glossary, and the first occurrence of each term per page is wrapped in a
+``term`` role.

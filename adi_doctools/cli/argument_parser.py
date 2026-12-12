@@ -52,6 +52,13 @@ def get_arguments_misc():
     )
     latex.add_argument('-f', '--config', type=Path, help='Config file (default: zensical.toml or mkdocs.yml)')
     latex.add_argument('--version', default='', help='Cover version')
+    latex.set_defaults(conversion='latex')
+    myst = commands.add_parser(
+        'zensical-to-myst', help='Convert Markdown sources in place to MyST syntax.',
+    )
+    myst.add_argument('-f', '--config', '--config-file', type=Path,
+                      help='Config file (default: zensical.toml or mkdocs.yml)')
+    myst.set_defaults(conversion='myst')
     return parser.parse_args()
 
 

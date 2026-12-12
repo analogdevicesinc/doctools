@@ -274,20 +274,11 @@ is:
    # Build pdf inside the container
    $ podman run --rm -v "$PWD/_build/latex:/work" -w /work adi/doctools-latex:latest make
 
-Zensical support
-++++++++++++++++
+.. _zensical-support:
 
-The beloved PDF theme can also be used with `Zensical <https://zensical.org/>`__
-by executing a miscellaneous transform to latex first.
+.. tip::
 
-.. shell::
-
-   $ zensical build -f mkdocs.yml
-   $ adoc misc zensical-to-latex
-   # podman or docker
-   $ podman pull docker.cloudsmith.io/adi/containers/adi/doctools-latex:v1
-   # Build pdf inside the container
-   $ podman run --rm -v "$PWD/_build/latex:/work" -w /work adi/doctools-latex:latest make
+   See :ref:`miscellaneous zensical-to-latexpdf` to use the same theme with those builders.
 
 Useful notes
 ++++++++++++

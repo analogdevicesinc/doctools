@@ -41,6 +41,10 @@ def main_doc2vector():
 
 def main_misc():
     args = get_arguments_misc()
+    if args.conversion == 'myst':
+        from .zensical_to_myst import zensical_to_myst
+
+        return zensical_to_myst(args)
     from .zensical_to_latex import zensical_to_latex
 
     return zensical_to_latex(args)
