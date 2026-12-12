@@ -354,8 +354,9 @@ function renderInline (parent, src, href) {
  * Each line is classified from its text and the last block, then rendered once.
  * The exception is a table header row, re-rendered when the delimiter row arrives.
  * Blocks are flat: quotes and lists carry a depth instead of nesting.
+ * Fenced code nests in list items, indented as their text.
  * Not supported: setext headings, indented code, tables without a leading "|",
- * blocks nested inside list items and quotes.
+ * other blocks nested inside list items and quotes.
  */
 const MD_MAX_DEPTH = 3 // custom blocks rendering markdown
 const MAX_INDENT_DEPTH = 8
@@ -468,24 +469,28 @@ function splitTableRow (raw) {
 export function createMarkdownRenderer (root, {reveal = false, depth = 0, onLink, href = url => url} = {}) {
   root.classList.add('md')
   let last = null // the block of the previous line
+  let inList = false // blank lines and nested code keep a list open
   let lineCount = 0
 
   function classify (raw) {
     if (last && last.type === 'code' && !last.closed) {
-      const m = /^ {0,3}(`{3,}|~{3,})\s*$/.exec(raw)
-      const closes = m && m[1][0] === last.fence.char && m[1].length >= last.fence.len
-      return {kind: closes ? 'fence-close' : 'code'}
+      const {char, len, indent} = last.fence
+      const m = /^( *)(`{3,}|~{3,})\s*$/.exec(raw)
+      const closes = m && m[1].length <= indent + 3 && m[2][0] === char && m[2].length >= len
+      return {kind: closes ? 'fence-close' : 'code', code: raw.slice(Math.min(indent, raw.search(/\S|$/)))}
     }
     if (!raw.trim())
       return {kind: 'blank'}
 
     let m
-    if ((m = /^ {0,3}(`{3,}|~{3,})\s*([^\s`]*)/.exec(raw)) &&
-        !(m[1][0] === '`' && raw.includes('`', m[0].length))) {
+    if ((m = /^( *)(`{3,}|~{3,})\s*([^\s`]*)/.exec(raw)) && (inList || m[1].length < 4) &&
+        !(m[2][0] === '`' && raw.includes('`', m[0].length))) {
+      const indent = m[1].length
       return {
         kind: 'fence-open',
-        fence: {char: m[1][0], len: m[1].length},
-        lang: m[2].toLowerCase(),
+        depth: inList && indent >= 2 ? Math.min((indent >> 1) - 1, MAX_INDENT_DEPTH) : null,
+        fence: {char: m[2][0], len: m[2].length, indent},
+        lang: m[3].toLowerCase(),
         info: raw.slice(m[0].length).trim(),
       }
     }
@@ -517,7 +522,7 @@ export function createMarkdownRenderer (root, {reveal = false, depth = 0, onLink
       const level = Math.min(m[1].length >> 1, MAX_INDENT_DEPTH)
       return {kind: 'list-item', depth: level, marker, text}
     }
-    if (last && last.type === 'list' && (m = /^(\s{2,})\S/.exec(raw))) {
+    if (inList && (m = /^(\s{2,})\S/.exec(raw))) {
       const level = Math.min((m[1].length >> 1) - 1, MAX_INDENT_DEPTH)
       return {kind: 'list-cont', depth: level, marker: '', text: raw.trim()}
     }
@@ -567,7 +572,7 @@ export function createMarkdownRenderer (root, {reveal = false, depth = 0, onLink
       if (cls.hardBreak)
         elem.append(DOM.new('br'))
     } else if (LINE_KINDS[cls.kind].raw) {
-      elem.textContent = line.raw
+      elem.textContent = cls.code ?? line.raw
     }
   }
 
@@ -613,6 +618,10 @@ export function createMarkdownRenderer (root, {reveal = false, depth = 0, onLink
   function addLine (raw) {
     const cls = classify(raw)
     const def = LINE_KINDS[cls.kind]
+    if (cls.kind.startsWith('list') || (cls.kind === 'fence-open' && cls.depth != null))
+      inList = true
+    else if (!['blank', 'code', 'fence-close'].includes(cls.kind))
+      inList = false
     const block = def.join && last && last.type === def.block ? last : createBlock(def.block)
     const line = {
       el: DOM.new(cls.tag || def.tag || 'div', {className: 'line', line: lineCount++, kind: cls.kind}),
@@ -638,10 +647,12 @@ export function createMarkdownRenderer (root, {reveal = false, depth = 0, onLink
         block.lang = cls.lang
         block.el.dataset.lang = cls.lang
         block.el.dataset.state = 'open'
+        if (cls.depth != null)
+          block.el.style.setProperty('--depth', cls.depth)
         startCustom(block, cls)
         break
       case 'code':
-        custom(block, 'line', raw)
+        custom(block, 'line', cls.code)
         break
       case 'fence-close':
         closeCode(block, true)
