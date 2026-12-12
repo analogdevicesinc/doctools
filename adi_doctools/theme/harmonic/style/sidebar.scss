@@ -170,12 +170,29 @@
         width: 1em;
     }
 
+    li:has(> .toctree-collapse) {
+        display: grid;
+        grid-template-rows: auto 0fr;
+        align-content: start;
+        transition: grid-template-rows .25s ease;
+    }
+
+    li:has(> .toctree-collapse:checked) {
+        grid-template-rows: auto 1fr;
+    }
+
     .toctree-collapse ~ ul {
-        display: none;
+        min-height: 0;
+        overflow: hidden;
+        visibility: hidden;
+        opacity: 0;
+        transition: opacity .25s ease, visibility 0s .25s;
     }
 
     .toctree-collapse:checked ~ ul {
-        display: block;
+        visibility: visible;
+        opacity: 1;
+        transition: opacity .25s ease;
     }
 
     .collapse {
