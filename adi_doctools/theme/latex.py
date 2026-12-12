@@ -106,7 +106,6 @@ latex_elements = {
 \titlespacing*{\paragraph}{0pt}{10pt plus 2pt minus 2pt}{3pt}
 
 % Code block styling
-\usepackage{fvextra}
 \fvset{
     frame=leftline,
     framesep=3mm,

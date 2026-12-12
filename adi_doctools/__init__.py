@@ -47,6 +47,14 @@ class CairoSvgConverter(ImageConverter):
             return False
         return True
 
+    def handle(self, node):
+        uri = node['uri']
+        super().handle(node)
+        if node['uri'] == uri:
+            logger.warning('image %s failed to convert to pdf', uri,
+                           location=node)
+            node.parent.remove(node)
+
     def convert(self, _from, _to):
         try:
             cairosvg.svg2pdf(url=str(_from), write_to=str(_to))
