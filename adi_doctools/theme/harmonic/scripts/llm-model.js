@@ -113,14 +113,17 @@ export function createModelSelector (domain) {
     list.hidden = !groups.size
     list.replaceChildren(...[...groups].map(([endpoint, entries]) => group(endpoint, entries, active)))
   }
-  const open = (configure = false) => {
-    render()
-    closeEditor()
-    cancel.hidden = false
+  const place = () => {
     const rect = button.getBoundingClientRect()
     popup.style.bottom = `${window.innerHeight - rect.top + 8}px`
     popup.style.left = `${Math.max(8, Math.min(rect.left, window.innerWidth - popup.offsetWidth - 8))}px`
     popup.style.maxHeight = `min(${Math.max(0, rect.top - 16)}px, 24rem)`
+  }
+  const open = (configure = false) => {
+    render()
+    closeEditor()
+    cancel.hidden = false
+    place()
     popup.classList.add('on')
     button.ariaExpanded = 'true'
     if (configure || !models().length)
@@ -194,7 +197,12 @@ export function createModelSelector (domain) {
       e.preventDefault()
     }
   })
-  window.addEventListener('resize', close)
+  const follow = () => requestAnimationFrame(() => {
+    if (popup.classList.contains('on'))
+      place()
+  })
+  window.addEventListener('resize', follow)
+  window.visualViewport?.addEventListener('resize', follow)
   render()
   return {button, popup, selected, apiKey, open, close}
 }
