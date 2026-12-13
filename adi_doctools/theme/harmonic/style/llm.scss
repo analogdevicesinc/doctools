@@ -94,7 +94,7 @@
 }
 
 .chat, .chat-composer {
-  @include mixin_icons.icons(("sparks", "plus", "close", "sources", "link", "arrow-up", "arrow-right", "stop", "effort", "maximize", "minimize", "follow-up", "page", "attachment"));
+  @include mixin_icons.icons(("sparks", "plus", "close", "sources", "link", "arrow-up", "arrow-right", "stop", "effort", "maximize", "minimize", "follow-up", "attachment"));
 
   color: var(--text-color1);
 
@@ -1721,11 +1721,7 @@ body:has(> .chat[data-shown="true"][data-expanded="true"]) {
   }
 
   &::before {
-    @include icon("page", 1rem);
-  }
-
-  &.image::before {
-    mask-image: var(--icon-attachment);
+    @include icon("attachment", 1rem);
   }
 
   &:has(.chat-attachment-remove) {

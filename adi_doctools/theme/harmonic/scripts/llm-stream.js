@@ -174,7 +174,7 @@ const dataUrl = file => new Promise((resolve, reject) => {
 
 /* Past pictures are not kept, only their names. */
 const filesNote = (files = []) => {
-  const names = files.filter(f => !f.page).map(f => f.name)
+  const names = files.map(f => f.name)
   return names.length ? `\n\n(Attached earlier, no longer available: ${names.join(', ')})` : ''
 }
 
@@ -182,9 +182,9 @@ const pageItem = page => ({
   type: 'message',
   role: 'developer',
   content: [
-    `The user is reading "${page.title}", ${page.url}.`,
-    'The page, as markdown:',
-    page.markdown,
+    `The user is reading "${page.title}", ${page.url}; use the read tool for its content.`,
+    ...page.description ? [`Description: ${page.description}`] : [],
+    ...page.sections ? [`Sections:\n${page.sections}`] : [],
   ].join('\n\n'),
 })
 
@@ -195,7 +195,7 @@ export function responsesStream (turns, onEvent, onEnd, {thinking, endpoint, api
   const pastEvents = past.flatMap(t => t.events)
   const previousId = pastEvents.findLast(e => e.type === 'thread')?.id
   const lastPage = pastEvents.findLast(e => e.type === 'page')
-  const newPage = page && (!lastPage || lastPage.url !== page.url || lastPage.markdown !== page.markdown) ? page : null
+  const newPage = page && lastPage?.url !== page.url ? page : null
 
   const instructionsItem = {type: 'message', role: 'developer', content: INSTRUCTIONS}
   const userItem = (t, urls = []) => ({type: 'message', role: 'user', content: urls.length ?

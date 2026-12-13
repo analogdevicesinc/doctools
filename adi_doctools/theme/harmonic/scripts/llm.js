@@ -19,12 +19,19 @@ import {hasKapaConsent, requestKapaConsent} from './llm-cookie.js'
 const SCREEN_1 = '(min-width: 65em)'
 const SIDEBAR_DELAY = 150 // ms
 const STORE_KEY = 'llm:sessions'
-const PAGE_MAX = 50000
 
 function currentPage () {
-  const body = document.querySelector('.documentwrapper .body')
-  const markdown = body ? new HTMLToMarkdown(location.href).convert(body) : ''
-  return {title: document.title, url: location.href, markdown: markdown.slice(0, PAGE_MAX)}
+  if (state.landing_page)
+    return null
+  const headings = document.querySelectorAll('.documentwrapper .body :is(h1, h2, h3)')
+  const sections = [...headings].map(h => '  '.repeat(h.tagName[1] - 1) + '- ' + [...h.childNodes]
+    .filter(n => !n.classList?.contains('headerlink')).map(n => n.textContent).join('').trim())
+  return {
+    title: document.title,
+    url: location.href,
+    description: document.querySelector('meta[name="description"]')?.content || '',
+    sections: sections.join('\n'),
+  }
 }
 
 /* An attachment chip, removable when onRemove is given. */
@@ -40,15 +47,14 @@ function createChip (kind, label, title, onRemove) {
 }
 
 /**
- * Composer attachments, sent with the next question: the current page,
- * attached again on the next page load, and pictures picked or pasted.
+ * Composer attachments, sent with the next question: pictures picked or pasted,
+ * and the current page, again after each page load.
  */
 function createAttachments (container) {
   let page = true
   let images = []
   const render = () => {
     container.replaceChildren(
-      ...page ? [createChip('page', 'Page', `${document.title}\n${location.href}`, () => { page = false; render() })] : [],
       ...images.map(image => createChip('image', image.name, image.name, () => {
         images = images.filter(i => i !== image)
         render()
@@ -61,7 +67,7 @@ function createAttachments (container) {
         .map(file => ({file, name: file.name || 'Pasted image'})))
       render()
     },
-    restorePage: () => { page = true; render() },
+    restorePage: () => { page = true },
     take: () => {
       const taken = {page, images}
       page = false
@@ -932,9 +938,8 @@ function createSessionView (session, hooks) {
     send (text) {
       const turn = {user: text, events: [], state: 'streaming'}
       const annexes = hooks.take()
-      const files = [...annexes.page ? [{name: document.title, page: true}] : [], ...annexes.images]
-      if (files.length)
-        turn.files = files.map(({name, page}) => ({name, ...page && {page}})) // the pictures are not stored
+      if (annexes.images.length)
+        turn.files = annexes.images.map(({name}) => ({name})) // the pictures are not stored
       session.turns.push(turn)
       if (!session.title)
         session.title = text.replace(/\s+/g, ' ').slice(0, TITLE_MAX)
