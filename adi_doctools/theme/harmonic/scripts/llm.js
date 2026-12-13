@@ -1042,6 +1042,7 @@ export class LLM {
     this.expanded = false
     this.effort = app.domain.get_settings().llm?.effort === true
     this.views = new Map() // session id: view
+    this.back_close = () => this.set_open(false)
     this.construct()
     // the links are rebuilt for this site once the metadata is in
     if (!app.state.metadata)
@@ -1191,6 +1192,7 @@ export class LLM {
       this.animate_resize()
     this.show_chat(open)
     this.sync_cancel()
+    this.sync_back()
     if (open) {
       this.stick.stick(true) // a hidden scroller loses its position
       this.scroll_tab()
@@ -1209,6 +1211,7 @@ export class LLM {
     this.animate_resize()
     this.$.chat.dataset.expanded = expanded
     this.sync_cancel()
+    this.sync_back()
     this.$.expand.ariaPressed = String(expanded)
     setLabel(this.$.expand, expanded ? 'Collapse' : 'Expand')
     this.place_tabs(this.open ? SIDEBAR_DELAY : 0)
@@ -1221,6 +1224,13 @@ export class LLM {
   /* The full screen background, only when open and expanded. */
   sync_cancel () {
     this.$.cancel.classList.toggle('on', this.open && this.expanded)
+  }
+  sync_back () {
+    const covers = this.open && (this.expanded || !window.matchMedia(SCREEN_1).matches)
+    if (covers)
+      this.parent.back?.opened(this.back_close)
+    else
+      this.parent.back?.closed(this.back_close)
   }
   /* Reuse an empty session instead of piling them up. */
   new_session () {

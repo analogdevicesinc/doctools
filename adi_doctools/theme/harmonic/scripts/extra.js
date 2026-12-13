@@ -10,11 +10,13 @@ import { Domain } from './domain.js'
 import { LLM } from './llm.js'
 import { Footer } from './footer.js'
 import { Service } from './service.js'
+import { Back } from './back.js'
 
 export default function Extra (){
   new Service(app)
   new Polyfill(app)
   let on_ready = () => {
+    new Back(app)
     new Links(app)
     new Versioned(app)
     new PageActions(app)

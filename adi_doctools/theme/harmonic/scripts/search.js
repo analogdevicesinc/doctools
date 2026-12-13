@@ -117,6 +117,7 @@ export class Search {
       this.construct()
 
     app.search = this
+    this.back_close = () => this.cancel_search()
   }
 
   open_search () {
@@ -127,6 +128,7 @@ export class Search {
     this.$.searchInput.focus()
     this.$.searchInput.$.select()
     this.set_default()
+    this.parent.back?.opened(this.back_close)
   }
 
   cancel_search () {
@@ -136,7 +138,8 @@ export class Search {
     let url = new URL(location)
     url.searchParams.delete('q')
     url.searchParams.delete('r')
-    history.replaceState({}, null, url)
+    history.replaceState(history.state, null, url)
+    this.parent.back?.closed(this.back_close)
   }
 
   /**
@@ -701,7 +704,7 @@ export class Search {
       url.searchParams.delete('q')
       url.searchParams.delete('r')
     }
-    history.replaceState({}, null, url);
+    history.replaceState(history.state, null, url);
     return enabledTags
   }
 
