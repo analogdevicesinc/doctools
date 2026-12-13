@@ -1,0 +1,563 @@
+{
+  "text": [
+    "> **Attention**\n>\n> Work-in-progress, not all content available at the\n> wiki\n> has been imported yet.\n\n\nSoftware, documentation and reference designs for Analog Devices\nproducts.\n\nThe System Level documentation provides developers using Analog Devices\nproducts with software and documentation, inclu",
+    "Reference Designs\n\nReference designs combining mixed signal hardware, software and\nalgorithms.\n\nProducts\n\nEvaluation boards, embedded processors and lab tools for hardware\ndevelopment.\n\nADC Platforms\n\nIntegrated evaluation and demonstration platforms for data converter\nsystems.\n\nApplication Software",
+    "Kuiper\n\nDebian-based Linux distribution with tools and drivers for evaluation\nhardware.\n\nKernel and devicetrees\n\nBuild guides for the Linux kernel and devicetrees across supported\nplatforms.\n\nLinux drivers\n\nLinux kernel drivers for connecting devices and accessing their\nfunctionality.\n\nSoftware\n\nLib",
+    "Tutorials & Workshops\n\nHands-on tutorials and workshops covering mixed signal basics and\nsystem design.\n\nUniversity Program\n\nLearning tools and practical courses for the next generation of design\nengineers.\n",
+    "- Product Solution Centers\n  This page is in development, in a deployed pull request. Feedback welcome in\n  the PR comment section.\n",
+    "> **Attention**\n>\n> This page is in development, in a deployed pull request. Feedback welcome in\n> the PR comment section.\n\n\nProduct Solution Centers explain the hardware, software, and firmware supporting\na product, the relationships and dependencies between them, and how to choose\nthe combination ",
+    "> **Attention**\n>\n> This page is in development, in a deployed pull request. Feedback welcome in\n> the PR comment section.\n",
+    "This page describes various hardware and software resources available for evaluating and developing with certain Analog Devices\u2019 single-channel, SPI-interface, successive-approximation (SAR) Analog to Digital Converters.\n\nThe evaluation and development boards across these devices use the industry-st",
+    "There are several combinations of evaluation and development boards and controller platforms, with different capabilities and associated software and device driver resources. Review the options and choose the one that best suits your needs. In general combinations fall into two categories:\n\nThe FMC ",
+    "This is an industry standard, also known as VITA57. FMC is a widely used standard for both COTS and development carriers and module cards. FMC evaluation boards on this page are supported on the ZedBoard carrier board as well as the ADI proprietary SDP-H1 board. Pre-built example projects for the Ze",
+    "The HDL, Linux, and no-OS example projects are typically based on the Linux Industrial Input-Output (IIO) framework. This maximizes flexibility, as the framework is cross-platform (Windows, Linux, Mac) and supports multiple languages (C, C++, C#, Python, MATLAB, and others). The projects are also su",
+    "The HDL for these devices is based on the SPI Engine IP core, user guide here: AXI LTC2387, and PWM IP core, which generates the sample rate from the master clock.\n\nThe example project for these devices is described at CN0577 HDL project.\n\nThe example project targets the CN0577 Analog Front End and ",
+    "The Linux driver for these devices is presently in development, with the goal of having a single, unified driver covering all devices and the associated HDL code.\n\nThe LTC2387 driver is in upstream review, source at https://github.com/analogdevicesinc/linux/blob/main/drivers/iio/adc/ltc2387.c\n\nThe d",
+    "The various eval boards and their supported platforms are listed below. The standard platforms can be used for product performance evaluation using ACE software, software development, and system prototyping. The ADI proprietary platforms are more constrained, and only work with the software listed.\n",
+    "> **Attention**\n>\n> This page is in development, in a deployed pull request. Feedback welcome in\n> the PR comment section.\n",
+    "This page describes various hardware and software resources available for evaluating and developing with several families of Analog Devices\u2019 single-channel, SPI-interface, successive-approximation (SAR) Analog to Digital Converters. Not all such devices across ADI\u2019s product line are covered here, ho",
+    "There are several combinations of evaluation and development boards and controller platforms, with different capabilities and associated software and device driver resources. Review the options and choose the one that best suits your needs. In general combinations fall into two categories:\n\n> **Note",
+    "This is a de-facto standard developed by Digilent. Pmods communicate with host boards using 6, 8, or 12-pin, 100-mil pitch connectors that can carry multiple digital control signals, taking advantage of standard serial protocols such as SPI and I\u00b2C. The official specification is available from Digil",
+    "This is an industry standard, also known as VITA57. FMC is a widely used standard for both COTS and development carriers and module cards. FMC evaluation boards on this page are supported on the ZedBoard carrier board as well as the ADI proprietary SDP-H1 board. Pre-built example projects for the Ze",
+    "The HDL, Linux, and no-OS example projects are based on the Linux Industrial Input-Output (IIO) framework. This maximizes flexibility, as the framework is cross-platform (Windows, Linux, Mac) and supports multiple languages (C, C++, C#, Python, MATLAB, and others). The projects are also supported by",
+    "The HDL for these devices is based on the SPI Engine IP core, user guide here: SPI Engine, and PWM IP core, which generates the sample rate from the master clock.\n\nThe example project for these devices is described at PULSAR-ADC HDL project.\n\nThe example project is parameterized for each device, and",
+    "The Linux driver for these devices is presently in development, with the goal of having a single, unified driver covering all devices and the associated HDL code.\n\nThe AD400x driver is in upstream review, documented at https://wiki.analog.com/resources/tools-software/linux-drivers/iio-adc/ad400x\n\nTh",
+    "The no-OS driver is intended for systems not using an operating system. It is generally easier to start with a Linux-based system for initial development, then migrate to no-OS.\n\nhttps://github.com/analogdevicesinc/no-OS/tree/main/projects/pulsar-adc\n\nhttps://github.com/analogdevicesinc/no-OS/tree/m",
+    "The various eval boards and their supported platforms are listed below. The standard platforms can be used for product performance evaluation using ACE software, software development, and system prototyping. The ADI proprietary platforms are more constrained, and only work with the software listed.\n",
+    "> **Attention**\n>\n> This page is in development, in a deployed pull request. Feedback welcome in\n> the PR comment section.\n",
+    "The ADXL355 is a low noise density, low zero-g offset drift, low power,\n3-axis MEMS accelerometer with selectable measurement ranges. The ADXL355\nsupports the \u00b12g, \u00b14g, and \u00b18g ranges, and offers industry leading noise, offset\ndrift over temperature, and long term stability, enabling precision appli",
+    "ADI DataX\u2122 is a highly\nadaptable, open technology stack that bridges the gap between signal chains and\napplications across a wide range of processing platforms, operating systems, and\nsoftware ecosystems to enable physically intelligent systems.\n\nThe ADXL355 is supported in several ADI DataX framewo",
+    "There are several combinations of evaluation and development boards and\ncontroller platforms, with different capabilities and associated software and\ndevice driver resources. Review the options and choose the one that best suits\nyour needs.\n",
+    "The EVAL-ADXL35x-SDP is an easy-to-use Customer Evaluation System that\nallows the user a quick start on testing and evaluating the ADXL355 or ADXL357\naccelerometer. The system consists of a main board (EVAL-SDP-CB1Z evaluation\nplatform), an interface board (EVAL-SDP-INTER4-Z), and a satellite board\n",
+    "The EVAL-ADXL35X-Z are simple evaluation boards that allow quick\nevaluation of the performance of Analog Devices new series of low power, low\nnoise, low drift 3-axis, MEMS accelerometers. The series consists of both analog\nand digital output devices, supporting a variety of Full Scale Ranges (FSR). ",
+    "The EVAL-ADXL355-PMDZ is a compact, low-cost, Pmod-compatible evaluation\nboard for the ADXL355. It targets several standard microcontroller development\nboards that either have a native Pmod interface, or via an adapter. It also\ntargets the Raspberry Pi via the PMD-RPI-INTZ adapter board. The Pmod\nbo",
+    "The EVAL-ADXL335-PMDZ will be used for the various example systems described\nbelow. These examples are designed to be used as-is for initial development,\nthen ported to your target hardware.\n",
+    "The PMOD interface is a series of standardized digital interfaces for various\ndigital communication protocols such as SPI, I2C, and UART. These interface\ntypes were standardized by Digilent, which is now a division of National\nInstruments. Complete details on the Pmod specification can be found on t",
+    "The EVAL-ADXL355-PMDZ has two interrupt pins and a data ready pin which can be\nused as external indicators for the user. The interrupt pins can be programmed\nthrough software to reflect various status flags within the ADXL355, and those\npins are accessible through the SPI PMOD header. For complete d",
+    "When using the ADXL355 PMOD board, the 3.3V power for the PMOD comes directly\nfrom the host board it is connected to. Most Pmod platform boards can supply at\nleast 100 mA, more than adquate for the EVAL-ADXL355-PMDZ.\n",
+    "There are two device driver and accompanying software solutions provided for\nthe EVAL-ADXL355-PMDZ:\n\n**ADXL355 no-OS Driver**\n\n- The ADXL355 no-OS driver is used\n  in bare-metal applications, typically running on low-power, embedded\n  microcontrollers.\n- The ADXL355 no-OS example project\n  uses the ",
+    "The EVAL-ADXL355-PMDZ can be used with ADICUP3029.\n",
+    "The following is the list of items needed in order to replicate this demo.\n\n- Hardware\n  EVAL-ADICUP3029\n  EVAL-ADXL355-PMDZ\n  Micro-USB to USB Cable\n  PC or Laptop with USB Port\n\n  - EVAL-ADICUP3029\n  - EVAL-ADXL355-PMDZ\n  - Micro-USB to USB Cable\n  - PC or Laptop with USB Port\n- Software\n  For IIO",
+    "1. Connect **EVAL-ADXL355-PMDZ** board at connector **P9** of the\n  **EVAL-ADICUP3029**.\n2. Connect a micro-USB cable to the P10 connector of the EVAL-ADICUP3029 and\n  connect it to a computer. The final setup should look similar to the picture\n  below.\n  Figure 2 Hardware Setup\n3. Make sure the fol",
+    "The **EVAL-ADXL355-PMDZ** can be used with the MAX32655FTHR or\nMAX32650FTHR.\n",
+    "The following is the list of items needed in order to replicate this demo.\n\n- **Hardware**\n  MAX32655FTHR or MAX32650FTHR\n  with MAX32625PICO\n  FTHR-PMD-INTZ\n  EVAL-ADXL355-PMDZ\n  Micro-USB to USB Cable\n  10-pin ribbon cable\n  PC or Laptop with USB Port\n\n  - MAX32655FTHR or MAX32650FTHR\n    with MAX",
+    "1. Connect **MAX32655FTHR** with the **FTHR-PMOD-INTZ**. Note that MAXIM\nfeather board should have stacking headers for feather board where the\ninterposer board will be connected.\n\n1. Connect **EVAL-ADXL355-PMDZ** to the **FTHR-PMOD-INTZ**.\n2. Power up the **MAX32655FTHR** by connecting it to your l",
+    "1. Using a 10-pin ribbon cable, connect the **MAX32625PICO** to the\n  **MAX32650FTHR**.\n2. Connect **MAX32650FTHR** to the **FTHR-PMOD-INTZ**.\n3. Connect **EVAL-ADXL355-PMDZ** to the **FTHR-PMOD-INTZ**.\n  MAX31855PMB1\n  FTHR-PMOD-INTZ SPI\n  Pin 1 (Chip Enable)\n  CS\n  Pin 2 (Not connected)\n  MOSI\n  P",
+    "The EVAL-ADXL355-PMDZ can be used with a Raspberry Pi.\n",
+    "The following is a list of items needed in order to replicate this demo.\n\n- **Hardware**\n  EVAL-ADXL355-PMDZ\n  PMOD to Raspberry Pi Adapter (PMD-RPI-INTZ)\n  Raspberry PI Zero, Zero W, 3B+, or 4\n  16GB (or larger) Class 10 (or faster) micro-SD card\n  5Vdc, 2.5A power supply with micro USB connector (",
+    "In order to boot the Raspberry Pi and control the **EVAL-ADXL355-PMDZ**, you\nwill need to install ADI Kuiper Linux on an SD card. Complete instructions,\nincluding where to download the SD card image, how to write it to the SD card,\nand how to configure the system are provided on the Kuiper.\n",
+    "Follow the configuration procedure under **Configuring the SD Card for\nRaspberry Pi Projects** at Kuiper, substituting the\nfollowing lines in **config.txt**:\n\n```default\ndtoverlay=rpi-adxl355\n```\n",
+    "To set up the circuit for evaluation, consider the following steps:\n\n1. Connect the **P9** of the **PMOD to Raspberry Pi Interposer** board at the\n  male header GPIO pin connector of the **Raspberry Pi** as shown below.\n2. Connect the EVAL-ADXL355-PMDZ on the\n  PMOD to Raspberry Pi Interposer board ",
+    "The original software example for the ADXL355 was developed on the ADICUP360\nplatform, and is a simple, terminal-based command line interface. This type of\nexample program is being deprecated in favor of tinyiiod-based servers for\nembedded platforms, however this example is still available for refer",
+    "The Libiio is a library used for interfacing with IIO devices and is required\nto be installed on your computer.\n\n> **Download**\n>\n> Download and install the latest Libiio package on\n> your machine.\n\n\nTo be able to connect your device, the software must be able to create a\ncontext. The context creati",
+    "```bash\n~$ iio_info\n```\n",
+    "```bash\n~$ iio_info -u ip:<ip address of your ip>\n```\n\n\nFor example, if your Raspberry Pi has the IP address 192.168.1.7, then enter:\n\n```bash\n~$ iio_info -u ip:192.168.1.7\n```\n\n\n> **Note**\n>\n> Do note that the Windows machine and the RPI board should be connected to\n> the same network in order for ",
+    "```bash\n~$ iio_info -u serial:<serial port>\n```\n\n\nExamples:\n\n- In a Windows machine, you can check the port of your ADICUP3029 via Device\n  Manager in the Ports (COM & LPT) section. If your device is in COM4, enter:\n\n\n```bash\n~$ iio_info -u serial:COM4\n```\n\n\nOn a Unix-based machine, you will see it ",
+    "There are different commands that can be used to manage and control the device\nbeing used. The iio_attr command reads and writes IIO attributes.\n\n```bash\n~$ iio_attr [OPTION]...\n```\n\n\nTo look at the context attributes, enter the following command on the terminal:\n\n```bash\n~$ iio_attr -a -C\n```\n\n\nThe",
+    "Download and install the latest version of IIO Oscilloscope from:\nIIO Oscilloscope Installers.\n\nOnce done with the installation or an update of the latest IIO Oscilloscope,\nopen the application. The user needs to supply a URI which will be used in the\ncontext creation of the IIO Oscilloscope and the",
+    "Below is the Debug panel of ADXL355 wherein you can directly access the\nattributes of the device.\n",
+    "Access the DMM panel to see the instantaneous reading of the x, y and z axis\nacceleration readings and the device temperature.\n",
+    "PyADI-IIO is a python abstraction module for ADI hardware with IIO\ndrivers to make them easier to use. This module provides device-specific APIs\nbuilt on top of the current libIIO python bindings. These interfaces try to\nmatch the driver naming as much as possible without the need to understand the\n",
+    "After installing and configuring PYADI-IIO in your machine, you are now ready\nto run python script examples. In our case, run the **adxl355_example.py**\nfound in the examples folder.\n\n> **Note**\n>\n> Github link for the python sample script: ADXL355 Python\n> Example\n",
+    "```ps1\nD:\\pyadi-iio\\examples> python adxl355_example.py\n```\n\n\nPress enter and you will get these readings.\n",
+    "```ps1\nD:\\pyadi-iio\\examples> python adxl355_no_os_example.py serial:<serial port>,57600\n```\n\n\nIn a Windows machine, you can check the port of your MAX32655FTHR and\nMAX32650FTHR via Device Manager in the Ports (COM & LPT) section. If your\ndevice is in COM8, you have to use:\n\n```bash\n~$ python pyadi-",
+    "- EVAL-ADXL355-PMDZ Product Page\n- ADXL355 Product Page\n- EVAL-ADXL355-PMDZ no-OS projects\n",
+    "> **Download**\n>\n> EVAL-ADXL355-PMDZ Design & Integration Files\n> Schematics\n> Bill of Materials\n> Gerber Files\n> Assembly Files\n> Allegro Layout File\n",
+    "- PyADI-IIO\n- IIO Oscilloscope\n- Kuiper\n",
+    "> **Tip**\n>\n> Receive software update notifications, documentation updates, view the\n> latest videos, and more when you register your hardware.\n> Register\n> to receive all these great benefits and more!\n"
+  ],
+  "url": [
+    "",
+    "#apps-solutions",
+    "#firmware-software",
+    "#learning",
+    "products",
+    "products/soln-ctr-ideas",
+    "products/soln-ctr-ideas/adaq2387",
+    "products/soln-ctr-ideas/adaq2387#family-overview",
+    "products/soln-ctr-ideas/adaq2387#getting-started",
+    "products/soln-ctr-ideas/adaq2387#fmc-fpga-mezzanine-card",
+    "products/soln-ctr-ideas/adaq2387#standard-application-software",
+    "products/soln-ctr-ideas/adaq2387#hdl-ip-core",
+    "products/soln-ctr-ideas/adaq2387#linux-device-drivers",
+    "products/soln-ctr-ideas/adaq2387#board-and-platform-summary",
+    "products/soln-ctr-ideas/adc_pulsar_single",
+    "products/soln-ctr-ideas/adc_pulsar_single#family-overview-and-adi-datax-framework-support",
+    "products/soln-ctr-ideas/adc_pulsar_single#getting-started",
+    "products/soln-ctr-ideas/adc_pulsar_single#pmod-peripheral-module",
+    "products/soln-ctr-ideas/adc_pulsar_single#fmc-fpga-mezzanine-card",
+    "products/soln-ctr-ideas/adc_pulsar_single#standard-application-software",
+    "products/soln-ctr-ideas/adc_pulsar_single#hdl-ip-core",
+    "products/soln-ctr-ideas/adc_pulsar_single#linux-device-drivers",
+    "products/soln-ctr-ideas/adc_pulsar_single#no-os-bare-metal-device-drivers-and-examples",
+    "products/soln-ctr-ideas/adc_pulsar_single#board-and-platform-summary",
+    "products/soln-ctr-ideas/adxl355",
+    "products/soln-ctr-ideas/adxl355#adxl355-overview",
+    "products/soln-ctr-ideas/adxl355#adi-datax-enablement",
+    "products/soln-ctr-ideas/adxl355#getting-started",
+    "products/soln-ctr-ideas/adxl355#eval-adxl35x-sdp",
+    "products/soln-ctr-ideas/adxl355#eval-adxl35x",
+    "products/soln-ctr-ideas/adxl355#eval-adxl355-pmdz",
+    "products/soln-ctr-ideas/adxl355#developing-with-the-adxl355",
+    "products/soln-ctr-ideas/adxl355#pmod-processor-connector",
+    "products/soln-ctr-ideas/adxl355#adxl355-interrupt-pins",
+    "products/soln-ctr-ideas/adxl355#power-supply-considerations-and-configuration",
+    "products/soln-ctr-ideas/adxl355#device-driver-and-software-support",
+    "products/soln-ctr-ideas/adxl355#system-setup-using-adicup3029",
+    "products/soln-ctr-ideas/adxl355#demo-requirements",
+    "products/soln-ctr-ideas/adxl355#setting-up-the-hardware",
+    "products/soln-ctr-ideas/adxl355#system-setup-using-max32655fthr-or-max32650fthr",
+    "products/soln-ctr-ideas/adxl355#id1",
+    "products/soln-ctr-ideas/adxl355#max32655fthr",
+    "products/soln-ctr-ideas/adxl355#max32650fthr",
+    "products/soln-ctr-ideas/adxl355#system-setup-using-raspberry-pi",
+    "products/soln-ctr-ideas/adxl355#id2",
+    "products/soln-ctr-ideas/adxl355#loading-image-on-sd-card",
+    "products/soln-ctr-ideas/adxl355#configuring-the-sd-card",
+    "products/soln-ctr-ideas/adxl355#id3",
+    "products/soln-ctr-ideas/adxl355#system-setup-using-eval-adicup360-deprecated",
+    "products/soln-ctr-ideas/adxl355#application-software-all-platforms",
+    "products/soln-ctr-ideas/adxl355#for-rpi-direct-local-access",
+    "products/soln-ctr-ideas/adxl355#for-windows-machine-connected-to-raspberry-pi",
+    "products/soln-ctr-ideas/adxl355#for-windows-machine-connected-to-adicup3029",
+    "products/soln-ctr-ideas/adxl355#iio-commands",
+    "products/soln-ctr-ideas/adxl355#iio-oscilloscope",
+    "products/soln-ctr-ideas/adxl355#debug-panel",
+    "products/soln-ctr-ideas/adxl355#dmm-panel",
+    "products/soln-ctr-ideas/adxl355#pyadi-iio",
+    "products/soln-ctr-ideas/adxl355#running-the-example",
+    "products/soln-ctr-ideas/adxl355#running-directly-on-the-rpi",
+    "products/soln-ctr-ideas/adxl355#for-no-os",
+    "products/soln-ctr-ideas/adxl355#more-information-and-useful-links",
+    "products/soln-ctr-ideas/adxl355#schematic-pcb-layout-bill-of-materials",
+    "products/soln-ctr-ideas/adxl355#additional-information",
+    "products/soln-ctr-ideas/adxl355#hardware-registration"
+  ],
+  "hierarchy": [
+    [
+      "System Level Documentation"
+    ],
+    [
+      "System Level Documentation",
+      "Apps & Solutions"
+    ],
+    [
+      "System Level Documentation",
+      "Firmware & Software"
+    ],
+    [
+      "System Level Documentation",
+      "Learning"
+    ],
+    [
+      "Products"
+    ],
+    [
+      "Products",
+      "Product Solution Centers"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "ADAQ2387x and LTC2387 family SAR ADC Developer Resources"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "ADAQ2387x and LTC2387 family SAR ADC Developer Resources",
+      "Family Overview"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "ADAQ2387x and LTC2387 family SAR ADC Developer Resources",
+      "Getting Started"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "ADAQ2387x and LTC2387 family SAR ADC Developer Resources",
+      "Evaluation Boards and Development Platforms",
+      "FMC (FPGA Mezzanine Card)"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "ADAQ2387x and LTC2387 family SAR ADC Developer Resources",
+      "Software Resources",
+      "Standard Application Software"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "ADAQ2387x and LTC2387 family SAR ADC Developer Resources",
+      "Software Resources",
+      "HDL IP Core"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "ADAQ2387x and LTC2387 family SAR ADC Developer Resources",
+      "Software Resources",
+      "Linux Device Drivers"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "ADAQ2387x and LTC2387 family SAR ADC Developer Resources",
+      "Board and Platform Summary"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "Single-Channel, SPI-interface SAR ADC Developer Resources"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "Single-Channel, SPI-interface SAR ADC Developer Resources",
+      "Family Overview and ADI DataX Framework Support"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "Single-Channel, SPI-interface SAR ADC Developer Resources",
+      "Getting Started"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "Single-Channel, SPI-interface SAR ADC Developer Resources",
+      "Evaluation Boards and Development Platforms",
+      "Pmod (Peripheral Module)"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "Single-Channel, SPI-interface SAR ADC Developer Resources",
+      "Evaluation Boards and Development Platforms",
+      "FMC (FPGA Mezzanine Card)"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "Single-Channel, SPI-interface SAR ADC Developer Resources",
+      "Software Resources",
+      "Standard Application Software"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "Single-Channel, SPI-interface SAR ADC Developer Resources",
+      "Software Resources",
+      "HDL IP Core"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "Single-Channel, SPI-interface SAR ADC Developer Resources",
+      "Software Resources",
+      "Linux Device Drivers"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "Single-Channel, SPI-interface SAR ADC Developer Resources",
+      "Software Resources",
+      "no-OS (Bare Metal) Device Drivers and Examples"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "Single-Channel, SPI-interface SAR ADC Developer Resources",
+      "Board and Platform Summary"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "ADXL355 3-Axis MEMS Accelerometer Developer Resources"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "ADXL355 3-Axis MEMS Accelerometer Developer Resources",
+      "ADXL355 Overview"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "ADXL355 3-Axis MEMS Accelerometer Developer Resources",
+      "ADI DataX Enablement"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "ADXL355 3-Axis MEMS Accelerometer Developer Resources",
+      "Getting Started"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "ADXL355 3-Axis MEMS Accelerometer Developer Resources",
+      "Evaluation Boards and Development Platforms",
+      "EVAL-ADXL35x-SDP"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "ADXL355 3-Axis MEMS Accelerometer Developer Resources",
+      "Evaluation Boards and Development Platforms",
+      "EVAL-ADXL35X"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "ADXL355 3-Axis MEMS Accelerometer Developer Resources",
+      "Evaluation Boards and Development Platforms",
+      "EVAL-ADXL355-PMDZ"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "ADXL355 3-Axis MEMS Accelerometer Developer Resources",
+      "Developing with the ADXL355"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "ADXL355 3-Axis MEMS Accelerometer Developer Resources",
+      "Developing with the ADXL355",
+      "Pmod  Processor Connector"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "ADXL355 3-Axis MEMS Accelerometer Developer Resources",
+      "Developing with the ADXL355",
+      "ADXL355 Interrupt Pins"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "ADXL355 3-Axis MEMS Accelerometer Developer Resources",
+      "Developing with the ADXL355",
+      "Power Supply Considerations and Configuration"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "ADXL355 3-Axis MEMS Accelerometer Developer Resources",
+      "Device Driver and Software Support"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "ADXL355 3-Axis MEMS Accelerometer Developer Resources",
+      "System Setup Using ADICUP3029"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "ADXL355 3-Axis MEMS Accelerometer Developer Resources",
+      "System Setup Using ADICUP3029",
+      "Demo Requirements"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "ADXL355 3-Axis MEMS Accelerometer Developer Resources",
+      "System Setup Using ADICUP3029",
+      "Setting up the Hardware"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "ADXL355 3-Axis MEMS Accelerometer Developer Resources",
+      "System Setup Using MAX32655FTHR or MAX32650FTHR"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "ADXL355 3-Axis MEMS Accelerometer Developer Resources",
+      "System Setup Using MAX32655FTHR or MAX32650FTHR",
+      "Demo Requirements"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "ADXL355 3-Axis MEMS Accelerometer Developer Resources",
+      "System Setup Using MAX32655FTHR or MAX32650FTHR",
+      "MAX32655FTHR"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "ADXL355 3-Axis MEMS Accelerometer Developer Resources",
+      "System Setup Using MAX32655FTHR or MAX32650FTHR",
+      "MAX32650FTHR"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "ADXL355 3-Axis MEMS Accelerometer Developer Resources",
+      "System Setup Using Raspberry Pi"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "ADXL355 3-Axis MEMS Accelerometer Developer Resources",
+      "System Setup Using Raspberry Pi",
+      "Demo Requirements"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "ADXL355 3-Axis MEMS Accelerometer Developer Resources",
+      "System Setup Using Raspberry Pi",
+      "Loading Image on SD Card"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "ADXL355 3-Axis MEMS Accelerometer Developer Resources",
+      "System Setup Using Raspberry Pi",
+      "Configuring the SD Card"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "ADXL355 3-Axis MEMS Accelerometer Developer Resources",
+      "System Setup Using Raspberry Pi",
+      "Setting up the Hardware"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "ADXL355 3-Axis MEMS Accelerometer Developer Resources",
+      "System Setup Using EVAL-ADICUP360 (DEPRECATED)"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "ADXL355 3-Axis MEMS Accelerometer Developer Resources",
+      "Application Software (All Platforms)"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "ADXL355 3-Axis MEMS Accelerometer Developer Resources",
+      "Application Software (All Platforms)",
+      "For RPI Direct Local Access:"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "ADXL355 3-Axis MEMS Accelerometer Developer Resources",
+      "Application Software (All Platforms)",
+      "For Windows machine connected to Raspberry Pi:"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "ADXL355 3-Axis MEMS Accelerometer Developer Resources",
+      "Application Software (All Platforms)",
+      "For Windows machine connected to Raspberry Pi:",
+      "For Windows machine connected to ADICUP3029:"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "ADXL355 3-Axis MEMS Accelerometer Developer Resources",
+      "Application Software (All Platforms)",
+      "For Windows machine connected to Raspberry Pi:",
+      "For Windows machine connected to ADICUP3029:",
+      "IIO Commands"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "ADXL355 3-Axis MEMS Accelerometer Developer Resources",
+      "Application Software (All Platforms)",
+      "For Windows machine connected to Raspberry Pi:",
+      "For Windows machine connected to ADICUP3029:",
+      "IIO Oscilloscope"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "ADXL355 3-Axis MEMS Accelerometer Developer Resources",
+      "Application Software (All Platforms)",
+      "For Windows machine connected to Raspberry Pi:",
+      "Debug Panel"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "ADXL355 3-Axis MEMS Accelerometer Developer Resources",
+      "Application Software (All Platforms)",
+      "For Windows machine connected to Raspberry Pi:",
+      "DMM Panel"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "ADXL355 3-Axis MEMS Accelerometer Developer Resources",
+      "Application Software (All Platforms)",
+      "For Windows machine connected to Raspberry Pi:",
+      "DMM Panel",
+      "PyADI-IIO"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "ADXL355 3-Axis MEMS Accelerometer Developer Resources",
+      "Application Software (All Platforms)",
+      "For Windows machine connected to Raspberry Pi:",
+      "Running the example"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "ADXL355 3-Axis MEMS Accelerometer Developer Resources",
+      "Application Software (All Platforms)",
+      "For Windows machine connected to Raspberry Pi:",
+      "Running directly on the RPi"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "ADXL355 3-Axis MEMS Accelerometer Developer Resources",
+      "Application Software (All Platforms)",
+      "For Windows machine connected to Raspberry Pi:",
+      "For No-OS"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "ADXL355 3-Axis MEMS Accelerometer Developer Resources",
+      "Application Software (All Platforms)",
+      "More information and useful links"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "ADXL355 3-Axis MEMS Accelerometer Developer Resources",
+      "Application Software (All Platforms)",
+      "Schematic, PCB Layout, Bill of Materials"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "ADXL355 3-Axis MEMS Accelerometer Developer Resources",
+      "Application Software (All Platforms)",
+      "Additional Information"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "ADXL355 3-Axis MEMS Accelerometer Developer Resources",
+      "Application Software (All Platforms)",
+      "Hardware Registration"
+    ]
+  ]
+}
