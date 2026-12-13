@@ -1,7 +1,5 @@
 {
   "text": [
-    "Doctools is the central piece for aggregating multiple documentations together,\nexpanding the standard hierarchical, mono-repo documentation configuration.\n\nThe content is organized in three levels:\n\n- repotoc: Listing of repositories in the same organization that contain\n  documentations.\n  In gene",
-    "A documentation page surrounded by icons, abstract.\n\n\nAnalog Devices Inc.\ndocumentation extensions, themes, and tools for multiple repositories in the\norganization.\n\nRead the Documentation guidelines for writing conventions and the directives\nand roles provided by Doctools.\nSee the Command line inte",
     "Beyond a sphinx theme, a theme for Doxygen is also available;\nthis section goes through both.\n",
     "A Sphinx theme called *harmonic* (formerly *cosmic*) is available and\nis based on ADI\u2019s *harmonic* design language.\n",
     "> **Tip**\n>\n> Depending on your browser and operating system shortcuts, some shortcuts may\n> collide with existing ones, due to this, the script provides many alternatives.\n\n\n`Alt+Shift+ArrowLeft` goes to the previous page and `Alt+Shift+ArrowRight`\nto the next page. Or `Alt+Shift+A` and `Alt+Shift+",
@@ -9,17 +7,25 @@
     "File-wide metadata are field lists at the top of the file, that\nSphinx parses into document metadata.\n\nBeyond Sphinx special metadata fields, doctools converts some metadata into HTML\nmeta tags.\nThe values and their effects are:\n\n- `no-index`: Appends an\n  \u201cnoindex\u201d meta tag\n  to the page, alternati",
     "Some directives like `figure` and `toctree` support setting a class with the `class` option; for any directive, `rst-class` can be used, for example:\n\n```rst\n.. rst-class:: hero\n\n**Software**: The best software ever!\n=====================================\n```\n\n\nEnables a fancy landing page. Another n",
     "Minimal doxygen support is provided adding custom css and javascript on top\nof Doxygen Awesome.\n\nA implementation example for both Doxygen Awesome and Doctools layer is\nprovided at ADI ToF repository (commit/ff31b4ab02fcc04a6d51d62bf59cf66e776a7a88)\n",
-    "Doctools is developed to work offline, in a local server as a rolling release\n(e.g., on GitHub Pages) and versioned in a dedicated server with orchestration.\n",
-    "For offline and local server, a `make html` suffices to generate the\ndocumentation.\n\nTo serve the build in a local server, Python built-in server can be used:\n\n```bash\n~$ python -m http.server -d /path/to/docs/_build/html\n```\n\n\nOr with hot reload using Serve:\n\n```bash\n~$ adoc serve -d /path/to/docs\n",
-    "For either rolling release or versioned, you can use the shared actions.\n\nFor push to default branch and pull requests:\n\n```yaml\non:\n  push:\n    branches:\n      - main\n      - dev\n      - dev/*\n  pull_request:\n\njobs:\n  build-doc:\n    runs-on: ubuntu-latest\n\n    steps:\n    - uses: actions/checkout@v4",
-    "For a rolling release, a workflow file is used.\nWith GitHub Actions, the following workflow file is recommended:\n\n```yaml\non:\n  push:\n    branches:\n      - main\n  pull_request:\n\njobs:\n  build-doc:\n    runs-on: ubuntu-latest\n\n    steps:\n    - uses: actions/checkout@v4\n    - uses: actions/setup-python",
-    "The live versioned version requires additional orchestration than the\nRolling release.\n\nThe versions are described in `tags.json` file on the root path\nthat can take three formats: a plain string array, a fine-grained path\nmapping, or versions containing packages.\n\nBut first, store each version in s",
-    "The simple `tags.json` is a plain array with each version/path,\ne.g., `[\"v1.1\", \"v2.2\", \"main\", \"dev\", \"\"]`\n(an empty string means there is a built doc on the root and will be named\n`main (unstable)`).\nThe first tag will be labeled with `latest`.\n\n> **Tip**\n>\n> See this repo\u2019s .github/workflows/depl",
-    "The more elaborated option takes the following format:\n\n```json\n{\n  \"path\": [\"name\", \"label\"],\n  // ...\n}\n```\n\n\nFor example:\n\n```json\n{\n  \"main\": [\"main\", \"unstable\"],\n  \"v2.0.0\": [\"v2.0.0\", \"pre-release\"],\n  \"v1.2.1\": [\"v1.2.1\", \"latest\"],\n  \"v1.2.0\": [\"v1.2.0\", \"\"],\n  \"v1.1.7\": [\"v1.1.7\", \"\"],\n  \"",
-    "For SDKs containing multiple independently built packages per version, use\nstable package IDs to associate the same package across releases:\n\n```json\n{\n  \"dev\": {\n    \"label\": \"unstable\",\n    \"packages\": {\n      \"hats\": \"core\",\n      \"shirt\": [\"T-Shirt\", \"new\"],\n      \"pants\": \"\"\n    }\n  },\n  \"main\"",
-    "GitHub Pages does not support git lfs pointers. The tool is able to convert git\nlfs pointers into GitHub raw links\n(`https://media.githubusercontent.com/media/org/repo/branch/path/to/image`), with:\n\n```bash\nexport GIT_LFS_TO_LINKS=\"true\"\nexport GIT_ORG_REPOSITORY=\"${{ github.repository }}\"\n[ \"${{ gi",
-    "If the root does not contain any built doc, add a redirect HTML file pointing\nto the main/stable version:\n\n```default\n<!DOCTYPE html>\n<html>\n  <head>\n    <meta http-equiv=\"refresh\" content=\"0; url=main/index.html\" />\n  </head>\n</html>\n```\n\n\nWith the shared action, this is not supported.\n",
-    "For In-organization references doctools, the doc shall target a specific version by suffixing\nthe target the version on the `interref_repos` variable, e.g.\n`interref_repos = ['pyadi-iio/dev', 'other-repo/v1.1']`.\n",
+    "A documentation page surrounded by icons, abstract.\n\n\nAnalog Devices Inc.\ndocumentation extensions, themes, and tools for multiple repositories in the\norganization.\n\nRead the Documentation guidelines for writing conventions and the directives\nand roles provided by Doctools.\nSee the Command line inte",
+    "How to do a release install, and a development install of Doctools.\n\nGuaranteed to work with Python 3.9 or newer and distributions released on or after\n20H1 (e.g., Ubuntu 20.04 LTS).\n",
+    "```bash\n~$ python3 -m venv venv\n~$ source venv/bin/activate# Ensure pip is newer than 23.0 (https://github.com/pypa/setuptools/issues/3269)\n~$ pip install pip --upgrade\n~$ pip install adi-doctools\n```\n\n\n```bash\n~$ pipx install adi-doctools\n```\n\n\n```bash\n~$ uvx --from adi-doctools adoc\n```\n\n\nTest it ",
+    "The tool includes a slim MCP to expose the CLIs. It simply teaches the LLM of\nthe tools available, analogous as a skill file. This methodology ensures the\ncontext window is not penalized.\n\nTo configure the MCP to your AI coding harness, first install with the MCP\nadd-in:\n\n```bash\n~$ python3 -m venv ",
+    "Installing packages at user level through pip is not always recommended,\ninstead, consider using a Python virtual environment (`python3-venv` on\nubuntu 22.04).\n\nTo create and activate the environment, do before the previous instructions:\n\n```bash\n~$ python3 -m venv .venv\n~$ source .venv/bin/activate",
+    "Beyond PyPi, the package is also stored as GitHub releases:\n\n- https://github.com/analogdevicesinc/doctools/releases/download/latest/adi-doctools.tar.gz\n  latest (commit at tag bump).\n- https://github.com/analogdevicesinc/doctools/releases/download/pre-release/adi-doctools.tar.gz\n  pre-release (main",
+    "An optional graphical user web interface is installed with:\n\n```bash\n~$ pip install 'adi-doctools[gui]'\n```\n\n\n```bash\n~$ pipx install 'adi-doctools[gui]'\n```\n\n\n```bash\n~$ uvx --from 'adi-doctools[gui]' adoc\n```\n\n\nSee Serve for more information.\n",
+    "There are two options for  Visual Studio Code support:\n\n- Doctools (\n  VSCode/\n  VSCodium):\n  A high level extension for most users.\n- Esbonio (\n  VSCode/\n  VSCodium):\n  A extensively developed for sphinx.\n\n\nDoctools provides support to LanguageTool for\ngrammar correction and GUI support for Sparse ",
+    "Setup the virtual environment first before opening the text editor, to\navoid triggering fallback behaviours.\n\nServe is able to generate Estobio pyproject.toml entry with (including\nSparse builds):\n\n```bash\n~/git-repo$ adoc serve --esbonio \\\n    --sparse docs/docs_guidelines docs/cli.rst | tee -a pyp",
+    "A Neovim plugin is available, install with\nlazy.nvim:\n\n```lua\n{\n  'analogdevicesinc/doctools',\n  branch = 'nvim',\n  ft = { 'rst', 'markdown' },\n  config = function()\n    require('adi-doctools').setup()\n  end,\n}\n```\n\n\nIt is also recommended to use the modern tree-sitter:\n\n```lua\n{\n  'nvim-treesitter/",
+    "Beyond the HTML harmonic theme, LaTeX support is available.\nThe LaTeX build is divided in two steps, the LaTeX files generation,\nand then the PDF generation.\nFor the LaTeX files generation, install `cairosvg` with `pip|pipx|uvx`.\n\nFor the LaTeX PDF generation, ci/Containerfile.latex provides\nall dep",
+    "Without the `tlmgr` util, most distros ship the same packages suffixed with\n`texlive-`, e.g., `wrapfig` -> `texlive-wrapfig`.\n\nIf you are adding support to LaTeX for a directive or role,\nsee 224f5755415c\nfor an example on how to add \u2018visitors\u2019 for `latex` builder.\n\nDue to unicode support, `latex_eng",
+    "Development install allows editing the source code and applying changes without\nreinstalling.\nAlso extends Serve to watch changes on the webpage source code\n(use \u2013dev/-r option to enable this).\n",
+    "If you care about the web scripts (js modules) and style sheets (sass),\ninstall `node.js`, `npm` and the `npm` packages below, if not, read this\nsection\u2019s last paragraph.\n\n> **Note**\n>\n> If the `npm` provided by your package manager is too old and updating with\n> `npm install npm -g` fails, consider",
+    "Fetch third-party fonts:\n\n```bash\n~$ ./ci/fetch-fonts.sh\n```\n",
+    "Finally, do a symbolic installation of this repo:\n\n```bash\n~$ pip install -e . --upgrade\n```\n\n\n> **Caution**\n>\n> If using a python virtual environment for the *requirements.txt* packages,\n> do this command with the virtual environment already activated.\n> Mixing pip packages inside and outside the v",
+    "Add to you lazyvim config the path to the branch `nvim`:\n\n```lua\n{\n  dir = '/path/to/doctools/nvim',\n  -- ...\n}\n```\n",
+    "To remove, either release or development, do:\n\n```bash\n~$ pip uninstall adi-doctools\n```\n",
+    "Doctools is the central piece for aggregating multiple documentations together,\nexpanding the standard hierarchical, mono-repo documentation configuration.\n\nThe content is organized in three levels:\n\n- repotoc: Listing of repositories in the same organization that contain\n  documentations.\n  In gene",
     "The Doctools bundles a command line interface called `adoc` meant to ease both\ncontinuous integration and local builds of the documentation.\n\nBelow, each command is briefly described, and it is worth noting that every\ncommand supports the `--help` option for quick lookup.\n\nSee MCP integration to lea",
     "Watches the docs and source code to rebuild it on edit.\nSimilar to `mkdocs serve`, `webpack serve`, `npm run start`, `hugo server`,\nand so on.\n\nThe webpage pools timestamp changes and commands on the `.dev-pool` file.\n\nTo launch a watched instance, do:\n\n```bash\n~$ cd /path/to/docs\n/path/to/docs$ ado",
     "Inspired on git sparse clones, it is possible to build only some parts of the\ndocumentation, for example:\n\n```bash\n# Include only learning/**/* and solutions/**/*\n~$ adoc serve --sparse learning solutions\n```\n\n\nThis is a critical feature to build large docs, ensuring snappy live reloads.\n",
@@ -48,23 +54,17 @@
     "Systemd can run the runner process directly in an isolated environment using\nLinux kernel namespaces. This eliminates the `conmon` intermediate process,\ngives systemd direct ownership of the runner PID, and integrates resource\nlimits into the unit, instead of using Podman/Docker equivalents.\n\nExport",
     "`MemoryMax=` and `CPUQuota=` require cgroup v2 controllers to be delegated\nto the user slice:\n\n```shell\n$ sudo mkdir -p /etc/systemd/system/user@.service.d\n$ cat <<EOF | sudo tee /etc/systemd/system/user@.service.d/delegate.conf\n$ [Service]\n$ Delegate=cpu cpuset io memory pids\n$ EOF\n$ sudo systemctl",
     "Instead of passing `runner_token`, you can also pass a `github_token` to\ngenerate the `runner_token` on demand. Using the `github_token` is the\nrecommended approach because during clean-up the original `runner_token` may\nhave expired already.\n\nAlternatively, you can mount a FIFO to `/var/run/secrets",
-    "How to do a release install, and a development install of Doctools.\n\nGuaranteed to work with Python 3.9 or newer and distributions released on or after\n20H1 (e.g., Ubuntu 20.04 LTS).\n",
-    "```bash\n~$ python3 -m venv venv\n~$ source venv/bin/activate# Ensure pip is newer than 23.0 (https://github.com/pypa/setuptools/issues/3269)\n~$ pip install pip --upgrade\n~$ pip install adi-doctools\n```\n\n\n```bash\n~$ pipx install adi-doctools\n```\n\n\n```bash\n~$ uvx --from adi-doctools adoc\n```\n\n\nTest it ",
-    "The tool includes a slim MCP to expose the CLIs. It simply teaches the LLM of\nthe tools available, analogous as a skill file. This methodology ensures the\ncontext window is not penalized.\n\nTo configure the MCP to your AI coding harness, first install with the MCP\nadd-in:\n\n```bash\n~$ python3 -m venv ",
-    "Installing packages at user level through pip is not always recommended,\ninstead, consider using a Python virtual environment (`python3-venv` on\nubuntu 22.04).\n\nTo create and activate the environment, do before the previous instructions:\n\n```bash\n~$ python3 -m venv .venv\n~$ source .venv/bin/activate",
-    "Beyond PyPi, the package is also stored as GitHub releases:\n\n- https://github.com/analogdevicesinc/doctools/releases/download/latest/adi-doctools.tar.gz\n  latest (commit at tag bump).\n- https://github.com/analogdevicesinc/doctools/releases/download/pre-release/adi-doctools.tar.gz\n  pre-release (main",
-    "An optional graphical user web interface is installed with:\n\n```bash\n~$ pip install 'adi-doctools[gui]'\n```\n\n\n```bash\n~$ pipx install 'adi-doctools[gui]'\n```\n\n\n```bash\n~$ uvx --from 'adi-doctools[gui]' adoc\n```\n\n\nSee Serve for more information.\n",
-    "There are two options for  Visual Studio Code support:\n\n- Doctools (\n  VSCode/\n  VSCodium):\n  A high level extension for most users.\n- Esbonio (\n  VSCode/\n  VSCodium):\n  A extensively developed for sphinx.\n\n\nDoctools provides support to LanguageTool for\ngrammar correction and GUI support for Sparse ",
-    "Setup the virtual environment first before opening the text editor, to\navoid triggering fallback behaviours.\n\nServe is able to generate Estobio pyproject.toml entry with (including\nSparse builds):\n\n```bash\n~/git-repo$ adoc serve --esbonio \\\n    --sparse docs/docs_guidelines docs/cli.rst | tee -a pyp",
-    "A Neovim plugin is available, install with\nlazy.nvim:\n\n```lua\n{\n  'analogdevicesinc/doctools',\n  branch = 'nvim',\n  ft = { 'rst', 'markdown' },\n  config = function()\n    require('adi-doctools').setup()\n  end,\n}\n```\n\n\nIt is also recommended to use the modern tree-sitter:\n\n```lua\n{\n  'nvim-treesitter/",
-    "Beyond the HTML harmonic theme, LaTeX support is available.\nThe LaTeX build is divided in two steps, the LaTeX files generation,\nand then the PDF generation.\nFor the LaTeX files generation, install `cairosvg` with `pip|pipx|uvx`.\n\nFor the LaTeX PDF generation, ci/Containerfile.latex provides\nall dep",
-    "Without the `tlmgr` util, most distros ship the same packages suffixed with\n`texlive-`, e.g., `wrapfig` -> `texlive-wrapfig`.\n\nIf you are adding support to LaTeX for a directive or role,\nsee 224f5755415c\nfor an example on how to add \u2018visitors\u2019 for `latex` builder.\n\nDue to unicode support, `latex_eng",
-    "Development install allows editing the source code and applying changes without\nreinstalling.\nAlso extends Serve to watch changes on the webpage source code\n(use \u2013dev/-r option to enable this).\n",
-    "If you care about the web scripts (js modules) and style sheets (sass),\ninstall `node.js`, `npm` and the `npm` packages below, if not, read this\nsection\u2019s last paragraph.\n\n> **Note**\n>\n> If the `npm` provided by your package manager is too old and updating with\n> `npm install npm -g` fails, consider",
-    "Fetch third-party fonts:\n\n```bash\n~$ ./ci/fetch-fonts.sh\n```\n",
-    "Finally, do a symbolic installation of this repo:\n\n```bash\n~$ pip install -e . --upgrade\n```\n\n\n> **Caution**\n>\n> If using a python virtual environment for the *requirements.txt* packages,\n> do this command with the virtual environment already activated.\n> Mixing pip packages inside and outside the v",
-    "Add to you lazyvim config the path to the branch `nvim`:\n\n```lua\n{\n  dir = '/path/to/doctools/nvim',\n  -- ...\n}\n```\n",
-    "To remove, either release or development, do:\n\n```bash\n~$ pip uninstall adi-doctools\n```\n",
+    "Doctools is developed to work offline, in a local server as a rolling release\n(e.g., on GitHub Pages) and versioned in a dedicated server with orchestration.\n",
+    "For offline and local server, a `make html` suffices to generate the\ndocumentation.\n\nTo serve the build in a local server, Python built-in server can be used:\n\n```bash\n~$ python -m http.server -d /path/to/docs/_build/html\n```\n\n\nOr with hot reload using Serve:\n\n```bash\n~$ adoc serve -d /path/to/docs\n",
+    "For either rolling release or versioned, you can use the shared actions.\n\nFor push to default branch and pull requests:\n\n```yaml\non:\n  push:\n    branches:\n      - main\n      - dev\n      - dev/*\n  pull_request:\n\njobs:\n  build-doc:\n    runs-on: ubuntu-latest\n\n    steps:\n    - uses: actions/checkout@v4",
+    "For a rolling release, a workflow file is used.\nWith GitHub Actions, the following workflow file is recommended:\n\n```yaml\non:\n  push:\n    branches:\n      - main\n  pull_request:\n\njobs:\n  build-doc:\n    runs-on: ubuntu-latest\n\n    steps:\n    - uses: actions/checkout@v4\n    - uses: actions/setup-python",
+    "The live versioned version requires additional orchestration than the\nRolling release.\n\nThe versions are described in `tags.json` file on the root path\nthat can take three formats: a plain string array, a fine-grained path\nmapping, or versions containing packages.\n\nBut first, store each version in s",
+    "The simple `tags.json` is a plain array with each version/path,\ne.g., `[\"v1.1\", \"v2.2\", \"main\", \"dev\", \"\"]`\n(an empty string means there is a built doc on the root and will be named\n`main (unstable)`).\nThe first tag will be labeled with `latest`.\n\n> **Tip**\n>\n> See this repo\u2019s .github/workflows/depl",
+    "The more elaborated option takes the following format:\n\n```json\n{\n  \"path\": [\"name\", \"label\"],\n  // ...\n}\n```\n\n\nFor example:\n\n```json\n{\n  \"main\": [\"main\", \"unstable\"],\n  \"v2.0.0\": [\"v2.0.0\", \"pre-release\"],\n  \"v1.2.1\": [\"v1.2.1\", \"latest\"],\n  \"v1.2.0\": [\"v1.2.0\", \"\"],\n  \"v1.1.7\": [\"v1.1.7\", \"\"],\n  \"",
+    "For SDKs containing multiple independently built packages per version, use\nstable package IDs to associate the same package across releases:\n\n```json\n{\n  \"dev\": {\n    \"label\": \"unstable\",\n    \"packages\": {\n      \"hats\": \"core\",\n      \"shirt\": [\"T-Shirt\", \"new\"],\n      \"pants\": \"\"\n    }\n  },\n  \"main\"",
+    "GitHub Pages does not support git lfs pointers. The tool is able to convert git\nlfs pointers into GitHub raw links\n(`https://media.githubusercontent.com/media/org/repo/branch/path/to/image`), with:\n\n```bash\nexport GIT_LFS_TO_LINKS=\"true\"\nexport GIT_ORG_REPOSITORY=\"${{ github.repository }}\"\n[ \"${{ gi",
+    "If the root does not contain any built doc, add a redirect HTML file pointing\nto the main/stable version:\n\n```default\n<!DOCTYPE html>\n<html>\n  <head>\n    <meta http-equiv=\"refresh\" content=\"0; url=main/index.html\" />\n  </head>\n</html>\n```\n\n\nWith the shared action, this is not supported.\n",
+    "For In-organization references doctools, the doc shall target a specific version by suffixing\nthe target the version on the `interref_repos` variable, e.g.\n`interref_repos = ['pyadi-iio/dev', 'other-repo/v1.1']`.\n",
     "The documentation is written in reStructuredText (reST) and built with Sphinx\nand Doctools for HTML and PDF output. For installation and build commands,\nsee Installing and Command line interface.\n\nSections marked sphinx work in any Sphinx documentation.\nSections marked doctools require `adi_doctools",
     "A `.rst` file is a reStructuredText document. In Sphinx, its source path\nwithout the extension is its document name (*docname*):\n`user-guide/setup.rst` becomes `user-guide/setup`. Document names are used in links and navigation.\n\nA page has a title, paragraphs, and sections, for example:\n\n```rst\n.. ",
     "Headings are marked by repeated characters. By convention, `=` is used\nfor titles and `-` for subtitles. The underline must be at least as long\nas the source heading.\nA heading creates a section and appears in the page\u2019s table of contents;\n`rubric` creates a visual heading without a section.\n",
@@ -149,8 +149,6 @@
     "> **Deprecated**\n>\n> Since this creates a permanent of influx of new roles to add,\n> vendor/supplier roles are deprecated, use absolute urls instead.\n\n\nThe vendor/supplier role creates links to the vendor\u2019s website, but are\ndeprecated.\n"
   ],
   "url": [
-    "fundamentals#documentation-hierarchical-structure",
-    "",
     "theme",
     "theme#sphinx-theme",
     "theme#shortcuts",
@@ -158,17 +156,25 @@
     "theme#metadata",
     "theme#direct-classes",
     "theme#doxygen-theme",
-    "deploy",
-    "deploy#local",
-    "deploy#github-pages-deployment",
-    "deploy#rolling-release",
-    "deploy#versioned",
-    "deploy#string-array-form",
-    "deploy#fine-grained-form",
-    "deploy#package-form",
-    "deploy#git-lfs",
-    "deploy#i-don-t-want-a-doc-at-the-root",
-    "deploy#how-do-i-cross-reference-a-specific-version",
+    "",
+    "install",
+    "install#release-install",
+    "install#mcp-integration",
+    "install#using-a-python-virtual-environment",
+    "install#github-release-archive",
+    "install#gui-support",
+    "install#vscode-vscodium-support",
+    "install#esbonio-tips",
+    "install#neovim-support",
+    "install#latex-support",
+    "install#useful-notes",
+    "install#development-install",
+    "install#install-the-web-compiler",
+    "install#fetch-third-party-resources",
+    "install#install-the-repository",
+    "install#id4",
+    "install#removing",
+    "fundamentals#documentation-hierarchical-structure",
     "cli",
     "cli#serve",
     "cli#sparse-builds",
@@ -197,23 +203,17 @@
     "ci#self-hosted-cluster",
     "ci#resource-quotas",
     "ci#runner-token-and-github-token",
-    "install",
-    "install#release-install",
-    "install#mcp-integration",
-    "install#using-a-python-virtual-environment",
-    "install#github-release-archive",
-    "install#gui-support",
-    "install#vscode-vscodium-support",
-    "install#esbonio-tips",
-    "install#neovim-support",
-    "install#latex-support",
-    "install#useful-notes",
-    "install#development-install",
-    "install#install-the-web-compiler",
-    "install#fetch-third-party-resources",
-    "install#install-the-repository",
-    "install#id4",
-    "install#removing",
+    "deploy",
+    "deploy#local",
+    "deploy#github-pages-deployment",
+    "deploy#rolling-release",
+    "deploy#versioned",
+    "deploy#string-array-form",
+    "deploy#fine-grained-form",
+    "deploy#package-form",
+    "deploy#git-lfs",
+    "deploy#i-don-t-want-a-doc-at-the-root",
+    "deploy#how-do-i-cross-reference-a-specific-version",
     "docs_guidelines",
     "docs_guidelines#writing-a-page",
     "docs_guidelines#headings",
@@ -299,13 +299,6 @@
   ],
   "hierarchy": [
     [
-      "Fundamentals",
-      "Documentation hierarchical structure"
-    ],
-    [
-      "Documentation"
-    ],
-    [
       "Available themes"
     ],
     [
@@ -337,55 +330,93 @@
       "Doxygen theme"
     ],
     [
-      "Documentation deployment"
+      "Documentation"
     ],
     [
-      "Documentation deployment",
-      "Local"
+      "Installing"
     ],
     [
-      "Documentation deployment",
-      "GitHub Pages deployment"
+      "Installing",
+      "Release install"
     ],
     [
-      "Documentation deployment",
-      "GitHub Pages deployment",
-      "Rolling release"
+      "Installing",
+      "Release install",
+      "MCP integration"
     ],
     [
-      "Documentation deployment",
-      "GitHub Pages deployment",
-      "Versioned"
+      "Installing",
+      "Release install",
+      "Using a Python virtual environment"
     ],
     [
-      "Documentation deployment",
-      "GitHub Pages deployment",
-      "String array form"
+      "Installing",
+      "Release install",
+      "GitHub release archive"
     ],
     [
-      "Documentation deployment",
-      "GitHub Pages deployment",
-      "Fine-grained form"
+      "Installing",
+      "Release install",
+      "GUI support"
     ],
     [
-      "Documentation deployment",
-      "GitHub Pages deployment",
-      "Package form"
+      "Installing",
+      "Release install",
+      "VScode/VScodium support"
     ],
     [
-      "Documentation deployment",
-      "GitHub Pages deployment",
-      "Git LFS"
+      "Installing",
+      "Release install",
+      "VScode/VScodium support",
+      "Esbonio tips"
     ],
     [
-      "Documentation deployment",
-      "Further notes",
-      "I don\u2019t want a doc at the root"
+      "Installing",
+      "Release install",
+      "Neovim support"
     ],
     [
-      "Documentation deployment",
-      "Further notes",
-      "How do I cross-reference a specific version?"
+      "Installing",
+      "Release install",
+      "LaTeX support"
+    ],
+    [
+      "Installing",
+      "Release install",
+      "LaTeX support",
+      "Useful notes"
+    ],
+    [
+      "Installing",
+      "Development install"
+    ],
+    [
+      "Installing",
+      "Development install",
+      "Install the web compiler"
+    ],
+    [
+      "Installing",
+      "Development install",
+      "Fetch third-party resources"
+    ],
+    [
+      "Installing",
+      "Development install",
+      "Install the repository"
+    ],
+    [
+      "Installing",
+      "Development install",
+      "Neovim support"
+    ],
+    [
+      "Installing",
+      "Removing"
+    ],
+    [
+      "Fundamentals",
+      "Documentation hierarchical structure"
     ],
     [
       "Command line interface"
@@ -513,86 +544,55 @@
       "Runner token and GitHub token"
     ],
     [
-      "Installing"
+      "Documentation deployment"
     ],
     [
-      "Installing",
-      "Release install"
+      "Documentation deployment",
+      "Local"
     ],
     [
-      "Installing",
-      "Release install",
-      "MCP integration"
+      "Documentation deployment",
+      "GitHub Pages deployment"
     ],
     [
-      "Installing",
-      "Release install",
-      "Using a Python virtual environment"
+      "Documentation deployment",
+      "GitHub Pages deployment",
+      "Rolling release"
     ],
     [
-      "Installing",
-      "Release install",
-      "GitHub release archive"
+      "Documentation deployment",
+      "GitHub Pages deployment",
+      "Versioned"
     ],
     [
-      "Installing",
-      "Release install",
-      "GUI support"
+      "Documentation deployment",
+      "GitHub Pages deployment",
+      "String array form"
     ],
     [
-      "Installing",
-      "Release install",
-      "VScode/VScodium support"
+      "Documentation deployment",
+      "GitHub Pages deployment",
+      "Fine-grained form"
     ],
     [
-      "Installing",
-      "Release install",
-      "VScode/VScodium support",
-      "Esbonio tips"
+      "Documentation deployment",
+      "GitHub Pages deployment",
+      "Package form"
     ],
     [
-      "Installing",
-      "Release install",
-      "Neovim support"
+      "Documentation deployment",
+      "GitHub Pages deployment",
+      "Git LFS"
     ],
     [
-      "Installing",
-      "Release install",
-      "LaTeX support"
+      "Documentation deployment",
+      "Further notes",
+      "I don\u2019t want a doc at the root"
     ],
     [
-      "Installing",
-      "Release install",
-      "LaTeX support",
-      "Useful notes"
-    ],
-    [
-      "Installing",
-      "Development install"
-    ],
-    [
-      "Installing",
-      "Development install",
-      "Install the web compiler"
-    ],
-    [
-      "Installing",
-      "Development install",
-      "Fetch third-party resources"
-    ],
-    [
-      "Installing",
-      "Development install",
-      "Install the repository"
-    ],
-    [
-      "Installing",
-      "Development install",
-      "Neovim support"
-    ],
-    [
-      "Installing",
-      "Removing"
+      "Documentation deployment",
+      "Further notes",
+      "How do I cross-reference a specific version?"
     ],
     [
       "Documentation guidelines"
