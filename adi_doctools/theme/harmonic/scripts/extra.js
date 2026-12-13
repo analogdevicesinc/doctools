@@ -9,8 +9,10 @@ import { Zoom } from './zoom.js'
 import { Domain } from './domain.js'
 import { LLM } from './llm.js'
 import { Footer } from './footer.js'
+import { Service } from './service.js'
 
 export default function Extra (){
+  new Service(app)
   new Polyfill(app)
   let on_ready = () => {
     new Links(app)
