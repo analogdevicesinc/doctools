@@ -1,0 +1,128 @@
+{
+  "text": [
+    "> **Attention**\n>\n> Work-in-progress, not all content available at the\n> wiki\n> has been imported yet.\n\n\nSoftware, documentation and reference designs for Analog Devices\nproducts.\n\nThe System Level documentation provides developers using Analog Devices\nproducts with software and documentation, inclu",
+    "Reference Designs\n\nReference designs combining mixed signal hardware, software and\nalgorithms.\n\nProducts\n\nEvaluation boards, embedded processors and lab tools for hardware\ndevelopment.\n\nADC Platforms\n\nIntegrated evaluation and demonstration platforms for data converter\nsystems.\n\nApplication Software",
+    "Kuiper\n\nDebian-based Linux distribution with tools and drivers for evaluation\nhardware.\n\nKernel and devicetrees\n\nBuild guides for the Linux kernel and devicetrees across supported\nplatforms.\n\nLinux drivers\n\nLinux kernel drivers for connecting devices and accessing their\nfunctionality.\n\nSoftware\n\nLib",
+    "Tutorials & Workshops\n\nHands-on tutorials and workshops covering mixed signal basics and\nsystem design.\n\nUniversity Program\n\nLearning tools and practical courses for the next generation of design\nengineers.\n",
+    "> **Attention**\n>\n> This is a work in progress\n",
+    "This document provides a practical introduction to signal\u2011processing concepts\nusing the **AD4080**, the **ADALM2000**, and the **MMSC\nboard**. It combines theoretical explanations with interactive Python scripts\nto demonstrate frequency\u2011domain analysis, oversampling, digital filtering, and\nnoise beh",
+    "To run the **sampling frequency detection (Fs Detect) script**, begin by\npowering up both the **ADALM2000** and the **MMSC board** equipped with the\n**MAX32666FTHR microcontroller**.\n\nConnect the **W1** output from the ADALM2000 to the **negative input (IN\u2013)** on\nconnector **P17** of the MMSC board.",
+    "To run the **frequency sweep script**, begin by connecting the **ADALM2000** and\nthe **AD4080 evaluation board** to your computer. Ensure that the correct USB\ninterfaces and serial communication ports are specified in the script arguments.\nThe front\u2011end sampling frequency must match the rotary switc",
+    "To run the **AD4080 sink script**, begin by connecting the **ADALM2000** and the\n**AD4080 evaluation board**. Ensure the correct USB and serial communication\nports are selected.\n\nOnce the script is launched, configure:\n\n- **Fundamental frequency**\n- **Signal amplitude (dBFS)**\n\n\n**Tab to change para",
+    "To run the **Interactive Sinc Folding** script, connect the ADALM2000 and AD4080\nevaluation board. Select the appropriate serial port and LibIIO URI.\n\nThe interface allows real\u2011time adjustment of:\n\n- **Decimation ratio (OSR)**\n- **Digital filter type**\n- **Noise bandwidth**\n- **Noise spectral densit",
+    "To run the **noise bandwidth sweep script**, connect the ADALM2000 and AD4080 and\nverify the front-end sampling frequency.\n\nThe script increments noise bandwidth from DC, captures ADC samples, removes DC offset, and\ncomputes RMS noise using the standard deviation.Thegraphical interface will launch a",
+    "The **Fast Fourier Transform (FFT)** converts time\u2011domain samples into a\nfrequency\u2011domain representation, revealing sinusoidal components, harmonics,\nand noise.\n\nThe frequency resolution is:\n\n\\(\\Delta f = \\frac{f_s}{N}\\)\n\nThe frequency represented by bin \\(k\\) is:\n\n\\(f_k = \\frac{k}{N} \\cdot f_s\\)\n\nI",
+    "Oversampling ADCs use sinc\u2011based digital decimation filters with repeating lobes\nand nulls. As the output rate is reduced, energy outside the baseband folds back\naccording to the sinc filter response, producing predictable spectral shaping.\n\nHigher\u2011order sinc filters provide stronger attenuation but",
+    "Wideband noise is spectrally shaped by sinc filters before integration.\nThe observed RMS noise depends on the magnitude\u2011squared filter response and the\neffective noise bandwidth.\n\nExamining integrated noise behavior reveals how oversampling, filter selection,\nand decimation affect noise performance.",
+    "The scripts implement FFT\u2011based spectral analysis, frequency sweeping, and noise\nintegration using consistent assumptions about sampling frequency, decimation,\nand normalization.\n\n- DC offsets are removed before noise calculation\n- RMS noise is computed using standard deviation\n- Analytical referenc",
+    "For support related to hardware setup, script execution, or data interpretation:\n\n- Review the script repository documentation\n- Consult the AD4080, ADALM2000, and MMSC user manuals\n- Contact your Analog Devices applications support representative\n\n\nDocumentation authored by Raya Norelle Mangahas, S",
+    "- Signal Processing Concepts with ADALM-MMSC\n"
+  ],
+  "url": [
+    "",
+    "#apps-solutions",
+    "#firmware-software",
+    "#learning",
+    "learning/sp_concepts_with_mmsc",
+    "learning/sp_concepts_with_mmsc#overview",
+    "learning/sp_concepts_with_mmsc#using-the-detect-sample-frequency-script",
+    "learning/sp_concepts_with_mmsc#using-the-frequency-sweep-script",
+    "learning/sp_concepts_with_mmsc#using-the-ad4080-sink-script",
+    "learning/sp_concepts_with_mmsc#using-the-interactive-sinc-folding-script",
+    "learning/sp_concepts_with_mmsc#using-the-noise-sweep-script",
+    "learning/sp_concepts_with_mmsc#fft-fundamentals",
+    "learning/sp_concepts_with_mmsc#sinc-folding-concepts",
+    "learning/sp_concepts_with_mmsc#integrated-noise-in-oversampled-adcs",
+    "learning/sp_concepts_with_mmsc#developer-guide",
+    "learning/sp_concepts_with_mmsc#help-and-support",
+    "learning#workshops"
+  ],
+  "hierarchy": [
+    [
+      "System Level Documentation"
+    ],
+    [
+      "System Level Documentation",
+      "Apps & Solutions"
+    ],
+    [
+      "System Level Documentation",
+      "Firmware & Software"
+    ],
+    [
+      "System Level Documentation",
+      "Learning"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "Signal Processing Concepts with ADALM-MMSC"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "Signal Processing Concepts with ADALM-MMSC",
+      "Overview"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "Signal Processing Concepts with ADALM-MMSC",
+      "User Guides",
+      "Using the Detect Sample Frequency Script"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "Signal Processing Concepts with ADALM-MMSC",
+      "User Guides",
+      "Using the Frequency Sweep Script"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "Signal Processing Concepts with ADALM-MMSC",
+      "User Guides",
+      "Using the AD4080 Sink Script"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "Signal Processing Concepts with ADALM-MMSC",
+      "User Guides",
+      "Using the Interactive Sinc Folding Script"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "Signal Processing Concepts with ADALM-MMSC",
+      "User Guides",
+      "Using the Noise Sweep Script"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "Signal Processing Concepts with ADALM-MMSC",
+      "Developer Overview",
+      "FFT Fundamentals"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "Signal Processing Concepts with ADALM-MMSC",
+      "Developer Overview",
+      "Sinc Folding Concepts"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "Signal Processing Concepts with ADALM-MMSC",
+      "Developer Overview",
+      "Integrated Noise in Oversampled ADCs"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "Signal Processing Concepts with ADALM-MMSC",
+      "Developer Guide"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "Signal Processing Concepts with ADALM-MMSC",
+      "Help and Support"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "Workshops"
+    ]
+  ]
+}
