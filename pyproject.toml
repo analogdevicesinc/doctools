@@ -39,8 +39,6 @@ dynamic = ["version"]
 
 pdf = [
     "cairosvg",
-    # Image sizes for adoc misc zensical-to-latex
-    "Pillow",
 ]
 
 gui = [

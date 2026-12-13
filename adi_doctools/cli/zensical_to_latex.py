@@ -7,6 +7,7 @@ import math
 import os
 import re
 import shutil
+import struct
 import subprocess
 import sys
 from dataclasses import dataclass
@@ -136,6 +137,44 @@ def fonts_tex():
         '\\setmainfont{Inter}', '\\setmainfont{Inter}[Scale=MatchLowercase]')
 
 
+def pixel_size(data):
+    """(width, height) in pixels from the header of a PNG, GIF, JPEG or WebP
+    file, or None if unrecognized."""
+    if data.startswith(b'\x89PNG\r\n\x1a\n') and data[12:16] == b'IHDR':
+        return struct.unpack('>II', data[16:24])
+    if data[:6] in (b'GIF87a', b'GIF89a'):
+        return struct.unpack('<HH', data[6:10])
+    if data[:4] == b'RIFF' and data[8:12] == b'WEBP':
+        kind = data[12:16]
+        if kind == b'VP8X':
+            return (int.from_bytes(data[24:27], 'little') + 1,
+                    int.from_bytes(data[27:30], 'little') + 1)
+        if kind == b'VP8L' and data[20] == 0x2f:
+            bits = int.from_bytes(data[21:25], 'little')
+            return (bits & 0x3fff) + 1, ((bits >> 14) & 0x3fff) + 1
+        if kind == b'VP8 ' and data[23:26] == b'\x9d\x01\x2a':
+            w, h = struct.unpack('<HH', data[26:30])
+            return w & 0x3fff, h & 0x3fff
+        return None
+    if data.startswith(b'\xff\xd8'):
+        i = 2
+        while i + 9 < len(data):
+            if data[i] != 0xff:
+                i += 1
+                continue
+            marker = data[i + 1]
+            if marker == 0xff:
+                i += 1
+            elif marker == 0x01 or 0xd0 <= marker <= 0xd9:
+                i += 2
+            elif marker in (0xc4, 0xc8, 0xcc) or not 0xc0 <= marker <= 0xcf:
+                i += 2 + struct.unpack('>H', data[i + 2:i + 4])[0]
+            else:
+                h, w = struct.unpack('>HH', data[i + 5:i + 9])
+                return w, h
+    return None
+
+
 def image_size(source):
     """(share of the text width, height in inches) for a raster image, from
     its pixel size at IMAGE_DPI and up to 90% of the text width, or None.
@@ -143,11 +182,13 @@ def image_size(source):
     if source.suffix.lower() not in ('.png', '.jpg', '.jpeg', '.gif', '.webp'):
         return None
     try:
-        from PIL import Image
-        with Image.open(source) as im:
-            px_w, px_h = im.size
-    except (ImportError, OSError):
+        with open(source, 'rb') as f:
+            size = pixel_size(f.read(1 << 16))
+    except (OSError, struct.error, IndexError):
         return None
+    if not size or not size[0] or not size[1]:
+        return None
+    px_w, px_h = size
     share = min(px_w / IMAGE_DPI / TEXT_WIDTH_IN, 0.9)
     return share, share * TEXT_WIDTH_IN * px_h / px_w
 
