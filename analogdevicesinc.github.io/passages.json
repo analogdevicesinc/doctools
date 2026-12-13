@@ -1,5 +1,6 @@
 {
   "text": [
+    "There is no cache for this page.\n",
     "## Open code, ship faster.\n\n\nExplore our open source solutions to build with confidence.\n",
     "Games\n\nQuick games in the ADI Arcade\n",
     "View all\n",
@@ -7,6 +8,7 @@
     "Open source is a shared effort, we support the projects that help us\nbuild, test, and collaborate.\n\nSilver sponsor \u00b7 2026\n\nlabgrid\n\nFrom quick hardware tests to continuous testing.\n\nlabgrid is an embedded board control python library with a focus on\ntesting, development and general automation. It in"
   ],
   "url": [
+    "offline",
     "",
     "#games",
     "#evaluation-boards",
@@ -14,6 +16,9 @@
     "#sponsoring"
   ],
   "hierarchy": [
+    [
+      "You\u2019re offline"
+    ],
     [
       "ADI Open Source"
     ],
