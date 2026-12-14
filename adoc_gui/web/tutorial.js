@@ -6,7 +6,7 @@ import { ABOUT } from './insert.js'
 // The drawings use three colours, as the ones of the toolbar: the text
 // (i-text), the markup (i-box, i-mark) and what is pointed at (i-name)
 const line = (x, y, width, name = 'i-text', height = 4) =>
-  `<rect class="${name}" x="${x}" y="${y}" width="${width}" height="${height}" rx="${height / 2}"/>`
+  `<rect class="${name}" x="${x}" y="${y}" width="${width}" height="${height}" rx="${Math.min(width, height) / 2}"/>`
 const box = (x, y, width, height, rx = 6, name = 'i-box') =>
   `<rect class="${name}" x="${x}" y="${y}" width="${width}" height="${height}" rx="${rx}"/>`
 
@@ -14,10 +14,10 @@ const box = (x, y, width, height, rx = 6, name = 'i-box') =>
 // as code
 export const SLIDES = [
   {
-    title: 'Write the document, not the markup',
+    title: 'Write the page, not the markup',
     text: [
-      'The page in the middle is your document, as it will be read. Type in it as in a word processor: the reStructuredText, or the Markdown, is written for you, and saved as you type.',
-      'The files are at the left. The source, the live view, the references and the changes are at the right.'
+      'The middle pane is your document as readers will see it. Type as you would in a word processor. The reStructuredText or Markdown is written for you and saved as you go.',
+      'Files are on the left. Source, live view, references and changes are on the right.'
     ],
     icon: box(14, 16, 50, 88, 6, 'i-panel') + line(22, 28, 30) + line(22, 40, 24) + line(22, 52, 28) +
       box(74, 10, 96, 100) + line(84, 24, 52, 'i-mark', 7) + line(84, 42, 76) + line(84, 54, 70) + line(84, 66, 76) +
@@ -25,29 +25,29 @@ export const SLIDES = [
       box(180, 16, 46, 88, 6, 'i-panel') + line(188, 28, 22, 'i-mark') + line(188, 40, 30) + line(188, 52, 26) + line(188, 64, 30)
   },
   {
-    title: 'Blocks and inline: directives and roles',
+    title: 'Directives and roles',
     text: [
-      'A directive is a block: a note, a figure, code, a table. Its name and its argument come first, its options below them, then its content.',
-      'A role is inline, in the text: a reference, a link, keys to press. Add them with Directive, Role and Table in the toolbar.'
+      'A directive is a block, like a note, a figure, code or a table. Its name and argument go first, then its options, then its content.',
+      'A role sits inside the text, like a reference, a link or a key to press. Use Directive, Role and Table in the toolbar to add them.'
     ],
     icon: `<g transform="translate(34 24) scale(1.5)">${ABOUT.directive.icon}</g>` +
       `<g transform="translate(134 24) scale(1.5)">${ABOUT.role.icon}</g>`
   },
   {
-    title: 'Headings, lists, and the keys',
+    title: 'Headings, lists and shortcuts',
     text: [
-      'The selector of the toolbar makes a line a heading. `* ` or `#. ` starts a list, `Tab` nests an item. `Ctrl+B`, `Ctrl+I` and `Ctrl+E` are bold, italic and literal.',
-      '`Enter` on the empty line at the end of a block leaves it; `Backspace` right after a block removes it. `Ctrl+Z` brings anything back.'
+      'Pick a heading level in the toolbar. Start a line with `* ` or `#. ` for a list, and press `Tab` to nest an item. `Ctrl+B`, `Ctrl+I` and `Ctrl+E` make text bold, italic or literal.',
+      'Press `Enter` on the empty last line of a block to leave it, or `Backspace` just after a block to remove it. `Ctrl+Z` undoes anything.'
     ],
     icon: box(40, 10, 160, 100) + line(54, 24, 70, 'i-mark', 8) + line(54, 44, 120) + line(54, 56, 96) +
       `<circle class="i-mark" cx="58" cy="74" r="3"/><circle class="i-mark" cx="58" cy="88" r="3"/>` +
       line(68, 72, 84) + line(68, 86, 52) + line(124, 83, 3, 'i-name', 10)
   },
   {
-    title: 'Build, and see the page',
+    title: 'Build and preview',
     text: [
-      'Build, at the top right, builds the documentation and builds it again as you type. The Live view tab shows the built page, and follows where you are.',
-      'The warnings of the build are written below the block they are about.'
+      'Build, at the top right, builds the docs and rebuilds them as you type. The Live view tab shows the result and follows your caret.',
+      'Build warnings appear under the block they refer to.'
     ],
     icon: box(22, 40, 58, 40, 8, 'i-fill') + `<path class="i-on" d="M45 50v20l16-10z"/>` +
       `<path class="i-text" d="M90 58h22v-7l12 9-12 9v-7H90z"/>` +
@@ -55,10 +55,10 @@ export const SLIDES = [
       line(144, 66, 56) + `<path class="i-name" d="M150 80l7 12h-14z"/>` + line(162, 84, 44, 'i-name', 3)
   },
   {
-    title: 'Completion, and what a reference points to',
+    title: 'Completion and references',
     text: [
-      'While the documentation is built, type `:` for a role or `.. ` for a directive: a menu completes them, and their targets. The options of a directive are chosen the same way.',
-      'A card shows what a reference points to, in the menu and on the pointer. The References tab lists everything that can be referenced: a click writes it.'
+      'Once the docs are built, type `:` for a role or `.. ` for a directive to get a menu of names and targets. Directive options complete the same way.',
+      'Hover a reference, or pick one in the menu, to see what it points to. The References tab lists every target, and clicking one inserts it.'
     ],
     icon: line(20, 22, 40) + box(66, 15, 58, 18, 9) + line(74, 22, 10, 'i-name') + line(88, 22, 28, 'i-mark') +
       line(127, 18, 3, 'i-name', 12) +
@@ -69,8 +69,8 @@ export const SLIDES = [
   {
     title: 'Spelling and grammar',
     text: [
-      'The mistakes of the prose are underlined: red for the spelling, blue for the grammar. The right click on one shows its corrections.',
-      'The selector at the left of the toolbar picks where it is checked: on this machine, by the LanguageTool service, or not at all.'
+      'Spelling mistakes are underlined in red and grammar in blue. Right-click one to see suggestions.',
+      'The selector on the left of the toolbar sets where text is checked: on this machine, on the LanguageTool service, or not at all.'
     ],
     icon: box(40, 10, 160, 100) + line(54, 26, 40) + line(100, 26, 34) + line(140, 26, 44) +
       `<path class="i-wavy i-red" d="M100 36q4-5 8 0t8 0 8 0 8 0"/>` +
@@ -79,10 +79,10 @@ export const SLIDES = [
       box(96, 70, 92, 32, 5, 'i-panel') + line(104, 78, 46, 'i-mark') + line(104, 90, 62)
   },
   {
-    title: 'Files, and what changed',
+    title: 'Files and changes',
     text: [
-      'The right click on a file renames, moves or deletes it; the `+` makes a new one. Check folders to build only those, which is faster.',
-      'In a git repository, bars beside the page show what changed since the last commit. The Changes tab stages the changes and commits them.'
+      'Right-click a file to rename, move or delete it, or use `+` for a new one. Tick folders to build only those, which is faster.',
+      'In a git repository, bars next to the page mark changed lines. The toolbar switch shows draft or staged changes, and the Changes tab stages and commits them.'
     ],
     icon: box(18, 14, 84, 92, 6, 'i-panel') + line(28, 28, 36, 'i-mark') + line(36, 42, 44) + line(36, 56, 38) +
       line(36, 70, 48) + line(88, 55, 6, 'i-name', 6) + line(88, 69, 6, 'i-green', 6) +
@@ -162,7 +162,9 @@ export function tutorial(dialog, onClose = () => {}) {
       slide.inert = i !== index
     })
     back.style.visibility = index ? 'visible' : 'hidden'
-    next.textContent = index === SLIDES.length - 1 ? 'Start writing' : 'Next'
+    const last = index === SLIDES.length - 1
+    next.textContent = last ? 'Start writing' : 'Next'
+    next.classList.toggle('last', last)
   }
   const nearest = () => Math.max(Math.min(Math.round(track.scrollLeft / Math.max(track.clientWidth, 1)), SLIDES.length - 1), 0)
   // Sliding to a panel that was asked for: the buttons already say it
