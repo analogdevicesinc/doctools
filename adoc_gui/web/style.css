@@ -249,6 +249,27 @@ body {
 .add-button:hover { background: color-mix(in srgb, var(--on-surface) 8%, transparent); }
 .add-button:focus-visible { outline: 2px solid var(--primary); outline-offset: -2px; }
 .add-button[aria-expanded='true'] { color: var(--primary); background: var(--secondary-container); }
+.git-mode {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  height: 32px;
+  padding: 0 4px 0 8px;
+  border: 0;
+  border-radius: var(--radius-small);
+  font: 500 14px/20px var(--font);
+  color: var(--on-surface-variant);
+  background: none;
+  cursor: pointer;
+}
+.git-mode[hidden] { display: none; }
+.git-mode:hover { background: color-mix(in srgb, var(--on-surface) 8%, transparent); }
+.git-mode:focus-visible { outline: 2px solid var(--primary); outline-offset: -2px; }
+.git-mode > svg { width: 20px; height: 20px; fill: currentColor; }
+.git-mode-options { display: flex; padding: 2px; border: 1px solid var(--outline-variant); border-radius: var(--radius-small); }
+.git-mode-options span { padding: 0 8px; border-radius: calc(var(--radius-small) - 2px); font: 500 12px/20px var(--font); }
+.git-mode[aria-checked='false'] [data-mode='draft'] { color: var(--on-surface); background: var(--surface-container-highest); }
+.git-mode[aria-checked='true'] [data-mode='staged'] { color: var(--primary); background: var(--secondary-container); }
 
 .picker {
   position: fixed;
@@ -1847,8 +1868,8 @@ body.inspect .page .add-tab { opacity: 1; }
 
 /* Git ---------------------------------------------------------------------------- */
 
-:root { --git-added: #2e9e6f; --git-changed: #0067b9; --git-deleted: #c81a28; }
-:root.dark { --git-added: #6fcea6; --git-changed: #92befc; --git-deleted: #ffa3ab; }
+:root { --git-added: #2e9e6f; --git-changed: #b07800; --git-deleted: #c81a28; }
+:root.dark { --git-added: #6fcea6; --git-changed: #f2c14e; --git-deleted: #ffa3ab; }
 
 /* What changed since the last commit: bars at the right of the blocks of the
    page, and of the lines of the source */
@@ -1903,6 +1924,10 @@ body.inspect .page .add-tab { opacity: 1; }
 #source .cm-line.m-git-added { background-image: linear-gradient(to right, var(--git-added) 3px, transparent 3px); }
 #source .cm-line.m-git-changed { background-image: linear-gradient(to right, var(--git-changed) 3px, transparent 3px); }
 #source .cm-line.m-git-deleted { background-image: linear-gradient(to bottom, var(--git-deleted) 2px, transparent 2px); background-size: 12px 100%; }
+/* The staged changes: blue, as is what is committed */
+body.git-staged .git-bar.added, body.git-staged .git-bar.changed { background: var(--primary); }
+body.git-staged #source .cm-line.m-git-added,
+body.git-staged #source .cm-line.m-git-changed { background-image: linear-gradient(to right, var(--primary) 3px, transparent 3px); }
 
 /* The files that changed, and the folders they are in */
 .git-mark { flex: none; margin-left: auto; font: 600 11px/16px var(--mono); color: var(--git-changed); }

@@ -23,7 +23,7 @@ import { optionChoices, optionSpec, FLAG } from './directives.js'
 import { SparseSelection } from './sparse.js'
 import { ContextMenu } from './contextmenu.js'
 import { proseOf, sourceRange } from './grammar.js'
-import { lineChanges } from './gitdiff.js'
+import { modeChanges } from './gitdiff.js'
 import { renderTree, foldersOf, ancestorsOf, askName, filePath, folderOf, suffixOf } from './nav.js'
 
 const SAVE_DELAY_MS = 400
@@ -65,7 +65,7 @@ const state = {
   tab: 'source',
   // What git knows: { available, branch, files, head }, head: the text of
   // the open file in the last commit
-  git: { available: false, branch: null, files: {}, head: null },
+  git: { available: false, branch: null, files: {}, head: null, index: null },
   composing: undefined
 }
 
@@ -1228,7 +1228,7 @@ async function loadGit() {
   if (run !== gitRun || path !== state.path) return
   state.git = {
     available: Boolean(answer.available), branch: answer.branch ?? null, files: answer.files ?? {},
-    head: answer.head ?? null, staged: Boolean(answer.staged)
+    head: answer.head ?? null, index: answer.index ?? null, staged: Boolean(answer.staged)
   }
   hunks = changes ?? hunks
   gitCache = undefined
@@ -1240,6 +1240,7 @@ async function loadGit() {
   document.getElementById('commit-do').disabled = !state.git.staged
   document.getElementById('commit-title').textContent = state.git.staged ? 'Commit the staged changes' : 'Stage changes to commit them'
   document.querySelector('.tab[data-tab=changes]').hidden = !state.git.available
+  gitModeGroup.hidden = gitModeGroup.previousElementSibling.hidden = !state.git.available
   if (state.tab === 'changes') loadChanges()
 }
 
@@ -1387,14 +1388,35 @@ async function loadHunks(path) {
   return [...of(answer.unstaged, false), ...of(answer.staged, true)]
 }
 
-// The lines that changed, kept until the source or the commit changes
+// The changes that are shown, the ones not staged yet or the staged ones:
+// both at once are the same bars
+const gitModeGroup = document.getElementById('git-mode')
+let gitStaged = localStorage.getItem('doctools.git-mode') === 'staged'
+function setGitMode(staged) {
+  gitStaged = staged
+  localStorage.setItem('doctools.git-mode', staged ? 'staged' : 'draft')
+  showGitMode()
+  gitCache = undefined
+  hidePeek(false)
+  renderBackdrop()
+  showGitMarks()
+}
+function showGitMode() {
+  gitModeGroup.setAttribute('aria-checked', String(gitStaged))
+  document.body.classList.toggle('git-staged', gitStaged)
+}
+gitModeGroup.addEventListener('click', () => setGitMode(!gitStaged))
+showGitMode()
+
+// The lines that changed, kept until the source, the commit, the index or
+// the mode changes
 let gitCache
 function gitChanges() {
-  const { head } = state.git
-  if (head === null || head === undefined) return undefined
-  if (gitCache?.source !== state.source || gitCache?.head !== head)
+  const { head, index } = state.git
+  if (gitCache?.source !== state.source || gitCache?.head !== head || gitCache?.index !== index)
     // As the file is saved: the spaces at the end of the lines are not changes
-    gitCache = { source: state.source, head, changes: lineChanges(head, withoutTrailing(state.source, isMarkdown())) }
+    gitCache = { source: state.source, head, index,
+      changes: modeChanges(head, index, withoutTrailing(state.source, isMarkdown()), gitStaged) }
   return gitCache.changes
 }
 
@@ -1505,8 +1527,7 @@ let peekKey
 // from, to: the lines of the file, from 1
 function hunkAt(from, to) {
   // A removed line is between two lines: the change ends or starts there
-  return hunks.find(h => !h.staged && h.start <= to + 1 && h.end >= from - 1) ??
-    hunks.find(h => h.staged && h.start <= to + 1 && h.end >= from - 1)
+  return hunks.find(h => h.staged === gitStaged && h.start <= to + 1 && h.end >= from - 1)
 }
 
 // anchor: the rectangle of the bar on the screen; side: where the change
@@ -3094,7 +3115,7 @@ function show(file) {
   // The last commit of the file before is not the one of this file: no
   // changes are shown until git answers for it
   gitRun++
-  state.git = { ...state.git, head: null }
+  state.git = { ...state.git, head: null, index: null }
   hunks = []
   gitCache = undefined
   setSource(file.text)

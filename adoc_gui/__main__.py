@@ -251,6 +251,7 @@ def make_handler(first: Path, root: Path, docs: Docs, repo: Git | None = None):
                 if query.get('path'):
                     file = resolve(query['path'][0])
                     answer['head'] = repo.head(file) if file else None
+                    answer['index'] = repo.index(file) if file else None
                 return self.reply_json(200, answer)
             if path == '/api/git/log':
                 if not self.allowed():

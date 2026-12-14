@@ -261,6 +261,16 @@ class Git:
             return None
         return git(self.top, 'show', f'HEAD:{relative}')
 
+    def index(self, file: Path) -> str | None:
+        """The text of the file as it is staged, None when it is not."""
+        if not self.top:
+            return None
+        try:
+            relative = self._relative(file)
+        except ValueError:
+            return None
+        return git(self.top, 'show', f':{relative}')
+
     def log(self, limit: int = 50) -> list[dict]:
         """The last commits, as git log --oneline with their whole message:
         [{ hash, short, subject, body, author, date }], date relative to now"""

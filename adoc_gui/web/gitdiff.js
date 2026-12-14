@@ -63,3 +63,21 @@ export function lineChanges(head, text) {
   }
   return out
 }
+
+// The lines of lineChanges that are not staged, or the ones that are, from
+// the text of the file in the last commit and as it is staged (null when it
+// is not in them); undefined when git does not have the file
+export function modeChanges(head, index, text, staged) {
+  const draft = index ?? head
+  if (draft === null || draft === undefined) return undefined
+  const notStaged = lineChanges(draft, text)
+  if (!staged) return notStaged
+  if (index === null || index === undefined) return { added: [], changed: [], deleted: [] }
+  const all = lineChanges(head ?? '', text)
+  const without = (rows, out) => rows.filter(row => !out.includes(row))
+  return {
+    added: without(all.added, [...notStaged.added, ...notStaged.changed]),
+    changed: without(all.changed, [...notStaged.added, ...notStaged.changed]),
+    deleted: without(all.deleted, notStaged.deleted)
+  }
+}
