@@ -1,19 +1,5 @@
 {
   "text": [
-    "> **Attention**\n>\n> Work-in-progress, not all content available at the\n> wiki\n> has been imported yet.\n\n\nSoftware, documentation and reference designs for Analog Devices\nproducts.\n\nThe System Level documentation provides developers using Analog Devices\nproducts with software and documentation, inclu",
-    "Reference Designs\n\nReference designs combining mixed signal hardware, software and\nalgorithms.\n\nProducts\n\nEvaluation boards, embedded processors and lab tools for hardware\ndevelopment.\n\nADC Platforms\n\nIntegrated evaluation and demonstration platforms for data converter\nsystems.\n\nApplication Software",
-    "Kuiper\n\nDebian-based Linux distribution with tools and drivers for evaluation\nhardware.\n\nKernel and devicetrees\n\nBuild guides for the Linux kernel and devicetrees across supported\nplatforms.\n\nLinux drivers\n\nLinux kernel drivers for connecting devices and accessing their\nfunctionality.\n\nSoftware\n\nLib",
-    "Tutorials & Workshops\n\nHands-on tutorials and workshops covering mixed signal basics and\nsystem design.\n\nUniversity Program\n\nLearning tools and practical courses for the next generation of design\nengineers.\n",
-    "- Product Solution Centers\n  This page is in development, in a deployed pull request. Feedback welcome in\n  the PR comment section.\n",
-    "> **Attention**\n>\n> This page is in development, in a deployed pull request. Feedback welcome in\n> the PR comment section.\n\n\nProduct Solution Centers explain the hardware, software, and firmware supporting\na product, the relationships and dependencies between them, and how to choose\nthe combination ",
-    "> **Attention**\n>\n> This page is in development, in a deployed pull request. Feedback welcome in\n> the PR comment section.\n",
-    "This page describes various hardware and software resources available for evaluating and developing with certain Analog Devices\u2019 single-channel, SPI-interface, successive-approximation (SAR) Analog to Digital Converters.\n\nThe evaluation and development boards across these devices use the industry-st",
-    "There are several combinations of evaluation and development boards and controller platforms, with different capabilities and associated software and device driver resources. Review the options and choose the one that best suits your needs. In general combinations fall into two categories:\n\nThe FMC ",
-    "This is an industry standard, also known as VITA57. FMC is a widely used standard for both COTS and development carriers and module cards. FMC evaluation boards on this page are supported on the ZedBoard carrier board as well as the ADI proprietary SDP-H1 board. Pre-built example projects for the Ze",
-    "The HDL, Linux, and no-OS example projects are typically based on the Linux Industrial Input-Output (IIO) framework. This maximizes flexibility, as the framework is cross-platform (Windows, Linux, Mac) and supports multiple languages (C, C++, C#, Python, MATLAB, and others). The projects are also su",
-    "The HDL for these devices is based on the SPI Engine IP core, user guide here: AXI LTC2387, and PWM IP core, which generates the sample rate from the master clock.\n\nThe example project for these devices is described at CN0577 HDL project.\n\nThe example project targets the CN0577 Analog Front End and ",
-    "The Linux driver for these devices is presently in development, with the goal of having a single, unified driver covering all devices and the associated HDL code.\n\nThe LTC2387 driver is in upstream review, source at https://github.com/analogdevicesinc/linux/blob/main/drivers/iio/adc/ltc2387.c\n\nThe d",
-    "The various eval boards and their supported platforms are listed below. The standard platforms can be used for product performance evaluation using ACE software, software development, and system prototyping. The ADI proprietary platforms are more constrained, and only work with the software listed.\n",
     "> **Attention**\n>\n> This page is in development, in a deployed pull request. Feedback welcome in\n> the PR comment section.\n",
     "This page describes various hardware and software resources available for evaluating and developing with several families of Analog Devices\u2019 single-channel, SPI-interface, successive-approximation (SAR) Analog to Digital Converters. Not all such devices across ADI\u2019s product line are covered here, ho",
     "There are several combinations of evaluation and development boards and controller platforms, with different capabilities and associated software and device driver resources. Review the options and choose the one that best suits your needs. In general combinations fall into two categories:\n\n> **Note",
@@ -24,6 +10,12 @@
     "The Linux driver for these devices is presently in development, with the goal of having a single, unified driver covering all devices and the associated HDL code.\n\nThe AD400x driver is in upstream review, documented at https://wiki.analog.com/resources/tools-software/linux-drivers/iio-adc/ad400x\n\nTh",
     "The no-OS driver is intended for systems not using an operating system. It is generally easier to start with a Linux-based system for initial development, then migrate to no-OS.\n\nhttps://github.com/analogdevicesinc/no-OS/tree/main/projects/pulsar-adc\n\nhttps://github.com/analogdevicesinc/no-OS/tree/m",
     "The various eval boards and their supported platforms are listed below. The standard platforms can be used for product performance evaluation using ACE software, software development, and system prototyping. The ADI proprietary platforms are more constrained, and only work with the software listed.\n",
+    "> **Attention**\n>\n> This page is in development, in a deployed pull request. Feedback welcome in\n> the PR comment section.\n\n\nProduct Solution Centers explain the hardware, software, and firmware supporting\na product, the relationships and dependencies between them, and how to choose\nthe combination ",
+    "- Product Solution Centers\n  This page is in development, in a deployed pull request. Feedback welcome in\n  the PR comment section.\n",
+    "> **Attention**\n>\n> Work-in-progress, not all content available at the\n> wiki\n> has been imported yet.\n\n\nSoftware, documentation and reference designs for Analog Devices\nproducts.\n\nThe System Level documentation provides developers using Analog Devices\nproducts with software and documentation, inclu",
+    "Reference Designs\n\nReference designs combining mixed signal hardware, software and\nalgorithms.\n\nProducts\n\nEvaluation boards, embedded processors and lab tools for hardware\ndevelopment.\n\nADC Platforms\n\nIntegrated evaluation and demonstration platforms for data converter\nsystems.\n\nApplication Software",
+    "Kuiper\n\nDebian-based Linux distribution with tools and drivers for evaluation\nhardware.\n\nKernel and devicetrees\n\nBuild guides for the Linux kernel and devicetrees across supported\nplatforms.\n\nLinux drivers\n\nLinux kernel drivers for connecting devices and accessing their\nfunctionality.\n\nSoftware\n\nLib",
+    "Tutorials & Workshops\n\nHands-on tutorials and workshops covering mixed signal basics and\nsystem design.\n\nUniversity Program\n\nLearning tools and practical courses for the next generation of design\nengineers.\n",
     "> **Attention**\n>\n> This page is in development, in a deployed pull request. Feedback welcome in\n> the PR comment section.\n",
     "The ADXL355 is a low noise density, low zero-g offset drift, low power,\n3-axis MEMS accelerometer with selectable measurement ranges. The ADXL355\nsupports the \u00b12g, \u00b14g, and \u00b18g ranges, and offers industry leading noise, offset\ndrift over temperature, and long term stability, enabling precision appli",
     "ADI DataX\u2122 is a highly\nadaptable, open technology stack that bridges the gap between signal chains and\napplications across a wide range of processing platforms, operating systems, and\nsoftware ecosystems to enable physically intelligent systems.\n\nThe ADXL355 is supported in several ADI DataX framewo",
@@ -64,23 +56,17 @@
     "- EVAL-ADXL355-PMDZ Product Page\n- ADXL355 Product Page\n- EVAL-ADXL355-PMDZ no-OS projects\n",
     "> **Download**\n>\n> EVAL-ADXL355-PMDZ Design & Integration Files\n> Schematics\n> Bill of Materials\n> Gerber Files\n> Assembly Files\n> Allegro Layout File\n",
     "- PyADI-IIO\n- IIO Oscilloscope\n- Kuiper\n",
-    "> **Tip**\n>\n> Receive software update notifications, documentation updates, view the\n> latest videos, and more when you register your hardware.\n> Register\n> to receive all these great benefits and more!\n"
+    "> **Tip**\n>\n> Receive software update notifications, documentation updates, view the\n> latest videos, and more when you register your hardware.\n> Register\n> to receive all these great benefits and more!\n",
+    "> **Attention**\n>\n> This page is in development, in a deployed pull request. Feedback welcome in\n> the PR comment section.\n",
+    "This page describes various hardware and software resources available for evaluating and developing with certain Analog Devices\u2019 single-channel, SPI-interface, successive-approximation (SAR) Analog to Digital Converters.\n\nThe evaluation and development boards across these devices use the industry-st",
+    "There are several combinations of evaluation and development boards and controller platforms, with different capabilities and associated software and device driver resources. Review the options and choose the one that best suits your needs. In general combinations fall into two categories:\n\nThe FMC ",
+    "This is an industry standard, also known as VITA57. FMC is a widely used standard for both COTS and development carriers and module cards. FMC evaluation boards on this page are supported on the ZedBoard carrier board as well as the ADI proprietary SDP-H1 board. Pre-built example projects for the Ze",
+    "The HDL, Linux, and no-OS example projects are typically based on the Linux Industrial Input-Output (IIO) framework. This maximizes flexibility, as the framework is cross-platform (Windows, Linux, Mac) and supports multiple languages (C, C++, C#, Python, MATLAB, and others). The projects are also su",
+    "The HDL for these devices is based on the SPI Engine IP core, user guide here: AXI LTC2387, and PWM IP core, which generates the sample rate from the master clock.\n\nThe example project for these devices is described at CN0577 HDL project.\n\nThe example project targets the CN0577 Analog Front End and ",
+    "The Linux driver for these devices is presently in development, with the goal of having a single, unified driver covering all devices and the associated HDL code.\n\nThe LTC2387 driver is in upstream review, source at https://github.com/analogdevicesinc/linux/blob/main/drivers/iio/adc/ltc2387.c\n\nThe d",
+    "The various eval boards and their supported platforms are listed below. The standard platforms can be used for product performance evaluation using ACE software, software development, and system prototyping. The ADI proprietary platforms are more constrained, and only work with the software listed.\n"
   ],
   "url": [
-    "",
-    "#apps-solutions",
-    "#firmware-software",
-    "#learning",
-    "products",
-    "products/soln-ctr-ideas",
-    "products/soln-ctr-ideas/adaq2387",
-    "products/soln-ctr-ideas/adaq2387#family-overview",
-    "products/soln-ctr-ideas/adaq2387#getting-started",
-    "products/soln-ctr-ideas/adaq2387#fmc-fpga-mezzanine-card",
-    "products/soln-ctr-ideas/adaq2387#standard-application-software",
-    "products/soln-ctr-ideas/adaq2387#hdl-ip-core",
-    "products/soln-ctr-ideas/adaq2387#linux-device-drivers",
-    "products/soln-ctr-ideas/adaq2387#board-and-platform-summary",
     "products/soln-ctr-ideas/adc_pulsar_single",
     "products/soln-ctr-ideas/adc_pulsar_single#family-overview-and-adi-datax-framework-support",
     "products/soln-ctr-ideas/adc_pulsar_single#getting-started",
@@ -91,6 +77,12 @@
     "products/soln-ctr-ideas/adc_pulsar_single#linux-device-drivers",
     "products/soln-ctr-ideas/adc_pulsar_single#no-os-bare-metal-device-drivers-and-examples",
     "products/soln-ctr-ideas/adc_pulsar_single#board-and-platform-summary",
+    "products/soln-ctr-ideas",
+    "products",
+    "",
+    "#apps-solutions",
+    "#firmware-software",
+    "#learning",
     "products/soln-ctr-ideas/adxl355",
     "products/soln-ctr-ideas/adxl355#adxl355-overview",
     "products/soln-ctr-ideas/adxl355#adi-datax-enablement",
@@ -131,82 +123,17 @@
     "products/soln-ctr-ideas/adxl355#more-information-and-useful-links",
     "products/soln-ctr-ideas/adxl355#schematic-pcb-layout-bill-of-materials",
     "products/soln-ctr-ideas/adxl355#additional-information",
-    "products/soln-ctr-ideas/adxl355#hardware-registration"
+    "products/soln-ctr-ideas/adxl355#hardware-registration",
+    "products/soln-ctr-ideas/adaq2387",
+    "products/soln-ctr-ideas/adaq2387#family-overview",
+    "products/soln-ctr-ideas/adaq2387#getting-started",
+    "products/soln-ctr-ideas/adaq2387#fmc-fpga-mezzanine-card",
+    "products/soln-ctr-ideas/adaq2387#standard-application-software",
+    "products/soln-ctr-ideas/adaq2387#hdl-ip-core",
+    "products/soln-ctr-ideas/adaq2387#linux-device-drivers",
+    "products/soln-ctr-ideas/adaq2387#board-and-platform-summary"
   ],
   "hierarchy": [
-    [
-      "System Level Documentation"
-    ],
-    [
-      "System Level Documentation",
-      "Apps & Solutions"
-    ],
-    [
-      "System Level Documentation",
-      "Firmware & Software"
-    ],
-    [
-      "System Level Documentation",
-      "Learning"
-    ],
-    [
-      "Products"
-    ],
-    [
-      "Products",
-      "Product Solution Centers"
-    ],
-    [
-      "Products",
-      "Product Solution Centers",
-      "ADAQ2387x and LTC2387 family SAR ADC Developer Resources"
-    ],
-    [
-      "Products",
-      "Product Solution Centers",
-      "ADAQ2387x and LTC2387 family SAR ADC Developer Resources",
-      "Family Overview"
-    ],
-    [
-      "Products",
-      "Product Solution Centers",
-      "ADAQ2387x and LTC2387 family SAR ADC Developer Resources",
-      "Getting Started"
-    ],
-    [
-      "Products",
-      "Product Solution Centers",
-      "ADAQ2387x and LTC2387 family SAR ADC Developer Resources",
-      "Evaluation Boards and Development Platforms",
-      "FMC (FPGA Mezzanine Card)"
-    ],
-    [
-      "Products",
-      "Product Solution Centers",
-      "ADAQ2387x and LTC2387 family SAR ADC Developer Resources",
-      "Software Resources",
-      "Standard Application Software"
-    ],
-    [
-      "Products",
-      "Product Solution Centers",
-      "ADAQ2387x and LTC2387 family SAR ADC Developer Resources",
-      "Software Resources",
-      "HDL IP Core"
-    ],
-    [
-      "Products",
-      "Product Solution Centers",
-      "ADAQ2387x and LTC2387 family SAR ADC Developer Resources",
-      "Software Resources",
-      "Linux Device Drivers"
-    ],
-    [
-      "Products",
-      "Product Solution Centers",
-      "ADAQ2387x and LTC2387 family SAR ADC Developer Resources",
-      "Board and Platform Summary"
-    ],
     [
       "Products",
       "Product Solution Centers",
@@ -271,6 +198,28 @@
       "Product Solution Centers",
       "Single-Channel, SPI-interface SAR ADC Developer Resources",
       "Board and Platform Summary"
+    ],
+    [
+      "Products",
+      "Product Solution Centers"
+    ],
+    [
+      "Products"
+    ],
+    [
+      "System Level Documentation"
+    ],
+    [
+      "System Level Documentation",
+      "Apps & Solutions"
+    ],
+    [
+      "System Level Documentation",
+      "Firmware & Software"
+    ],
+    [
+      "System Level Documentation",
+      "Learning"
     ],
     [
       "Products",
@@ -558,6 +507,57 @@
       "ADXL355 3-Axis MEMS Accelerometer Developer Resources",
       "Application Software (All Platforms)",
       "Hardware Registration"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "ADAQ2387x and LTC2387 family SAR ADC Developer Resources"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "ADAQ2387x and LTC2387 family SAR ADC Developer Resources",
+      "Family Overview"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "ADAQ2387x and LTC2387 family SAR ADC Developer Resources",
+      "Getting Started"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "ADAQ2387x and LTC2387 family SAR ADC Developer Resources",
+      "Evaluation Boards and Development Platforms",
+      "FMC (FPGA Mezzanine Card)"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "ADAQ2387x and LTC2387 family SAR ADC Developer Resources",
+      "Software Resources",
+      "Standard Application Software"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "ADAQ2387x and LTC2387 family SAR ADC Developer Resources",
+      "Software Resources",
+      "HDL IP Core"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "ADAQ2387x and LTC2387 family SAR ADC Developer Resources",
+      "Software Resources",
+      "Linux Device Drivers"
+    ],
+    [
+      "Products",
+      "Product Solution Centers",
+      "ADAQ2387x and LTC2387 family SAR ADC Developer Resources",
+      "Board and Platform Summary"
     ]
   ]
 }
