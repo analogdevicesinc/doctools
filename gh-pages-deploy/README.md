@@ -32,7 +32,7 @@ jobs:
     if: ${{ github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/pull/') }}
 
     steps:
-    - uses: analogdevicesinc/doctools/gh-pages-deploy@action
+    - uses: analogdevicesinc/shared-actions/gh-pages-deploy@main
       with:
         new_tag: ${{ inputs.new_tag }}
         tag: ${{ inputs.tag }}
