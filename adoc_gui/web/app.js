@@ -3147,12 +3147,59 @@ async function openFile(path) {
 
 // Files and sparse build ------------------------------------------------------
 
+// The files, squished by the page, are as wide as their names on hover,
+// over the page, for a moment
+const drawer = document.querySelector('.drawer')
+const cutNames = () => Math.max(0, ...[...tree.querySelectorAll('.tree-row .name')].map(name => name.scrollWidth - name.clientWidth))
+// The place the files have when the page leaves no more: --files
+const filesPlace = Object.assign(document.createElement('div'), { ariaHidden: 'true' })
+filesPlace.style.cssText = 'position: absolute; visibility: hidden; width: var(--files)'
+document.body.append(filesPlace)
+// Squished: in that place only, with names that do not fit. Its buttons are
+// shown once it is wide: they move then anyway
+function markSquished() {
+  if (drawer.classList.contains('wide')) return
+  const squeezed = drawer.parentElement.offsetWidth <= filesPlace.offsetWidth + 1
+  drawer.classList.toggle('squished', !narrow.matches && squeezed && cutNames() > 0)
+}
+new ResizeObserver(markSquished).observe(drawer)
+let widenTimer
+drawer.addEventListener('pointerenter', () => {
+  clearTimeout(widenTimer)
+  widenTimer = setTimeout(() => {
+    markSquished()
+    if (!drawer.classList.contains('squished')) return
+    const width = Math.min(drawer.offsetWidth + cutNames() + 8, 480, innerWidth / 2)
+    if (width <= drawer.offsetWidth) return
+    drawer.style.width = `${drawer.offsetWidth}px`
+    drawer.style.boxShadow = ''
+    drawer.classList.add('wide')
+    drawer.getBoundingClientRect()
+    drawer.style.width = `${width}px`
+  }, 300)
+})
+drawer.addEventListener('pointerleave', () => {
+  clearTimeout(widenTimer)
+  if (!drawer.classList.contains('wide')) return
+  const side = drawer.parentElement
+  const style = getComputedStyle(side)
+  drawer.style.width = `${side.clientWidth - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight)}px`
+  drawer.style.boxShadow = 'var(--shadow)'
+  widenTimer = setTimeout(() => {
+    drawer.classList.remove('wide')
+    drawer.style.width = ''
+    drawer.style.boxShadow = ''
+    markSquished()
+  }, 150)
+})
+
 function drawTree() {
   // Not while a name is typed in it
   if (!state.files || naming) return
   renderTree(tree, state.files, {
     current: state.path, expanded: state.expanded, selection: state.sparse, changes: state.git.files
   })
+  markSquished()
   const count = state.sparse.size
   const choosing = document.body.classList.contains('choosing') && state.docs.build === 'off'
   document.getElementById('sparse-state').textContent = count

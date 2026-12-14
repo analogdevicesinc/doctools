@@ -578,6 +578,14 @@ body.no-nav .side.left, body.no-source .side.right { flex-basis: calc(40px + 2 *
   transition: transform 0.2s ease, opacity 0.2s ease, visibility 0.2s;
 }
 .drawer { max-width: 340px; transform-origin: top left; }
+.drawer.wide { flex: none; max-width: none; box-shadow: var(--shadow-raised); transition: width 0.15s ease, box-shadow 0.15s ease; }
+.side.left:has(.drawer.wide) { z-index: 3; }
+/* Behind the header, seen when the header fades out */
+.drawer-head { position: relative; }
+.drawer-title { position: absolute; inset: 6px auto 2px 20px; display: flex; align-items: center; }
+#sparse-state { position: relative; z-index: 1; background: var(--surface); }
+.drawer-head button, #sparse-state { transition: opacity 0.15s ease, visibility 0.15s; }
+.drawer.squished:not(.wide):not(:focus-within) :is(.drawer-head button, #sparse-state) { opacity: 0; visibility: hidden; }
 .sheet { max-width: 860px; transform-origin: top left; }
 
 /* A panel that is hidden is a button, in its corner below the toolbar: the
