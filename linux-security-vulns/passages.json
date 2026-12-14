@@ -1,0 +1,75 @@
+{
+  "text": [
+    "Analog Devices Inc.\nLinux Security Vulns effort documentation.\n\n> **Attention**\n>\n> For the upstream Linux Security Vulns advisory, please see\n> Security bugs.\n\n\nSee Quick start to query in your own Image in **3** steps.\n",
+    "Results from our latest security runs are available in this section.\nIt is important to differentiate evaluation-only images and production-ready images.\nThe evaluation-only images are not stable patched frequently, instead, they are\ndirect builds from our development branches.\n\n> **Tip**\n>\n> Always",
+    "This section explains how the vulnerability results are obtained.\n\nThis repository has continuous integration\npipelines split in two groups, the build pipelines:\n\n```default\n  Source           |      Builds       |    Released\n                         \u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n  Linux Kernel \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u25ba\u2502verhaal.d",
+    "Obtain the tool `grondig` and the daily database `post.db`:\n\n```bash\n~$ base_url=https://github.com/analogdevicesinc/linux-security-vulns/releases/download/latest# Fetch tool\n~$ curl -L \"$base_url/grondig-amd64\" -o grondig ; chmod +x $_# Fetch daily database\n~$ curl -L \"$base_url/post.db.xz\" | xz -d",
+    "This pipeline focus on batch checking SBOMs with minimal databases, grondig is\n1.3MB, post.db.xz ~6MB, and an actionable SBOM less than 1MB.\n\nTo replicate it with strak, it requires verhaal.db.xz (~200MB), full Linux Kernel tree\n(if only stable tags are checked, you can trick it with a \u201cdummy\u201d tree,",
+    "Grondig is a tool\nsimilar to Strak but to batch check kernel image SBOMs for CVEs and is\nmeant for *consumers* of the Linux Kernel. It takes JSON as stdin in the\nformat:\n\n```json\n{\n  \"<uid>\": {\n    \"stable-tag\": \"<stable-tag>\",\n    \"cherry-picked\": [\"<sha>\"],\n    \"compiled-files\": [\"<file>\"]\n  }\n}\n`",
+    "Strak\nis a tool to dig the CVE database and either show what CVEs are fixed for\na specific release, or what CVEs are still vulnerable for a specific commit.\nIf the queried reference is not a stable tag, it falls back to\nwalking the Linux Kernel tree, requiring it to be cloned alongside. The\nadvantag",
+    "Generate a SBOM during the build step of the Linux Kernel. Then have a\nusage-step where a small layer extracts the SBOM-fields into the expected\ngrondig format.\n\nFor the completeness of the SBOM, you can use:\n\n- **Compiled files:** regardless of whether gcc or llvm is used,\n  gen_compile_commands.py",
+    "Two check workflows are provided:\n\n- **CVE tag scan** (`check-tag.yml`): takes a kernel stable tag and returns\n  all CVEs affecting that release. In this context, grondig and strak should\n  produce the same CVE list.\n- **CVE artifact scan** (`check-artifact.yml`): downloads build artifacts\n  from S3",
+    "Built from the full Linux Kernel git history. Stores every commit across all\nbranches, correlating them with their kernel release, mainline upstream SHA,\nrevert and fix relationships. Also tracks known releases and version ranges,\na SHA1 correction map for malformed `Fixes:` tags, and database metad",
+    "Correlates CVEs with affected source files and with their vulnerable/fix\ncommits, and a filtered subset of `verhaal.db` commit metadata.\n\nData sources:\n\n- https://git.kernel.org/pub/scm/linux/security/vulns.git/tree/cve\n- https://github.com/sashalevin/verhaal/releases/download/db-latest/verhaal.db.x"
+  ],
+  "url": [
+    "",
+    "#known-vulnerabilities",
+    "architecture",
+    "architecture#quick-start",
+    "architecture#benefits",
+    "architecture#grondig",
+    "architecture#strak",
+    "architecture#sbom-generation-and-usage",
+    "architecture#sample-check-workflows",
+    "architecture#verhaal-db",
+    "architecture#post-db"
+  ],
+  "hierarchy": [
+    [
+      "Linux Security Vulns"
+    ],
+    [
+      "Linux Security Vulns",
+      "Known vulnerabilities"
+    ],
+    [
+      "Architecture"
+    ],
+    [
+      "Architecture",
+      "Quick start"
+    ],
+    [
+      "Architecture",
+      "Benefits"
+    ],
+    [
+      "Architecture",
+      "Grondig"
+    ],
+    [
+      "Architecture",
+      "Strak"
+    ],
+    [
+      "Architecture",
+      "SBOM generation and usage"
+    ],
+    [
+      "Architecture",
+      "SBOM generation and usage",
+      "Sample check workflows"
+    ],
+    [
+      "Architecture",
+      "Database schemas",
+      "verhaal.db"
+    ],
+    [
+      "Architecture",
+      "Database schemas",
+      "post.db"
+    ]
+  ]
+}
