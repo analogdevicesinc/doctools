@@ -38,7 +38,7 @@ jobs:
     if: ${{ github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/pull/') }}
 
     steps:
-    - uses: analogdevicesinc/doctools/gh-upload-pages-artifact@action
+    - uses: analogdevicesinc/shared-actions/gh-upload-pages-artifact@main
       with:
         new_tag: ${{ inputs.new_tag }}
         tag: ${{ inputs.tag }}
