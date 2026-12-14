@@ -446,17 +446,20 @@ function searchTool (search) {
           type: 'array',
           items: {type: 'string', enum: keys},
           description: `Documentation to search, empty for ${fallback.length ? 'system-level' : 'the current one'}. ` +
-            'Pick the ones that fit the question, not the page: system-level for evaluation boards, setups, ' +
-            'distributions, software and applications, and a project for its own topics, like linux for drivers.' +
+            'Pick the ones that fit the question: system-level for evaluation boards, solutions, and ' +
+            'applications; linux and no-OS for drivers, hdl for FPGA-related, like AXI and DMA.' +
             `\n${listed.join('\n')}`,
         },
       },
       required: ['query'],
     },
     async run ({query = '', repositories = []}, signal) {
-      if (!repositories.length)
+      const chosen = repositories.length > 0
+      if (!chosen)
         repositories = fallback
-      const results = await search.background_query(String(query), {repositories, signal})
+      let results = await search.background_query(String(query), {repositories, signal})
+      if (!results.length && !chosen)
+        results = await search.background_query(String(query), {repositories: keys, signal})
       return {
         output: results.map(({repository, title, url, text}) =>
           ({repository, title, url, text: text.slice(0, SEARCH_TEXT_MAX)})),
@@ -471,7 +474,7 @@ const READ_MAX = 12000
 function readTool () {
   return {
     name: 'read',
-    description: 'Read a documentation page, like a search_docs result, as markdown, from a character offset.',
+    description: 'Read a documentation page by the full https url of a search_docs result, as markdown, from a character offset. Not for datasheets, use read_technical_doc.',
     parameters: {
       type: 'object',
       properties: {
@@ -1045,7 +1048,7 @@ export class LLM {
     state = app.state
     this.open = false
     this.expanded = false
-    this.effort = app.domain.get_settings().llm?.effort === true
+    this.effort = app.domain.get_settings().llm?.effort !== false
     this.views = new Map() // session id: view
     this.back_close = () => this.set_open(false)
     this.construct()

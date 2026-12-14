@@ -71,7 +71,7 @@ const path = {type: 'string', description: 'Document path, from search_technical
 export function technicalDocsTools () {
   return [
     tool('search_technical_docs', 'Search the technical documentation of analog.com, like datasheets, ' +
-      'user guides, processor manuals and anomaly lists, by part number or title words.', {
+      'user guides, processor manuals and anomaly lists, by part number or title words. Not for drivers or software, use search_docs.', {
       query: {type: 'string', description: 'Part numbers or title words, like "ad9081" or "buck converter 1.2A".'},
     }, ['query'], async ({query}) => {
       const terms = String(query).toLowerCase().split(/[^a-z0-9.-]+/).filter(Boolean)
