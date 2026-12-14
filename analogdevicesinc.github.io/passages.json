@@ -1,26 +1,29 @@
 {
   "text": [
-    "There is no cache for this page.\n",
     "## Open code, ship faster.\n\n\nExplore our open source solutions to build with confidence.\n",
+    "libiio `v1.0.0`\n\nFirst stable 1.x release, with block-based streaming and a new\nbinary IIOD protocol. Breaks the v0.x API.\n\nAPI migration guide\nRelease\n\nADALM-PLUTO `v0.40`\n\nPlutoSDR firmware with Linux 6.12.77 and Buildroot 2026.02.\n\nUpdate guide\nRelease\n\nADALM2000 `v0.34`\n\nM2K firmware with Linux ",
     "Games\n\nQuick games in the ADI Arcade\n",
     "View all\n",
     "View all\n",
-    "Open source is a shared effort, we support the projects that help us\nbuild, test, and collaborate.\n\nSilver sponsor \u00b7 2026\n\nlabgrid\n\nFrom quick hardware tests to continuous testing.\n\nlabgrid is an embedded board control python library with a focus on\ntesting, development and general automation. It in"
+    "Open source is a shared effort, we support the projects that help us\nbuild, test, and collaborate.\n\nSilver sponsor \u00b7 2026\n\nlabgrid\n\nFrom quick hardware tests to continuous testing.\n\nlabgrid is an embedded board control python library with a focus on\ntesting, development and general automation. It in",
+    "There is no cache for this page.\n"
   ],
   "url": [
-    "offline",
     "",
+    "#new-releases",
     "#games",
     "#evaluation-boards",
     "#learning",
-    "#sponsoring"
+    "#sponsoring",
+    "offline"
   ],
   "hierarchy": [
     [
-      "You\u2019re offline"
+      "ADI Open Source"
     ],
     [
-      "ADI Open Source"
+      "ADI Open Source",
+      "New releases"
     ],
     [
       "ADI Open Source",
@@ -37,6 +40,9 @@
     [
       "ADI Open Source",
       "Sponsoring"
+    ],
+    [
+      "You\u2019re offline"
     ]
   ]
 }
