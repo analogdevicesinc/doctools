@@ -87,9 +87,10 @@ export class Navigation {
     // Sort entries in distance to the top
     entries = entries.sort((a, b) => a.getBoundingClientRect().y - b.getBoundingClientRect().y)
     entries.forEach((elem) => {
-      key = elem.id || elem.parentNode.id
+      let target = elem.id ? elem : elem.parentNode
+      key = target.id
       if (lt.has(key)) {
-        lt.set(key, [lt.get(key)[0], elem])
+        lt.set(key, [lt.get(key)[0], target])
       }
     })
     // Remove not found entries
