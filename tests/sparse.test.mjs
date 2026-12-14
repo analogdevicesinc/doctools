@@ -37,6 +37,7 @@ test('the path of a file from what is typed for it', async () => {
   assert.equal(filePath('guide', ' sub/page '), 'guide/sub/page.rst')
   assert.equal(filePath('', '/a\\b.RST/'), 'a/b.RST')
   assert.equal(filePath('guide', '  '), undefined)
+  assert.equal(filePath('images', 'logo.png', ''), 'images/logo.png')
   assert.equal(folderOf('guide/sub/page.rst'), 'guide/sub')
   assert.equal(folderOf('page.rst'), '')
 })

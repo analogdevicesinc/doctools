@@ -811,6 +811,8 @@ body.no-nav .side.left .open-panel, body.no-source .side.right .open-panel { opa
 .tree-row:hover { background: color-mix(in srgb, var(--on-surface) 8%, transparent); }
 .tree-row .name { overflow: hidden; text-overflow: ellipsis; }
 .tree-row.file .name { margin-left: 44px; }
+/* Not a page: it is not opened */
+.tree-row.asset { color: var(--outline); cursor: default; }
 .tree-row.current { color: var(--on-secondary-container); background: var(--secondary-container); font-weight: 600; }
 /* The name of a file that is made, renamed or moved: typed in its row */
 .tree-input {

@@ -1,5 +1,6 @@
-"""The .rst files of the documentation: make one, rename or move it, delete
-it. Only files below the root, by their path relative to it."""
+"""The files of the documentation: make a .rst file, upload any file,
+rename, move or delete one. Only files below the root, by their path
+relative to it."""
 
 from __future__ import annotations
 
@@ -45,17 +46,17 @@ class FileError(Exception):
     """What keeps a file from being made, moved or deleted, for the page."""
 
 
-def inside(root: Path, relative) -> Path:
-    """The path of a .rst file of the root, that is there or not. The files
-    and folders whose name starts with '.' or '_' are not shown, and so not
-    made."""
+def inside(root: Path, relative, page: bool = True) -> Path:
+    """The path of a file of the root, that is there or not: of a page, .rst
+    or .md, unless page is False. The files and folders whose name starts
+    with '.' or '_' are not shown, and so not made."""
     if not isinstance(relative, str) or not relative.strip():
         raise FileError('No name')
     parts = PurePosixPath(relative.strip().replace('\\', '/')).parts
     if not parts or any(part in ('/', '..', '.') or part.startswith(('.', '_')) or part != part.strip()
                         for part in parts):
         raise FileError(f'Not a name for a file: {relative}')
-    if not parts[-1].endswith(SOURCES) or parts[-1] in SOURCES:
+    if page and (not parts[-1].endswith(SOURCES) or parts[-1] in SOURCES):
         raise FileError('The name of a file ends with .rst or .md')
     target = root.joinpath(*parts)
     # Not through a link that leaves the root
@@ -64,15 +65,15 @@ def inside(root: Path, relative) -> Path:
     return target
 
 
-def existing(root: Path, relative) -> Path:
-    target = inside(root, relative)
+def existing(root: Path, relative, page: bool = True) -> Path:
+    target = inside(root, relative, page)
     if not target.is_file():
         raise FileError(f'No such file: {relative}')
     return target
 
 
-def free(root: Path, relative) -> Path:
-    target = inside(root, relative)
+def free(root: Path, relative, page: bool = True) -> Path:
+    target = inside(root, relative, page)
     if target.exists() or target.is_symlink():
         raise FileError(f'{target.relative_to(root).as_posix()} is already there')
     return target
@@ -107,9 +108,11 @@ def new_file(root: Path, relative) -> Path:
 
 
 def move_file(root: Path, relative, to) -> Path:
-    """Rename a file, or move it to another folder, which is made."""
-    source = existing(root, relative)
-    target = free(root, to)
+    """Rename a file, or move it to another folder, which is made. A page
+    stays a page."""
+    page = isinstance(relative, str) and relative.strip().endswith(SOURCES)
+    source = existing(root, relative, page)
+    target = free(root, to, page)
     try:
         target.parent.mkdir(parents=True, exist_ok=True)
         os.rename(source, target)
@@ -119,8 +122,20 @@ def move_file(root: Path, relative, to) -> Path:
     return target
 
 
+def upload_file(root: Path, relative, data: bytes) -> Path:
+    """A file that is uploaded, not over another one: its folders are made."""
+    target = free(root, relative, page=False)
+    try:
+        target.parent.mkdir(parents=True, exist_ok=True)
+        with open(target, 'xb') as file:
+            file.write(data)
+    except OSError as err:
+        raise FileError(err.strerror or str(err)) from err
+    return target
+
+
 def delete_file(root: Path, relative) -> Path:
-    source = existing(root, relative)
+    source = existing(root, relative, page=False)
     try:
         source.unlink()
     except OSError as err:

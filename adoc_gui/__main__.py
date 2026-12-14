@@ -21,7 +21,7 @@ from pathlib import Path
 from urllib.parse import parse_qs, urlsplit
 
 from .docs import Docs
-from .files import SOURCES, FileError, delete_file, image_entries, move_file, new_file, sanitize
+from .files import SOURCES, FileError, delete_file, image_entries, move_file, new_file, sanitize, upload_file
 from .git import Git, lfs_content
 
 WEB = Path(__file__).resolve().parent / 'web'
@@ -32,6 +32,7 @@ try:
 except ImportError:
     FONTS = None
 MAX_SIZE = 16 * 1024 * 1024
+MAX_UPLOAD = 64 * 1024 * 1024
 INDEX_CANDIDATES = [f'{folder}index{suffix}' for folder in ('', 'docs/', 'doc/', 'docs/source/', 'doc/source/')
                     for suffix in SOURCES]
 
@@ -44,8 +45,10 @@ MAX_DEPTH = 12
 
 
 def list_tree(directory: Path, relative: str = '', depth: int = 0, docs: bool = False) -> dict:
-    """The folders that hold .rst files, and those files. The .md files too,
-    in the folder of a conf.py: the others, as a README.md, are not pages."""
+    """The folders that hold .rst files, and those files. Below a conf.py,
+    all the files, as the images: page tells the ones that are opened, the
+    .rst and the .md files. The .md files elsewhere, as a README.md, are not
+    pages."""
     docs = docs or (directory / 'conf.py').is_file()
     node = {'name': directory.name, 'path': relative, 'dirs': [], 'files': []}
     try:
@@ -62,8 +65,8 @@ def list_tree(directory: Path, relative: str = '', depth: int = 0, docs: bool = 
                 sub = list_tree(Path(entry.path), path, depth + 1, docs)
                 if sub['dirs'] or sub['files']:
                     node['dirs'].append(sub)
-        elif name.endswith('.rst') or (docs and name.endswith('.md')):
-            node['files'].append({'name': name, 'path': path})
+        elif docs or name.endswith('.rst'):
+            node['files'].append({'name': name, 'path': path, 'page': name.endswith(SOURCES)})
     return node
 
 
@@ -74,8 +77,9 @@ IMAGES = {'.png', '.jpg', '.jpeg', '.gif', '.svg', '.webp', '.bmp', '.avif'}
 def first_file(node: dict) -> str | None:
     """The first file of a tree of list_tree: the ones of a folder, then the
     ones of its folders."""
-    if node['files']:
-        return node['files'][0]['path']
+    for file in node['files']:
+        if file['page']:
+            return file['path']
     for sub in node['dirs']:
         found = first_file(sub)
         if found:
@@ -84,8 +88,8 @@ def first_file(node: dict) -> str | None:
 
 
 def count_files(node: dict) -> int:
-    """The files of a tree of list_tree."""
-    return len(node['files']) + sum(count_files(sub) for sub in node['dirs'])
+    """The pages of a tree of list_tree."""
+    return sum(file['page'] for file in node['files']) + sum(count_files(sub) for sub in node['dirs'])
 
 
 def conf_dir(file: Path) -> Path | None:
@@ -199,6 +203,19 @@ def make_handler(first: Path, root: Path, docs: Docs, repo: Git | None = None):
                 return None
             return self.rfile.read(length).decode('utf-8')
 
+        def upload(self):
+            """A file put in a folder, its bytes the body: ?path= where it goes."""
+            length = int(self.headers.get('Content-Length') or 0)
+            if length > MAX_UPLOAD:
+                return self.reply(413, b'Too large')
+            data = self.rfile.read(length)
+            relative = parse_qs(urlsplit(self.path).query).get('path', [None])[0]
+            try:
+                target = upload_file(root, relative, data)
+            except FileError as err:
+                return self.reply_json(200, {'error': str(err)})
+            return self.reply_json(200, {'path': target.relative_to(root).as_posix()})
+
         def target(self):
             """The file of the request, replies when there is none."""
             query = parse_qs(urlsplit(self.path).query)
@@ -298,10 +315,13 @@ def make_handler(first: Path, root: Path, docs: Docs, repo: Git | None = None):
         def do_POST(self):
             path = urlsplit(self.path).path
             if path not in ('/api/docs/start', '/api/docs/stop', '/api/docs/ask', '/api/docs/preview', '/api/docs/sparse',
-                            '/api/grammar', '/api/grammar/install', '/api/git/commit', '/api/git/stage', '/api/files'):
+                            '/api/grammar', '/api/grammar/install', '/api/git/commit', '/api/git/stage', '/api/files',
+                            '/api/files/upload'):
                 return self.reply(404, b'Not found')
             if not self.allowed():
                 return
+            if path == '/api/files/upload':
+                return self.upload()
             text = self.body()
             if text is None:
                 return

@@ -24,7 +24,7 @@ import { SparseSelection } from './sparse.js'
 import { ContextMenu } from './contextmenu.js'
 import { proseOf, sourceRange } from './grammar.js'
 import { modeChanges } from './gitdiff.js'
-import { renderTree, foldersOf, ancestorsOf, askName, filePath, folderOf, suffixOf } from './nav.js'
+import { renderTree, foldersOf, ancestorsOf, askName, filePath, folderOf, suffixOf, isPage } from './nav.js'
 
 const SAVE_DELAY_MS = 400
 const POLL_MS = 1500
@@ -3308,8 +3308,9 @@ async function renameFile(path, whole = false) {
   const folder = folderOf(path)
   const value = whole ? path : path.slice(folder ? folder.length + 1 : 0)
   // The name is selected, without its suffix
-  const suffix = suffixOf(path)
-  const select = [whole && folder ? folder.length + 1 : 0, value.length - suffix.length]
+  const suffix = isPage(path) ? suffixOf(path) : ''
+  const extension = path.match(/\.[^./]+$/)?.[0] ?? ''
+  const select = [whole && folder ? folder.length + 1 : 0, value.length - extension.length]
   const typed = await typeName({ row, value, select })
   if (typed) await moveFile(path, filePath(whole ? '' : folder, typed, suffix))
 }
@@ -3329,6 +3330,31 @@ async function deleteFile(path) {
 
 document.getElementById('new-file').addEventListener('click', () => newFile(folderOf(state.path)))
 
+// Files of the computer copied to a folder, '' for the top one
+const uploadPicker = Object.assign(document.createElement('input'), { type: 'file', multiple: true, hidden: true })
+document.body.append(uploadPicker)
+let uploadTo = ''
+function uploadFiles(folder = '') {
+  uploadTo = folder
+  uploadPicker.value = ''
+  uploadPicker.click()
+}
+uploadPicker.addEventListener('change', async () => {
+  const folder = uploadTo
+  for (const file of uploadPicker.files) {
+    const path = folder ? `${folder}/${file.name}` : file.name
+    const answer = await fetch(`api/files/upload?path=${encodeURIComponent(path)}`, {
+      method: 'POST', headers: { 'X-Doctools': '1' }, body: file
+    }).then(response => response.status === 413 ? { error: `${file.name} is too large` } : response.json())
+      .catch(() => ({ error: 'adoc-gui is not running' }))
+    if (answer.error) setFileState(answer.error)
+  }
+  if (folder) state.expanded.add(folder)
+  store('expanded', [...state.expanded])
+  await loadTree()
+  loadGit()
+})
+
 // The menu of a file, of a folder, or of the tree
 tree.addEventListener('contextmenu', ev => {
   if (ev.shiftKey || ev.target.closest('.tree-input')) return
@@ -3337,11 +3363,15 @@ tree.addEventListener('contextmenu', ev => {
   const path = row?.dataset.path ?? ''
   const { clientX: x, clientY: y } = ev
   if (!row || row.classList.contains('dir')) {
-    return context.show(x, y, [{ label: path ? `New file in ${path}` : 'New file', run: () => newFile(path) }])
+    return context.show(x, y, [
+      { label: 'New file', run: () => newFile(path) },
+      { label: 'Upload file…', run: () => uploadFiles(path) }
+    ])
   }
   const name = path.slice(path.lastIndexOf('/') + 1)
   const items = [
     { label: 'New file', run: () => newFile(folderOf(path)) },
+    { label: 'Upload file…', run: () => uploadFiles(folderOf(path)) },
     { kind: 'separator' },
     { label: 'Rename', keys: 'F2', run: () => renameFile(path) },
     { label: 'Move to…', run: () => renameFile(path, true) },
@@ -3410,7 +3440,7 @@ tree.addEventListener('drop', ev => {
   if (!target) return
   ev.preventDefault()
   const path = dragged
-  moveFile(path, filePath(target.folder, path.slice(path.lastIndexOf('/') + 1)))
+  moveFile(path, filePath(target.folder, path.slice(path.lastIndexOf('/') + 1), isPage(path) ? '.rst' : ''))
 })
 tree.addEventListener('dragend', () => {
   dragged = undefined
@@ -3422,6 +3452,7 @@ tree.addEventListener('click', ev => {
   const row = ev.target.closest('.tree-row')
   if (!row || row.classList.contains('naming')) return
   const { path } = row.dataset
+  if (row.classList.contains('asset')) return
   if (row.classList.contains('file')) return openFile(path).then(() => setScreen('editor'))
   if (ev.target.closest('.check')) {
     state.sparse.toggle(path, parent => foldersOf(state.files, parent))

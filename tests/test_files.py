@@ -7,7 +7,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from adoc_gui.files import FileError, delete_file, move_file, new_file  # noqa: E402
+from adoc_gui.files import FileError, delete_file, move_file, new_file, upload_file  # noqa: E402
 
 
 class Files(unittest.TestCase):
@@ -62,6 +62,23 @@ class Files(unittest.TestCase):
         self.assertFalse(outside.exists())
         with self.assertRaises(FileError):
             delete_file(self.root, 'guide')
+
+    def test_any_file_is_uploaded_moved_and_deleted(self):
+        image = upload_file(self.root, 'guide/images/logo.png', b'\x89PNG')
+        self.assertEqual(image.read_bytes(), b'\x89PNG')
+        with self.assertRaises(FileError):
+            upload_file(self.root, 'guide/images/logo.png', b'other')
+        for name in ('../outside.png', '.hidden.png', '_build/a.png', ''):
+            with self.assertRaises(FileError, msg=name):
+                upload_file(self.root, name, b'')
+        moved = move_file(self.root, 'guide/images/logo.png', 'images/logo.svg')
+        self.assertEqual(moved, self.root / 'images' / 'logo.svg')
+        # A page stays a page
+        new_file(self.root, 'page.rst')
+        with self.assertRaises(FileError):
+            move_file(self.root, 'page.rst', 'page.txt')
+        delete_file(self.root, 'images/logo.svg')
+        self.assertFalse((self.root / 'images').exists())
 
     def test_not_through_a_link_out_of_the_documentation(self):
         with tempfile.TemporaryDirectory() as elsewhere:
@@ -197,15 +214,17 @@ class Tree(unittest.TestCase):
             root = Path(folder)
             (root / 'docs' / 'guide').mkdir(parents=True)
             (root / 'docs' / 'conf.py').write_text('', encoding='utf-8')
-            for name in ('README.md', 'docs/index.rst', 'docs/guide/page.md'):
+            for name in ('README.md', 'setup.py', 'docs/index.rst', 'docs/guide/page.md', 'docs/guide/image.png'):
                 (root / name).write_text('', encoding='utf-8')
-            files = []
+            files = {}
 
             def walk(node):
-                files.extend(file['path'] for file in node['files'])
+                files.update((file['path'], file['page']) for file in node['files'])
                 for sub in node['dirs']:
                     walk(sub)
             walk(list_tree(root))
-            # Not the README.md of the repository, it is not a page
-            self.assertEqual(sorted(files), ['docs/guide/page.md', 'docs/index.rst'])
+            # Not the README.md of the repository, it is not a page; all
+            # the files of the documentation, the pages among them
+            self.assertEqual(files, {'docs/conf.py': False, 'docs/guide/image.png': False,
+                                     'docs/guide/page.md': True, 'docs/index.rst': True})
 

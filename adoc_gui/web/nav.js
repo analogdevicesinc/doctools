@@ -45,7 +45,8 @@ export function renderTree(container, tree, { current, expanded, selection, chan
       if (open) walk(dir, depth + 1)
     }
     for (const file of node.files) {
-      const el = row('file', file.path, depth)
+      // What is not a page, as an image, is not opened
+      const el = row(file.page === false ? 'file asset' : 'file', file.path, depth)
       // Dragged to a folder to move it there
       el.draggable = true
       if (file.path === current) el.classList.add('current')
@@ -125,16 +126,20 @@ export function askName(container, { row: host, folder, value = '', select, plac
 }
 
 // The path of a file from what was typed for it: in a folder, with the
-// suffix when it has none of .rst and .md
+// suffix when it has none of .rst and .md; suffix '': as it was typed, for
+// what is not a page
 export function filePath(folder, typed, suffix = '.rst') {
   const name = typed.trim().replace(/\\/g, '/').replace(/^\/+|\/+$/g, '')
   if (!name) return undefined
   const path = folder ? `${folder}/${name}` : name
-  return /\.(rst|md)$/i.test(path) ? path : `${path}${suffix}`
+  return !suffix || /\.(rst|md)$/i.test(path) ? path : `${path}${suffix}`
 }
 
 // The suffix of the file of a path: .rst or .md
 export const suffixOf = path => /\.md$/i.test(path ?? '') ? '.md' : '.rst'
+
+// A page is opened, the other files are only moved and deleted
+export const isPage = path => /\.(rst|md)$/i.test(path ?? '')
 
 // The folder of a file
 export const folderOf = path => path.split('/').slice(0, -1).join('/')
