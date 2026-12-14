@@ -6,8 +6,10 @@ that changed since the last commit, and commits a file.
 
 from __future__ import annotations
 
+import os
 import shutil
 import subprocess
+import threading
 from pathlib import Path
 
 from .files import SOURCES, sanitize_file
@@ -30,6 +32,38 @@ def git(cwd: Path, *args: str, check: bool = True) -> str | None:
     if check and done.returncode != 0:
         return None
     return done.stdout
+
+
+LFS_POINTER = b'version https://git-lfs.github.com/spec/v1\n'
+_smudging = threading.Lock()
+
+
+def lfs_content(file: Path) -> bytes:
+    """The bytes of a file, smudged when it is a git lfs pointer, as with
+    GIT_LFS_SKIP_SMUDGE=1. The file is written with them, as the server of the
+    documentation does on a GET: whichever asks first, the other reads the
+    image. The pointer when git lfs cannot smudge it."""
+    data = file.read_bytes()
+    if not data.startswith(LFS_POINTER) or shutil.which('git') is None:
+        return data
+    with _smudging:
+        data = file.read_bytes()
+        if not data.startswith(LFS_POINTER):
+            return data
+        try:
+            done = subprocess.run(['git', '-C', str(file.parent), 'lfs', 'smudge', '--', file.name], input=data,
+                                  capture_output=True, timeout=120)
+        except (OSError, subprocess.TimeoutExpired):
+            return data
+        if done.returncode != 0 or not done.stdout or done.stdout.startswith(LFS_POINTER):
+            return data
+        stat = file.stat()
+        smudged = file.with_name(f'.{file.name}.smudge')
+        smudged.write_bytes(done.stdout)
+        os.utime(smudged, ns=(stat.st_atime_ns, stat.st_mtime_ns))
+        os.replace(smudged, file)
+        git(file.parent, 'update-index', '-q', '--', file.name, check=False)
+        return done.stdout
 
 
 def parse_diff(text: str) -> list[dict]:

@@ -22,7 +22,7 @@ from urllib.parse import parse_qs, urlsplit
 
 from .docs import Docs
 from .files import SOURCES, FileError, delete_file, image_entries, move_file, new_file, sanitize
-from .git import Git
+from .git import Git, lfs_content
 
 WEB = Path(__file__).resolve().parent / 'web'
 
@@ -234,7 +234,7 @@ def make_handler(first: Path, root: Path, docs: Docs, repo: Git | None = None):
                 if target is None:
                     return self.reply(404, b'Not found')
                 content_type = mimetypes.guess_type(target.name)[0] or 'application/octet-stream'
-                return self.reply(200, target.read_bytes(), content_type)
+                return self.reply(200, lfs_content(target), content_type)
             if path == '/api/paths':
                 if not self.allowed():
                     return None
