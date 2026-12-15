@@ -1,50 +1,10 @@
 {
   "text": [
-    "> **Attention**\n>\n> Work-in-progress, not all content available at the\n> wiki\n> has been imported yet.\n\n\nSoftware, documentation and reference designs for Analog Devices\nproducts.\n\nThe System Level documentation provides developers using Analog Devices\nproducts with software and documentation, inclu",
-    "Reference Designs\n\nReference designs combining mixed signal hardware, software and\nalgorithms.\n\nProducts\n\nEvaluation boards, embedded processors and lab tools for hardware\ndevelopment.\n\nTools\n\nActive learning modules and debug adapters, with drivers and\nfirmware.\n\nADC Platforms\n\nIntegrated evaluatio",
-    "Kuiper\n\nDebian-based Linux distribution with tools and drivers for evaluation\nhardware.\n\nKernel and devicetrees\n\nBuild guides for the Linux kernel and devicetrees across supported\nplatforms.\n\nSoftware\n\nLibraries, toolboxes and applications for device control and data\nacquisition.\n",
-    "Tutorials & Workshops\n\nHands-on tutorials and workshops covering mixed signal basics and\nsystem design.\n\nUniversity Program\n\nLearning tools and practical courses for the next generation of design\nengineers.\n",
     "- Digital Signal Processors (ADSP)\n  ADI has a large portfolio of Digital Signal Processors\n  (see Selection Table for Digital Signal Processors).\n  A subset of those processors include ARM Cortex cores and are prefixed with SC\n  for \u201cSHARC Connect\u201d. They can run baremetal applications, an RTOS or L",
     "ADI has a large portfolio of Digital Signal Processors\n(see Selection Table for Digital Signal Processors).\nA subset of those processors include ARM Cortex cores and are prefixed with SC\nfor \u201cSHARC Connect\u201d. They can run baremetal applications, an RTOS or Linux.\nCortex-M33 models are appropriate for",
-    "ADSP evaluation boards do not ship with pre-installed software. The chips also\ndo not support booting directly from SD cards. Therefore the evaluation boards\nneed to be bootstrapped over JTAG using either an external JTAG debugger such\nas the ADI ICE-1000 or ICE-2000\nor a JTAG debugger embedded on s",
-    "See JTAG for the supported ICE versions and voltage levels.\n\nTo communicate with the board, you must build and run the ADI fork of OpenOCD.\n",
-    "```sh\n~$ sudo apt install -y git autoconf automake libtool pkg-config \\\n      libjim-dev gcc g++ make texinfo gdb-multiarch libusb-1.0-0-dev\n```\n\n\n```sh\n~$ sudo dnf install -y git autoconf automake libtool pkgconfig \\\n     jimtcl-devel gcc gcc-c++ make texinfo gdb libusb1-devel\n```\n\n\n```sh\n#Open a M",
-    "```sh\n~$ git clone https://github.com/analogdevicesinc/openocd\n~$ cd openocd\n~/openocd$ ./bootstrap\n~/openocd$ ./configure\n~/openocd$ make -j$(nproc)\n```\n\n\nOn Windows, the resulting `openocd.exe` can be run directly.\n",
-    "Run `openocd` from the cloned repository. Select the interface configuration\nthat matches your JTAG connection.\n\nFor the EV-SC598-SOM or EV-SC846-SOM with an ICE-1000, run:\n\n```sh\n~/openocd$ sudo src/openocd -f ice1000.cfg \\\n      -f adspsc59x_a55.cfg \\\n      --search tcl/ \\\n      --search tcl/inter",
-    "A serial console is highly recommended for interacting with U-Boot and Linux.\n\nConnect a standard USB-C cable from your PC to the SoM.\n\nWhen connecting to ADSP evaluation boards, the console appears as a CP2102N\nUSB-to-UART bridge with a unique serial number:\n\n```sh\n~$ tree /dev/serial/by-id\n/dev/se",
-    "A hybrid boot architecture is being used:\n\n- **SPI Flash** stores the bootloader (U-Boot SPL and U-Boot Proper)\n- **eMMC** stores the full system image (Linux kernel and root filesystem)\n",
-    "Navigate to the br2-external releases page and\ndownload a release archive. The archives combine the bootstrap, debug, and\nFedora root filesystem artifacts.\n\nExtract the archive:\n\n```sh\n$ tar -xf adi_sc598_ezkit_defconfig-*.tar.xz\n$ cd adi_sc598_ezkit_defconfig-*/\n```\n\n\n```sh\n$ tar -xf adi_sc598_ezli",
-    "> **Warning**\n>\n> **Check Boot Mode Switch (S1)**\n> Before powering on, locate the rotary switch labeled \u201cS1 (Boot Mode Select)\u201d on the board.\n> Ensure the arrow on the dial is pointing to position \u201c0\u201d.\n\n\nYou need a multi-architecture GDB to load the bootloader.\n\n```sh\n~$ sudo apt-get install -y gdb",
-    "Start a file server in a new terminal on your PC in the release directory:\n\n```sh\n~$ python3 -m http.server\n```\n\n\n```sh\n~$ python -m http.server\n```\n\n\nFind your IP address:\n\n```sh\n~$ ip a\n```\n\n\n```sh\n~$ ipconfig\n```\n\n\nIn the U-Boot console, run the following after replacing `<your-pc-ip>`:\n\n```conso",
-    "After Linux boots, the system automatically enters an installer environment.\n\nSerial console displays a prompt:\n\n```console\n======== Installer Environment ========\nInstall U-Boot to SPI Flash\n\nThis will erase and program SPI flash.\nContinue? [y/N]:\n```\n\n\nType `y` to erase the flash contents and inst",
-    "The serial console presents a menu to select what to install on eMMC:\n\n```console\n======== Install Image on eMMC ========\n\nSelect what to install:\n  1) Buildroot kernel and root filesystem\n  2) Buildroot kernel and Fedora root filesystem\n  0) Skip\n\nChoice [0/1/2]:\n```\n\n\nAfter selecting, enter your P",
-    "After reboot from SPI flash, U-Boot does not boot automatically. At the U-Boot\nprompt, type:\n\n```console\n=> run mmcboot\n```\n\n\nU-Boot loads the kernel and device tree from the eMMC boot partition and starts\nLinux with the root filesystem on eMMC.\n",
-    "On first boot, a setup service prompts you to create a user account:\n\n```console\n======== First Boot Setup ========\nCreate your user account.\n\nUsername:\n```\n\n\nEnter a username and set a password when prompted. The user is created with\n`wheel` group membership. After setup completes, the board displa",
-    "The processors of the ADSP-SC84x family (ADSP-SC844 and\nADSP-SC846) have a one-time\nprogrammable (OTP) memory that holds the secure boot keys, boot options, an\nanti-rollback counter and general purpose data. U-Boot programs it with the\n`fuse writebuff` command: a buffer, built on the host from a JSO",
-    "- OTP bits can only change from 0 to 1. A blank part reads as zeros.\n- The OTP is programmed in 16-bit units, each of which can be programmed\n  **once**. Data therefore starts at an even offset and has an even length,\n  and a unit that holds a value cannot be changed, not even to set more bits.\n- A ",
-    "|Processor|U-Boot configuration|OTP driver|\n|ADSP-SC846|`sc846-som-ezkit_defconfig`, `sc846-som_defconfig`|Enabled|\n|ADSP-SC844|None|Not available|\n",
-    "`sc846-som-ezkit_defconfig` and `sc846-som_defconfig` enable the driver\nand the `fuse` commands. `${loadaddr}` is 0x90000000 on both boards,\nwhich is the address in the console output on this page.\n",
-    "The U-Boot fork has no board configuration for this processor. A board that\nis added for it has the `otp` node if its device tree includes\n`sc846.dtsi`, and needs the options of Enabling the feature in U-Boot. It\nuses the same OTP library as the ADSP-SC846.\n",
-    "A U-Boot with the ADSP OTP driver (`drivers/misc/adsp-otp*`) from the\nADI U-Boot fork is required. A configuration that does not\nenable the driver needs:\n\n```kconfig\nCONFIG_MISC=y\n# CONFIG_SPL_MISC is not set\nCONFIG_ADSP_OTP=y\nCONFIG_CMD_FUSE=y\nCONFIG_CMD_FUSE_WRITEBUFF=y\n```\n\n\nThe driver is only ne",
-    "The procedure that programs the OTP of these processors is not published.\nU-Boot therefore does not contain it: it is in the OTP library, a small\nbinary that Analog Devices distributes, named\n`adsp-uboot-otp-lib-sc84x.bin`. The library is not part of U-Boot.\n\n`adsp_otp_buf.py build` adds the library",
-    "The `fuse` commands address the OTP as bank 0, in 32-bit words: the word\nnumber is the byte offset divided by 4.\n|Field|Offset|Bytes|Word|Content|\n|`xspi_phy_cfg`, `xspi1_phy_cfg`|0x03c, 0x04c|16 each|0x0f, 0x13|PHY configuration of the two xSPI interfaces, for the boot ROM.|\n|`huk`|0x05c|32|0x17|Ha",
-    "```json\n{\n  \"soc\": \"sc84x\",\n  \"flags\": [\"lock\"],\n  \"fields\": {\n    \"gp1\": { \"offset\": 0, \"data\": [\"0x42\", \"0x4f\"] }\n  }\n}\n```\n\n\n**`soc`**\n:   `sc84x`. The name of a processor (`sc844` or `sc846`) is accepted\n:   as well and builds the same buffer.\n\n**`flags`**\n:   Optional list of the flags below.\n\n",
-    "|Flag|Meaning|\n|`lock`|Lock the part, after everything else has been programmed and verified. See Locking.|\n|`dry-run`|Check and report, program nothing. `adsp_otp_buf.py build --dry-run` sets it without a change to the JSON file.|\n|`emu-key-blank`|Lock with a blank debug key.|\n|`public-key-blank`|L",
-    "`boot_info` takes an object with up to six groups. Each setting is a\nnumber, and settings that are left out are not touched. A setting cannot be\ncleared again; this is why keys have an *invalidate* setting of their own.\n`adsp_otp_buf.py fields --soc sc84x` lists all the names.\n|Group|Setting|Meaning",
-    "The boot ROM applies the boot settings in the OTP on every boot, before any\napplication code runs. A setting that does not work can therefore keep the\npart from ever booting again, and U-Boot has no means to validate these\nsettings. It refuses each group of them unless the buffer carries the flag\nof",
-    "A locked part only boots secure boot streams. The lock takes effect at the\nnext reset.\n\nU-Boot refuses to lock unless:\n\n- the public key that secure boot authenticates with is programmed, in the\n  OTP or by the same buffer. This key is `public_key0`, or `public_key1`\n  if `pubkey0Inv` is set. `publi",
-    "This example provisions a blank part for secure boot and locks it.\n\nGenerate the keys with `signtool` from CrossCore Embedded Studio: the\nkeypair that boot streams are signed with, the public key from it for the\nOTP, a random AES key for encrypted boot streams and eight random 32-bit\nvalues as debug",
-    "Load the buffer into memory with any command that loads a file (`tftp`,\n`fatload`, `loady`, \u2026) and pass its address to `fuse writebuff`. The\nexamples use `${loadaddr}`, the load address of the board (see\nSupported processors).\n\n> **Note**\n>\n> Write `${loadaddr}` with the braces. The ADSP boards do n",
-    "`fuse read 0 <word> [<count>]` reads words, with the word numbers of\nTable 2. A word is shown as a number, so its\nfour bytes appear in reverse order: the `gp1` bytes `42 4f 41 52`\n(\u201cBOAR\u201d) read as `52414f42`. After the example, `gp1` holds the board\nserial number:\n\n```console\n=> fuse read 0 0xc9 2\nR",
-    "U-Boot prints the reason after the name of the OTP device,\n`adsp-otp otp@31011000:`, and programs nothing.\n|Message|What to do|\n|`not an ADSP OTP buffer (bad magic)`|Check the address; write `${loadaddr}` with braces.|\n|`the OTP can only be accessed from the secure state: U-Boot must run at EL3`|Use",
     "List of ADI JTAG debuggers\n|JTAG version|Product Page|\n|ICE-1000|EMULATORS|\n|ICE-1500|EMULATORS|\n|ICE-2000|EMULATORS|\n|Debug Agent|usually comes on carrier boards like EV-SOMCRR-EZLITE and EV-SOMCRR-EZKITE|\n\n\nAll of the debuggers above support OpenOCD\n",
     "|JTAG version|Voltage level switch|Voltage Levels|\n|ICE-1000|manual|1.8/3.3V|\n|ICE-1500|manual|1.8/3.3V|\n|ICE-2000|automatic|1.8/3.3V|\n|Debug Agent|manual|1.8/3.3V|\n",
     "|ADSP Product|Voltage Level|Supported ICE|\n|ADSP-SC573|3.3V|1000/1500/2000/Debug Agent|\n|ADSP-SC589|3.3V|1000/1500/2000/Debug Agent|\n|ADSP-SC594|3.3V|1000/1500/2000/Debug Agent|\n|ADSP-SC598|3.3V|1000/1500/2000/Debug Agent|\n|ADSP-SC846|1.8V|1000/1500/Debug Agent|\n\n\n> **Caution**\n>\n> For ADSP-SC84x pr",
-    "The ADSP-SC5xx processors include two important hardware protection\nunits that help secure and protect system resources from unintended access or modification.\n\n> **Note**\n>\n> This documentation applies to all SHARC Connect processors (SC57x, SC58x, SC59x).\n> The core concepts are the same across al",
-    "The system protection features consist of:\n\n- **System Protection Unit (SPU)** - Protects peripheral registers from\n  unauthorized writes\n- **System Memory Protection Unit (SMPU)** - Protects memory regions from\n  unauthorized read/write access\n\n\nThese protection mechanisms work together to create a",
-    "Use the system protection features when you need to:\n\n- Prevent unintended configuration changes to critical peripherals\n- Implement security boundaries between secure and non-secure software\n- Protect sensitive memory regions from unauthorized access\n- Create multiple protection zones with differen",
-    "- Lock down clock, power, and boot configuration registers after system\n  initialization to prevent accidental reconfiguration that could\n  destabilize the system.\n- Configure SPU and SMPU to enforce ARM TrustZone security boundaries,\n  ensuring secure firmware has exclusive access to sensitive peri",
-    "The following pages describe each protection unit in detail:\n\n- System Protection Unit (SPU)\n  What Does the SPU Do?\n  Key Features\n  How It Works\n  Basic Configuration\n  Error Handling\n  Peripherals with Global Lock Support\n  Register Summary\n  Important Notes\n  Current Linux Support Status\n  See A",
     "ADI supports running Linux on all ADSP SoCs with Cortex-A5 and A55 cores.\nThat includes the following repositories. New features are tracked in the\nADSP Github Project\nand coordinated with the community during weekly public office hours at 17:00 CET\non Thursdays using a\nJitsi meeting.\n\nTo set up new",
     "The ADSP Linux team maintains branches based on upstream releases (see\nADI Linux version support).\n\nChanges made to support ADI hardware is upstreamed as quickly as possible.\nUntil those changes have been accepted upstream, they are maintained in the\nfollowing ADI forks.\n\nRelease versions include th",
     "For Yocto support see Yocto below.\n\n- ADI adsp-ldr repository\n  v1.0.0\n  v1.0.1\n  v1.0.2\n  v1.0.3\n- ADI lnxdsp-repo-manifest repository\n- ADI br2-external repository\n  v2025.05:\n  Release 0.1.0\n  Release 0.2.0\n  v2026.02:\n  Release 0.1.0\n  Release 0.2.0\n  Release 0.2.0\n- ADI rpmsg-examples repositor",
@@ -68,6 +28,15 @@
     "- Don\u2019t lock peripherals before completing all initialization. You might lock\n  yourself out and need a hard reset.\n- If you lock the SPU\u2019s control register but forget to protect the SPU\u2019s own\n  WP register (WP121), someone can still modify the protection settings.\n- Global lock only works if the pe",
     "SPU driver support is currently being tracked in the ADI Linux kernel repository\n(Implement system partitioning in ADSP SoCs).\n\nThe ADI DSP Linux kernel and accompanying examples are designed with the intent\nthat the ARM core owns and allocates most of the system\u2019s peripherals.\nThe accompanying SHAR",
     "- System Memory Protection Unit (SMPU) for memory protection\n- System Protection Features for overview of protection features\n- Hardware Reference Manuals for\n  SC57x,\n  SC58x,\n  SC592/SC594,\n  and SC595/SC596/SC598\n- Silicon Anomaly 20000003 in the applicable anomaly list for\n  SC57x,\n  SC58x,\n  SC",
+    "> **Attention**\n>\n> Work-in-progress, not all content available at the\n> wiki\n> has been imported yet.\n\n\nSoftware, documentation and reference designs for Analog Devices\nproducts.\n\nThe System Level documentation provides developers using Analog Devices\nproducts with software and documentation, inclu",
+    "Reference Designs\n\nReference designs combining mixed signal hardware, software and\nalgorithms.\n\nProducts\n\nEvaluation boards, embedded processors and lab tools for hardware\ndevelopment.\n\nTools\n\nActive learning modules and debug adapters, with drivers and\nfirmware.\n\nADC Platforms\n\nIntegrated evaluatio",
+    "Kuiper\n\nDebian-based Linux distribution with tools and drivers for evaluation\nhardware.\n\nKernel and devicetrees\n\nBuild guides for the Linux kernel and devicetrees across supported\nplatforms.\n\nSoftware\n\nLibraries, toolboxes and applications for device control and data\nacquisition.\n",
+    "Tutorials & Workshops\n\nHands-on tutorials and workshops covering mixed signal basics and\nsystem design.\n\nUniversity Program\n\nLearning tools and practical courses for the next generation of design\nengineers.\n",
+    "The ADSP-SC5xx processors include two important hardware protection\nunits that help secure and protect system resources from unintended access or modification.\n\n> **Note**\n>\n> This documentation applies to all SHARC Connect processors (SC57x, SC58x, SC59x).\n> The core concepts are the same across al",
+    "The system protection features consist of:\n\n- **System Protection Unit (SPU)** - Protects peripheral registers from\n  unauthorized writes\n- **System Memory Protection Unit (SMPU)** - Protects memory regions from\n  unauthorized read/write access\n\n\nThese protection mechanisms work together to create a",
+    "Use the system protection features when you need to:\n\n- Prevent unintended configuration changes to critical peripherals\n- Implement security boundaries between secure and non-secure software\n- Protect sensitive memory regions from unauthorized access\n- Create multiple protection zones with differen",
+    "- Lock down clock, power, and boot configuration registers after system\n  initialization to prevent accidental reconfiguration that could\n  destabilize the system.\n- Configure SPU and SMPU to enforce ARM TrustZone security boundaries,\n  ensuring secure firmware has exclusive access to sensitive peri",
+    "The following pages describe each protection unit in detail:\n\n- System Protection Unit (SPU)\n  What Does the SPU Do?\n  Key Features\n  How It Works\n  Basic Configuration\n  Error Handling\n  Peripherals with Global Lock Support\n  Register Summary\n  Important Notes\n  Current Linux Support Status\n  See A",
     "The System Memory Protection Unit (SMPU) provides flexible protection of memory\nregions against unauthorized read or write access. Think of it as a security\ncheckpoint for memory. This peripheral examines every memory transaction and\ndecides whether to allow or block it.\n\n> **Note**\n>\n> This guide a",
     "The SMPU protects specific memory regions from unauthorized read or write\ntransactions by specific cores and DMA requesters. We can configure:\n\n- Which memory regions to protect\n- Whether to protect reads, writes, or both\n- Which bus requesters are allowed to access each region\n- Whether secure or n",
     "- **Multiple SMPU Instances** - Each processor family has multiple SMPU\n  instances protecting different memory paths; the number and configuration\n  varies by family.\n- **Multiple Protection Regions** - Each SMPU instance can monitor up to 8\n  memory regions simultaneously, each with its own size a",
@@ -87,11 +56,37 @@
     "- An overly permissive mask might allow more IDs than intended. Always verify\n  your mask matches only the intended IDs.\n- After reset, only secure transactions are allowed. If you\u2019re running non-secure\n  code, you must enable non-secure transactions or you\u2019ll be blocked.\n- Don\u2019t enable protection o",
     "SMPU Linux support is currently under development\n(PR #3339).\n\nThe ADI DSP Linux kernel and accompanying examples are designed with the intent\nthat the ARM core owns and allocates most of the system\u2019s peripherals.\nThe accompanying SHARC examples leverage peripherals minimally to prevent\ncontention w",
     "- System Protection Unit (SPU) for peripheral protection\n- System Protection Features for overview of protection features\n- Hardware Reference Manuals for\n  SC57x,\n  SC58x,\n  SC592/SC594,\n  and SC595/SC596/SC598\n- Silicon Anomaly 20000003 in the applicable anomaly list for\n  SC57x,\n  SC58x,\n  SC591/",
-    "Analog Devices Digital Signal Processors (ADSP) are industry standards for both\nautomotive and consumer audio.\n",
-    "The Neural DSP Quad Cortex is a flagship\nfloorboard amp modeler that utilizes the ADSP-SC589 (Quad-Core SHARC+). The dual SHARC+ cores\nprovide the high-performance floating-point processing required for neural\ncapture, an AI-driven process that replicates physical amplifiers and effects\nwith extreme",
-    "The Dante Embedded Platform (DEP) is available as a software-based solution for\nADSP-SC5xx processors. Manufacturers can integrate high-performance Dante\naudio-over-IP networking directly onto the chip\u2019s ARM core. This provides a\nsingle-chip solution for low-latency networked audio, eliminating the ",
-    "Modern vehicles use high-performance SHARC+ processors (like the **SC59x**\nseries) to manage complex cabin acoustics.\n\n- **Road Noise Cancellation (RNC):** SHARC+ processors generate anti-noise\n  signals in real-time to cancel tire and road vibrations. This requires the\n  extremely low deterministic",
-    "Automotive Grade Linux is a project under The Linux Foundation that defines a\nfull software stack for vehicles. It classically targets infotainment systems,\nbut in 2026 expanded support to the Electronic Control Unit (ECU) of vehicles.\nIt provides a complex layering of software based on virtualizati",
+    "The processors of the ADSP-SC84x family (ADSP-SC844 and\nADSP-SC846) have a one-time\nprogrammable (OTP) memory that holds the secure boot keys, boot options, an\nanti-rollback counter and general purpose data. U-Boot programs it with the\n`fuse writebuff` command: a buffer, built on the host from a JSO",
+    "- OTP bits can only change from 0 to 1. A blank part reads as zeros.\n- The OTP is programmed in 16-bit units, each of which can be programmed\n  **once**. Data therefore starts at an even offset and has an even length,\n  and a unit that holds a value cannot be changed, not even to set more bits.\n- A ",
+    "|Processor|U-Boot configuration|OTP driver|\n|ADSP-SC846|`sc846-som-ezkit_defconfig`|Enabled|\n|ADSP-SC844|None|Not available|\n",
+    "`sc846-som-ezkit_defconfig` enables the driver and the `fuse` commands.\n`${loadaddr}` is 0x90000000, which is the address in the console output on\nthis page.\n",
+    "The U-Boot fork has no board configuration for this processor. A board that\nis added for it has the `otp` node if its device tree includes\n`sc846.dtsi`, and needs the options of Enabling the feature in U-Boot. It\nuses the same OTP library as the ADSP-SC846.\n",
+    "A U-Boot with the ADSP OTP driver (`drivers/misc/adsp-otp*`) from the\nADI U-Boot fork is required. A configuration that does not\nenable the driver needs:\n\n```kconfig\nCONFIG_MISC=y\n# CONFIG_SPL_MISC is not set\nCONFIG_ADSP_OTP=y\nCONFIG_CMD_FUSE=y\nCONFIG_CMD_FUSE_WRITEBUFF=y\n```\n\n\nThe driver is only ne",
+    "The procedure that programs the OTP of these processors is not published.\nU-Boot therefore does not contain it: it is in the OTP library, a small\nbinary that Analog Devices distributes, named\n`adsp-uboot-otp-lib-sc84x.bin`. The library is not part of U-Boot.\n\n`adsp_otp_buf.py build` adds the library",
+    "The `fuse` commands address the OTP as bank 0, in 32-bit words: the word\nnumber is the byte offset divided by 4.\n|Field|Offset|Bytes|Word|Content|\n|`xspi_phy_cfg`, `xspi1_phy_cfg`|0x03c, 0x04c|16 each|0x0f, 0x13|PHY configuration of the two xSPI interfaces, for the boot ROM.|\n|`huk`|0x05c|32|0x17|Ha",
+    "```json\n{\n  \"soc\": \"sc84x\",\n  \"flags\": [\"lock\"],\n  \"fields\": {\n    \"gp1\": { \"offset\": 0, \"data\": [\"0x42\", \"0x4f\"] }\n  }\n}\n```\n\n\n**`soc`**\n:   `sc84x`. The name of a processor (`sc844` or `sc846`) is accepted\n:   as well and builds the same buffer.\n\n**`flags`**\n:   Optional list of the flags below.\n\n",
+    "|Flag|Meaning|\n|`lock`|Lock the part, after everything else has been programmed and verified. See Locking.|\n|`dry-run`|Check and report, program nothing. `adsp_otp_buf.py build --dry-run` sets it without a change to the JSON file.|\n|`emu-key-blank`|Lock with a blank debug key.|\n|`public-key-blank`|L",
+    "`boot_info` takes an object with up to six groups. Each setting is a\nnumber, and settings that are left out are not touched. A setting cannot be\ncleared again; this is why keys have an *invalidate* setting of their own.\n`adsp_otp_buf.py fields --soc sc84x` lists all the names.\n|Group|Setting|Meaning",
+    "The boot ROM applies the boot settings in the OTP on every boot, before any\napplication code runs. A setting that does not work can therefore keep the\npart from ever booting again, and U-Boot has no means to validate these\nsettings. It refuses each group of them unless the buffer carries the flag\nof",
+    "A locked part only boots secure boot streams. The lock takes effect at the\nnext reset.\n\nU-Boot refuses to lock unless:\n\n- the public key that secure boot authenticates with is programmed, in the\n  OTP or by the same buffer. This key is `public_key0`, or `public_key1`\n  if `pubkey0Inv` is set. `publi",
+    "This example provisions a blank part for secure boot and locks it.\n\nGenerate the keys with `signtool` from CrossCore Embedded Studio: the\nkeypair that boot streams are signed with, the public key from it for the\nOTP, a random AES key for encrypted boot streams and eight random 32-bit\nvalues as debug",
+    "Load the buffer into memory with any command that loads a file (`tftp`,\n`fatload`, `loady`, \u2026) and pass its address to `fuse writebuff`. The\nexamples use `${loadaddr}`, the load address of the board (see\nSupported processors).\n\n> **Note**\n>\n> Write `${loadaddr}` with the braces. The ADSP boards do n",
+    "`fuse read 0 <word> [<count>]` reads words, with the word numbers of\nTable 2. A word is shown as a number, so its\nfour bytes appear in reverse order: the `gp1` bytes `42 4f 41 52`\n(\u201cBOAR\u201d) read as `52414f42`. After the example, `gp1` holds the board\nserial number:\n\n```console\n=> fuse read 0 0xc9 2\nR",
+    "U-Boot prints the reason after the name of the OTP device,\n`adsp-otp otp@31011000:`, and programs nothing.\n|Message|What to do|\n|`not an ADSP OTP buffer (bad magic)`|Check the address; write `${loadaddr}` with braces.|\n|`the OTP can only be accessed from the secure state: U-Boot must run at EL3`|Use",
+    "ADSP evaluation boards do not ship with pre-installed software. The chips also\ndo not support booting directly from SD cards. Therefore the evaluation boards\nneed to be bootstrapped over JTAG using either an external JTAG debugger such\nas the ADI ICE-1000 or ICE-2000\nor a JTAG debugger embedded on s",
+    "See JTAG for the supported ICE versions and voltage levels.\n\nTo communicate with the board, you must build and run the ADI fork of OpenOCD.\n",
+    "```sh\n~$ sudo apt install -y git autoconf automake libtool pkg-config \\\n      libjim-dev gcc g++ make texinfo gdb-multiarch libusb-1.0-0-dev\n```\n\n\n```sh\n~$ sudo dnf install -y git autoconf automake libtool pkgconfig \\\n     jimtcl-devel gcc gcc-c++ make texinfo gdb libusb1-devel\n```\n\n\n```sh\n#Open a M",
+    "```sh\n~$ git clone https://github.com/analogdevicesinc/openocd\n~$ cd openocd\n~/openocd$ ./bootstrap\n~/openocd$ ./configure\n~/openocd$ make -j$(nproc)\n```\n\n\nOn Windows, the resulting `openocd.exe` can be run directly.\n",
+    "Run `openocd` from the cloned repository. Select the interface configuration\nthat matches your JTAG connection.\n\nFor the EV-SC598-SOM or EV-SC846-SOM with an ICE-1000, run:\n\n```sh\n~/openocd$ sudo src/openocd -f ice1000.cfg \\\n      -f adspsc59x_a55.cfg \\\n      --search tcl/ \\\n      --search tcl/inter",
+    "A serial console is highly recommended for interacting with U-Boot and Linux.\n\nConnect a standard USB-C cable from your PC to the SoM.\n\nWhen connecting to ADSP evaluation boards, the console appears as a CP2102N\nUSB-to-UART bridge with a unique serial number:\n\n```sh\n~$ tree /dev/serial/by-id\n/dev/se",
+    "A hybrid boot architecture is being used:\n\n- **SPI Flash** stores the bootloader (U-Boot SPL and U-Boot Proper)\n- **eMMC** stores the full system image (Linux kernel and root filesystem)\n",
+    "Navigate to the br2-external releases page and\ndownload a release archive. The archives combine the bootstrap, debug, and\nFedora root filesystem artifacts.\n\nExtract the archive:\n\n```sh\n$ tar -xf adi_sc598_ezkit_defconfig-*.tar.xz\n$ cd adi_sc598_ezkit_defconfig-*/\n```\n\n\n```sh\n$ tar -xf adi_sc598_ezli",
+    "> **Warning**\n>\n> **Check Boot Mode Switch (S1)**\n> Before powering on, locate the rotary switch labeled \u201cS1 (Boot Mode Select)\u201d on the board.\n> Ensure the arrow on the dial is pointing to position \u201c0\u201d.\n\n\nYou need a multi-architecture GDB to load the bootloader.\n\n```sh\n~$ sudo apt-get install -y gdb",
+    "Start a file server in a new terminal on your PC in the release directory:\n\n```sh\n~$ python3 -m http.server\n```\n\n\n```sh\n~$ python -m http.server\n```\n\n\nFind your IP address:\n\n```sh\n~$ ip a\n```\n\n\n```sh\n~$ ipconfig\n```\n\n\nIn the U-Boot console, run the following after replacing `<your-pc-ip>`:\n\n```conso",
+    "After Linux boots, the system automatically enters an installer environment.\n\nSerial console displays a prompt:\n\n```console\n======== Installer Environment ========\nInstall U-Boot to SPI Flash\n\nThis will erase and program SPI flash.\nContinue? [y/N]:\n```\n\n\nType `y` to erase the flash contents and inst",
+    "The serial console presents a menu to select what to install on eMMC:\n\n```console\n======== Install Image on eMMC ========\n\nSelect what to install:\n  1) Buildroot kernel and root filesystem\n  2) Buildroot kernel and Fedora root filesystem\n  0) Skip\n\nChoice [0/1/2]:\n```\n\n\nAfter selecting, enter your P",
+    "After reboot from SPI flash, U-Boot does not boot automatically. At the U-Boot\nprompt, type:\n\n```console\n=> run mmcboot\n```\n\n\nU-Boot loads the kernel and device tree from the eMMC boot partition and starts\nLinux with the root filesystem on eMMC.\n",
+    "On first boot, a setup service prompts you to create a user account:\n\n```console\n======== First Boot Setup ========\nCreate your user account.\n\nUsername:\n```\n\n\nEnter a username and set a password when prompted. The user is created with\n`wheel` group membership. After setup completes, the board displa",
     "The ADSP clock architecture is made up of a few core hardware blocks that are\nresponsible for generating and routing core system clocks throughout the SoC.\nThe exact clock trees between SoCs can vary however they share a common\nstructure between them, allowing customers to configure system clocks to",
     "The CGU is responsible for generating all core system clocks used throughout\nthe ADSP SoCs, it is made up of various core parts such as the PLL\n(phased-locked loops), divider clocks and clock gating control. The ADSP SoCs\nhave two CGU blocks, CGU0 and CGU1. By default core system peripherals are\nclo",
     "The Clock Distribution Unit (CDU) selects and routes clocks generated by the\nCGUs to core SoC peripherals. Each CDU output (`CLKO[n]`) contains a\nmultiplexer that selects one of up to four possible input clocks, along with\nclock gating functionality used to enable or disable the output. Each\n`CLKO[n",
@@ -101,54 +96,19 @@
     "The Linux common clock framework exposes `clk_summary` through `debugfs`.\nThis provides an overview of the clocks registered with Linux, including their\nparent relationships, enable states, and current clock rates.\n\nTo view the clock summary:\n\n```console\n$ cat /sys/kernel/debug/clk/clk_summary\n```\n\n",
     "The ADSP CDU driver exposes a register dump through `debugfs` for CDU\nspecific clock debugging. The dump provides the live CDU register state,\nincluding input clock selection, output enable state, and CDU status\ninformation.\n\nTo view the CDU register dump:\n\n```console\n$ cat /sys/kernel/debug/clk/cdu",
     "The clock tree structure varies between ADSP SoCs depending on the available\nCGU, CDU, and peripheral clocking requirements. The following section details\nSoC-specific clock trees and how clocks are routed throughout the system.\n",
-    "```mermaid\n\n        graph LR\n    Crystal[\"SYS_CLKIN0<br/>25 MHz<br/>(sc5xx.dtsi:80)\"]\n\n    subgraph CGU0[\"CGU0 - Main CGU (clk-adi-sc598.c:100-209)\"]\n        DF0[\"DF: \u00f71<br/>25 MHz\"]\n        VCO0[\"VCO: \u00d780<br/>2000 MHz<br/>(CGU_CTL MSEL)\"]\n        PLL0[\"PLLCLK: \u00f72<br/>1000 MHz<br/>(line 125-128)\"]\n\n"
+    "```mermaid\n\n        graph LR\n    Crystal[\"SYS_CLKIN0<br/>25 MHz<br/>(sc5xx.dtsi:80)\"]\n\n    subgraph CGU0[\"CGU0 - Main CGU (clk-adi-sc598.c:100-209)\"]\n        DF0[\"DF: \u00f71<br/>25 MHz\"]\n        VCO0[\"VCO: \u00d780<br/>2000 MHz<br/>(CGU_CTL MSEL)\"]\n        PLL0[\"PLLCLK: \u00f72<br/>1000 MHz<br/>(line 125-128)\"]\n\n",
+    "Analog Devices Digital Signal Processors (ADSP) are industry standards for both\nautomotive and consumer audio.\n",
+    "The Neural DSP Quad Cortex is a flagship\nfloorboard amp modeler that utilizes the ADSP-SC589 (Quad-Core SHARC+). The dual SHARC+ cores\nprovide the high-performance floating-point processing required for neural\ncapture, an AI-driven process that replicates physical amplifiers and effects\nwith extreme",
+    "The Dante Embedded Platform (DEP) is available as a software-based solution for\nADSP-SC5xx processors. Manufacturers can integrate high-performance Dante\naudio-over-IP networking directly onto the chip\u2019s ARM core. This provides a\nsingle-chip solution for low-latency networked audio, eliminating the ",
+    "Modern vehicles use high-performance SHARC+ processors (like the **SC59x**\nseries) to manage complex cabin acoustics.\n\n- **Road Noise Cancellation (RNC):** SHARC+ processors generate anti-noise\n  signals in real-time to cancel tire and road vibrations. This requires the\n  extremely low deterministic",
+    "Automotive Grade Linux is a project under The Linux Foundation that defines a\nfull software stack for vehicles. It classically targets infotainment systems,\nbut in 2026 expanded support to the Electronic Control Unit (ECU) of vehicles.\nIt provides a complex layering of software based on virtualizati"
   ],
   "url": [
-    "",
-    "#apps-solutions",
-    "#firmware-software",
-    "#learning",
     "products",
     "products/adsp",
-    "products/adsp/setup",
-    "products/adsp/setup#jtag-openocd-setup",
-    "products/adsp/setup#install-dependencies",
-    "products/adsp/setup#build-openocd",
-    "products/adsp/setup#run-openocd",
-    "products/adsp/setup#serial-console-setup",
-    "products/adsp/setup#booting-the-system",
-    "products/adsp/setup#download-release",
-    "products/adsp/setup#boot-u-boot-proper",
-    "products/adsp/setup#boot-linux",
-    "products/adsp/setup#install-u-boot",
-    "products/adsp/setup#install-emmc-image",
-    "products/adsp/setup#boot-linux-from-emmc",
-    "products/adsp/setup#first-boot-setup",
-    "products/adsp/sc84x-otp",
-    "products/adsp/sc84x-otp#limitations",
-    "products/adsp/sc84x-otp#supported-processors",
-    "products/adsp/sc84x-otp#adsp-sc846",
-    "products/adsp/sc84x-otp#adsp-sc844",
-    "products/adsp/sc84x-otp#enabling-the-feature-in-u-boot",
-    "products/adsp/sc84x-otp#otp-library",
-    "products/adsp/sc84x-otp#otp-regions",
-    "products/adsp/sc84x-otp#json-description",
-    "products/adsp/sc84x-otp#flags",
-    "products/adsp/sc84x-otp#the-boot-info-field",
-    "products/adsp/sc84x-otp#boot-configuration",
-    "products/adsp/sc84x-otp#locking",
-    "products/adsp/sc84x-otp#complete-example",
-    "products/adsp/sc84x-otp#programming",
-    "products/adsp/sc84x-otp#reading-back-and-verifying",
-    "products/adsp/sc84x-otp#refused-buffers",
     "products/adsp/jtag",
     "products/adsp/jtag#supported-adsp-scxxx-products-by-ice-debugger",
     "products/adsp/jtag#ice-jtag-adsp-products-voltage-levels",
-    "products/adsp/system-protection",
-    "products/adsp/system-protection#overview",
-    "products/adsp/system-protection#when-to-use-these-features",
-    "products/adsp/system-protection#common-use-cases",
-    "products/adsp/system-protection#detailed-documentation",
     "products/adsp/linux-support",
     "products/adsp/linux-support#upstream-forks",
     "products/adsp/linux-support#adi-repositories",
@@ -172,6 +132,15 @@
     "products/adsp/spu#important-notes",
     "products/adsp/spu#current-linux-support-status",
     "products/adsp/spu#see-also",
+    "",
+    "#apps-solutions",
+    "#firmware-software",
+    "#learning",
+    "products/adsp/system-protection",
+    "products/adsp/system-protection#overview",
+    "products/adsp/system-protection#when-to-use-these-features",
+    "products/adsp/system-protection#common-use-cases",
+    "products/adsp/system-protection#detailed-documentation",
     "products/adsp/smpu",
     "products/adsp/smpu#what-does-the-smpu-do",
     "products/adsp/smpu#key-features",
@@ -191,11 +160,37 @@
     "products/adsp/smpu#important-notes",
     "products/adsp/smpu#current-linux-support-status",
     "products/adsp/smpu#see-also",
-    "products/adsp/use-cases",
-    "products/adsp/use-cases#neural-dsp-quad-cortex",
-    "products/adsp/use-cases#audinate-dante-networking",
-    "products/adsp/use-cases#automotive",
-    "products/adsp/use-cases#automotive-grade-linux",
+    "products/adsp/sc84x-otp",
+    "products/adsp/sc84x-otp#limitations",
+    "products/adsp/sc84x-otp#supported-processors",
+    "products/adsp/sc84x-otp#adsp-sc846",
+    "products/adsp/sc84x-otp#adsp-sc844",
+    "products/adsp/sc84x-otp#enabling-the-feature-in-u-boot",
+    "products/adsp/sc84x-otp#otp-library",
+    "products/adsp/sc84x-otp#otp-regions",
+    "products/adsp/sc84x-otp#json-description",
+    "products/adsp/sc84x-otp#flags",
+    "products/adsp/sc84x-otp#the-boot-info-field",
+    "products/adsp/sc84x-otp#boot-configuration",
+    "products/adsp/sc84x-otp#locking",
+    "products/adsp/sc84x-otp#complete-example",
+    "products/adsp/sc84x-otp#programming",
+    "products/adsp/sc84x-otp#reading-back-and-verifying",
+    "products/adsp/sc84x-otp#refused-buffers",
+    "products/adsp/setup",
+    "products/adsp/setup#jtag-openocd-setup",
+    "products/adsp/setup#install-dependencies",
+    "products/adsp/setup#build-openocd",
+    "products/adsp/setup#run-openocd",
+    "products/adsp/setup#serial-console-setup",
+    "products/adsp/setup#booting-the-system",
+    "products/adsp/setup#download-release",
+    "products/adsp/setup#boot-u-boot-proper",
+    "products/adsp/setup#boot-linux",
+    "products/adsp/setup#install-u-boot",
+    "products/adsp/setup#install-emmc-image",
+    "products/adsp/setup#boot-linux-from-emmc",
+    "products/adsp/setup#first-boot-setup",
     "products/adsp/adsp-clock-architecture",
     "products/adsp/adsp-clock-architecture#clock-generation-unit-cgu",
     "products/adsp/adsp-clock-architecture#clock-distribution-unit-cdu",
@@ -205,230 +200,20 @@
     "products/adsp/adsp-clock-architecture#ccf-clock-summary",
     "products/adsp/adsp-clock-architecture#cdu-register-dump",
     "products/adsp/adsp-clock-architecture#adsp-clock-trees",
-    "products/adsp/adsp-clock-architecture#sc598-clock-tree"
+    "products/adsp/adsp-clock-architecture#sc598-clock-tree",
+    "products/adsp/use-cases",
+    "products/adsp/use-cases#neural-dsp-quad-cortex",
+    "products/adsp/use-cases#audinate-dante-networking",
+    "products/adsp/use-cases#automotive",
+    "products/adsp/use-cases#automotive-grade-linux"
   ],
   "hierarchy": [
-    [
-      "System Level Documentation"
-    ],
-    [
-      "System Level Documentation",
-      "Apps & Solutions"
-    ],
-    [
-      "System Level Documentation",
-      "Firmware & Software"
-    ],
-    [
-      "System Level Documentation",
-      "Learning"
-    ],
     [
       "Products"
     ],
     [
       "Products",
       "Digital Signal Processors (ADSP)"
-    ],
-    [
-      "Products",
-      "Digital Signal Processors (ADSP)",
-      "Getting started"
-    ],
-    [
-      "Products",
-      "Digital Signal Processors (ADSP)",
-      "Getting started",
-      "JTAG & OpenOCD Setup"
-    ],
-    [
-      "Products",
-      "Digital Signal Processors (ADSP)",
-      "Getting started",
-      "JTAG & OpenOCD Setup",
-      "Install Dependencies"
-    ],
-    [
-      "Products",
-      "Digital Signal Processors (ADSP)",
-      "Getting started",
-      "JTAG & OpenOCD Setup",
-      "Build OpenOCD"
-    ],
-    [
-      "Products",
-      "Digital Signal Processors (ADSP)",
-      "Getting started",
-      "JTAG & OpenOCD Setup",
-      "Run OpenOCD"
-    ],
-    [
-      "Products",
-      "Digital Signal Processors (ADSP)",
-      "Getting started",
-      "Serial Console Setup"
-    ],
-    [
-      "Products",
-      "Digital Signal Processors (ADSP)",
-      "Getting started",
-      "Booting the System"
-    ],
-    [
-      "Products",
-      "Digital Signal Processors (ADSP)",
-      "Getting started",
-      "Booting the System",
-      "Download Release"
-    ],
-    [
-      "Products",
-      "Digital Signal Processors (ADSP)",
-      "Getting started",
-      "Booting the System",
-      "Boot U-Boot Proper"
-    ],
-    [
-      "Products",
-      "Digital Signal Processors (ADSP)",
-      "Getting started",
-      "Booting the System",
-      "Boot Linux"
-    ],
-    [
-      "Products",
-      "Digital Signal Processors (ADSP)",
-      "Getting started",
-      "Booting the System",
-      "Install U-Boot"
-    ],
-    [
-      "Products",
-      "Digital Signal Processors (ADSP)",
-      "Getting started",
-      "Booting the System",
-      "Install eMMC Image"
-    ],
-    [
-      "Products",
-      "Digital Signal Processors (ADSP)",
-      "Getting started",
-      "Booting the System",
-      "Boot Linux from eMMC"
-    ],
-    [
-      "Products",
-      "Digital Signal Processors (ADSP)",
-      "Getting started",
-      "Booting the System",
-      "First Boot Setup"
-    ],
-    [
-      "Products",
-      "Digital Signal Processors (ADSP)",
-      "SC84x OTP programming"
-    ],
-    [
-      "Products",
-      "Digital Signal Processors (ADSP)",
-      "SC84x OTP programming",
-      "Limitations"
-    ],
-    [
-      "Products",
-      "Digital Signal Processors (ADSP)",
-      "SC84x OTP programming",
-      "Supported processors"
-    ],
-    [
-      "Products",
-      "Digital Signal Processors (ADSP)",
-      "SC84x OTP programming",
-      "Supported processors",
-      "ADSP-SC846"
-    ],
-    [
-      "Products",
-      "Digital Signal Processors (ADSP)",
-      "SC84x OTP programming",
-      "Supported processors",
-      "ADSP-SC844"
-    ],
-    [
-      "Products",
-      "Digital Signal Processors (ADSP)",
-      "SC84x OTP programming",
-      "Enabling the feature in U-Boot"
-    ],
-    [
-      "Products",
-      "Digital Signal Processors (ADSP)",
-      "SC84x OTP programming",
-      "OTP library"
-    ],
-    [
-      "Products",
-      "Digital Signal Processors (ADSP)",
-      "SC84x OTP programming",
-      "OTP regions"
-    ],
-    [
-      "Products",
-      "Digital Signal Processors (ADSP)",
-      "SC84x OTP programming",
-      "JSON description"
-    ],
-    [
-      "Products",
-      "Digital Signal Processors (ADSP)",
-      "SC84x OTP programming",
-      "JSON description",
-      "Flags"
-    ],
-    [
-      "Products",
-      "Digital Signal Processors (ADSP)",
-      "SC84x OTP programming",
-      "JSON description",
-      "The boot_info field"
-    ],
-    [
-      "Products",
-      "Digital Signal Processors (ADSP)",
-      "SC84x OTP programming",
-      "JSON description",
-      "Boot configuration"
-    ],
-    [
-      "Products",
-      "Digital Signal Processors (ADSP)",
-      "SC84x OTP programming",
-      "JSON description",
-      "Locking"
-    ],
-    [
-      "Products",
-      "Digital Signal Processors (ADSP)",
-      "SC84x OTP programming",
-      "Complete example"
-    ],
-    [
-      "Products",
-      "Digital Signal Processors (ADSP)",
-      "SC84x OTP programming",
-      "Programming"
-    ],
-    [
-      "Products",
-      "Digital Signal Processors (ADSP)",
-      "SC84x OTP programming",
-      "Reading back and verifying"
-    ],
-    [
-      "Products",
-      "Digital Signal Processors (ADSP)",
-      "SC84x OTP programming",
-      "Refused buffers"
     ],
     [
       "Products",
@@ -446,35 +231,6 @@
       "Digital Signal Processors (ADSP)",
       "JTAG",
       "ICE JTAG ADSP Products Voltage levels"
-    ],
-    [
-      "Products",
-      "Digital Signal Processors (ADSP)",
-      "System Protection Features"
-    ],
-    [
-      "Products",
-      "Digital Signal Processors (ADSP)",
-      "System Protection Features",
-      "Overview"
-    ],
-    [
-      "Products",
-      "Digital Signal Processors (ADSP)",
-      "System Protection Features",
-      "When to Use These Features"
-    ],
-    [
-      "Products",
-      "Digital Signal Processors (ADSP)",
-      "System Protection Features",
-      "Common Use Cases"
-    ],
-    [
-      "Products",
-      "Digital Signal Processors (ADSP)",
-      "System Protection Features",
-      "Detailed Documentation"
     ],
     [
       "Products",
@@ -644,6 +400,50 @@
       "See Also"
     ],
     [
+      "System Level Documentation"
+    ],
+    [
+      "System Level Documentation",
+      "Apps & Solutions"
+    ],
+    [
+      "System Level Documentation",
+      "Firmware & Software"
+    ],
+    [
+      "System Level Documentation",
+      "Learning"
+    ],
+    [
+      "Products",
+      "Digital Signal Processors (ADSP)",
+      "System Protection Features"
+    ],
+    [
+      "Products",
+      "Digital Signal Processors (ADSP)",
+      "System Protection Features",
+      "Overview"
+    ],
+    [
+      "Products",
+      "Digital Signal Processors (ADSP)",
+      "System Protection Features",
+      "When to Use These Features"
+    ],
+    [
+      "Products",
+      "Digital Signal Processors (ADSP)",
+      "System Protection Features",
+      "Common Use Cases"
+    ],
+    [
+      "Products",
+      "Digital Signal Processors (ADSP)",
+      "System Protection Features",
+      "Detailed Documentation"
+    ],
+    [
       "Products",
       "Digital Signal Processors (ADSP)",
       "System Protection Features",
@@ -786,34 +586,202 @@
     [
       "Products",
       "Digital Signal Processors (ADSP)",
-      "Use cases"
+      "SC84x OTP programming"
     ],
     [
       "Products",
       "Digital Signal Processors (ADSP)",
-      "Use cases",
-      "Professional & Consumer Audio",
-      "Neural DSP Quad Cortex"
+      "SC84x OTP programming",
+      "Limitations"
     ],
     [
       "Products",
       "Digital Signal Processors (ADSP)",
-      "Use cases",
-      "Professional & Consumer Audio",
-      "Audinate Dante networking"
+      "SC84x OTP programming",
+      "Supported processors"
     ],
     [
       "Products",
       "Digital Signal Processors (ADSP)",
-      "Use cases",
-      "Automotive"
+      "SC84x OTP programming",
+      "Supported processors",
+      "ADSP-SC846"
     ],
     [
       "Products",
       "Digital Signal Processors (ADSP)",
-      "Use cases",
-      "Automotive",
-      "Automotive Grade Linux"
+      "SC84x OTP programming",
+      "Supported processors",
+      "ADSP-SC844"
+    ],
+    [
+      "Products",
+      "Digital Signal Processors (ADSP)",
+      "SC84x OTP programming",
+      "Enabling the feature in U-Boot"
+    ],
+    [
+      "Products",
+      "Digital Signal Processors (ADSP)",
+      "SC84x OTP programming",
+      "OTP library"
+    ],
+    [
+      "Products",
+      "Digital Signal Processors (ADSP)",
+      "SC84x OTP programming",
+      "OTP regions"
+    ],
+    [
+      "Products",
+      "Digital Signal Processors (ADSP)",
+      "SC84x OTP programming",
+      "JSON description"
+    ],
+    [
+      "Products",
+      "Digital Signal Processors (ADSP)",
+      "SC84x OTP programming",
+      "JSON description",
+      "Flags"
+    ],
+    [
+      "Products",
+      "Digital Signal Processors (ADSP)",
+      "SC84x OTP programming",
+      "JSON description",
+      "The boot_info field"
+    ],
+    [
+      "Products",
+      "Digital Signal Processors (ADSP)",
+      "SC84x OTP programming",
+      "JSON description",
+      "Boot configuration"
+    ],
+    [
+      "Products",
+      "Digital Signal Processors (ADSP)",
+      "SC84x OTP programming",
+      "JSON description",
+      "Locking"
+    ],
+    [
+      "Products",
+      "Digital Signal Processors (ADSP)",
+      "SC84x OTP programming",
+      "Complete example"
+    ],
+    [
+      "Products",
+      "Digital Signal Processors (ADSP)",
+      "SC84x OTP programming",
+      "Programming"
+    ],
+    [
+      "Products",
+      "Digital Signal Processors (ADSP)",
+      "SC84x OTP programming",
+      "Reading back and verifying"
+    ],
+    [
+      "Products",
+      "Digital Signal Processors (ADSP)",
+      "SC84x OTP programming",
+      "Refused buffers"
+    ],
+    [
+      "Products",
+      "Digital Signal Processors (ADSP)",
+      "Getting started"
+    ],
+    [
+      "Products",
+      "Digital Signal Processors (ADSP)",
+      "Getting started",
+      "JTAG & OpenOCD Setup"
+    ],
+    [
+      "Products",
+      "Digital Signal Processors (ADSP)",
+      "Getting started",
+      "JTAG & OpenOCD Setup",
+      "Install Dependencies"
+    ],
+    [
+      "Products",
+      "Digital Signal Processors (ADSP)",
+      "Getting started",
+      "JTAG & OpenOCD Setup",
+      "Build OpenOCD"
+    ],
+    [
+      "Products",
+      "Digital Signal Processors (ADSP)",
+      "Getting started",
+      "JTAG & OpenOCD Setup",
+      "Run OpenOCD"
+    ],
+    [
+      "Products",
+      "Digital Signal Processors (ADSP)",
+      "Getting started",
+      "Serial Console Setup"
+    ],
+    [
+      "Products",
+      "Digital Signal Processors (ADSP)",
+      "Getting started",
+      "Booting the System"
+    ],
+    [
+      "Products",
+      "Digital Signal Processors (ADSP)",
+      "Getting started",
+      "Booting the System",
+      "Download Release"
+    ],
+    [
+      "Products",
+      "Digital Signal Processors (ADSP)",
+      "Getting started",
+      "Booting the System",
+      "Boot U-Boot Proper"
+    ],
+    [
+      "Products",
+      "Digital Signal Processors (ADSP)",
+      "Getting started",
+      "Booting the System",
+      "Boot Linux"
+    ],
+    [
+      "Products",
+      "Digital Signal Processors (ADSP)",
+      "Getting started",
+      "Booting the System",
+      "Install U-Boot"
+    ],
+    [
+      "Products",
+      "Digital Signal Processors (ADSP)",
+      "Getting started",
+      "Booting the System",
+      "Install eMMC Image"
+    ],
+    [
+      "Products",
+      "Digital Signal Processors (ADSP)",
+      "Getting started",
+      "Booting the System",
+      "Boot Linux from eMMC"
+    ],
+    [
+      "Products",
+      "Digital Signal Processors (ADSP)",
+      "Getting started",
+      "Booting the System",
+      "First Boot Setup"
     ],
     [
       "Products",
@@ -876,6 +844,38 @@
       "ADSP SoC Clock Architecture",
       "ADSP Clock Trees",
       "SC598 Clock Tree"
+    ],
+    [
+      "Products",
+      "Digital Signal Processors (ADSP)",
+      "Use cases"
+    ],
+    [
+      "Products",
+      "Digital Signal Processors (ADSP)",
+      "Use cases",
+      "Professional & Consumer Audio",
+      "Neural DSP Quad Cortex"
+    ],
+    [
+      "Products",
+      "Digital Signal Processors (ADSP)",
+      "Use cases",
+      "Professional & Consumer Audio",
+      "Audinate Dante networking"
+    ],
+    [
+      "Products",
+      "Digital Signal Processors (ADSP)",
+      "Use cases",
+      "Automotive"
+    ],
+    [
+      "Products",
+      "Digital Signal Processors (ADSP)",
+      "Use cases",
+      "Automotive",
+      "Automotive Grade Linux"
     ]
   ]
 }
