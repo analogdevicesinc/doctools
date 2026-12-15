@@ -247,6 +247,15 @@ repos = {
         branch='main',
         visibility='public'
     ),
+    'datax-rt-framework': Repo(
+        builder='html',
+        pathname='doc',
+        name='DataX-RT Framework',
+        description='Real-time signal-processing framework for compute platforms.',
+        category='sdk',
+        branch='main',
+        visibility='public'
+    ),
     'edgebench': Repo(
         pathname='',
         name='EdgeBench',
