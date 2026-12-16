@@ -480,7 +480,7 @@ by executing a miscellaneous transform to latex first.
    # podman or docker
    $ podman pull docker.cloudsmith.io/adi/containers/adi/doctools-latex:v1
    # Build pdf inside the container
-   $ podman run --rm -v "$PWD/_build/latex:/work" -w /work adi/doctools-latex:latest make
+   $ podman run --rm -v "$PWD/_build/latex:/work" -w /work adi/doctools-latex:v1 make
 
 .. _miscellaneous zensical-to-myst:
 

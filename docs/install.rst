@@ -272,7 +272,7 @@ is:
    # Build latex to _build/latex
    $ sphinx-build -M latex "docs" "docs/_build" -j auto
    # Build pdf inside the container
-   $ podman run --rm -v "$PWD/_build/latex:/work" -w /work adi/doctools-latex:latest make
+   $ podman run --rm -v "$PWD/_build/latex:/work" -w /work adi/doctools-latex:v1 make
 
 .. _zensical-support:
 
