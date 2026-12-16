@@ -522,7 +522,7 @@ def discover_hdl_component(env, lib):
             cp[lib]['owners'].append(env.docname)
         return
 
-    f = f"..{SEP}{lib}{SEP}component.xml"
+    f = path.join(env.srcdir, pardir, lib, "component.xml")
     if not path.isfile(f):
         return
 
@@ -539,7 +539,7 @@ def manage_hdl_components(env, docnames, libraries):
 
     cp = env.component
     for lib in list(cp):
-        f = f"..{SEP}{lib}{SEP}component.xml"
+        f = path.join(env.srcdir, pardir, lib, "component.xml")
         if not path.isfile(f):
             del cp[lib]
             continue
@@ -563,14 +563,15 @@ def manage_hdl_regmaps(env, docnames):
     if not hasattr(env, 'regmaps'):
         env.regmaps = {}
 
-    prefix = f"..{SEP}hdl{SEP}docs" if env.config.monolithic else "."
+    prefix = path.join(pardir, "hdl", "docs") if env.config.monolithic else "."
+    prefix = path.normpath(path.join(env.srcdir, prefix))
     rm = env.regmaps
     for lib in list(rm):
-        f = f"{prefix}{SEP}regmap{SEP}adi_regmap_{lib}.txt"
+        f = path.join(prefix, "regmap", f"adi_regmap_{lib}.txt")
         if not path.isfile(f):
             del rm[lib]
     # Inconsistent naming convention, need to parse all in directory.
-    for (dirpath, dirnames, filenames) in walk(f"{prefix}/regmap"):
+    for (dirpath, dirnames, filenames) in walk(path.join(prefix, "regmap")):
         for file in filenames:
             m = re.search("adi_regmap_(\\w+)\\.txt", file)
             if not bool(m):
