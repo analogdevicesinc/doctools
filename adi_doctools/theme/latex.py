@@ -165,6 +165,14 @@ latex_elements = {
   {}{\PackageWarning{adi}{Could not patch the admonition title divider}}
 \makeatother
 
+% Allow inline literals to break after underscores
+\makeatletter
+\protected\def\adi@codeunderscore{\discretionary{\textunderscore}{}{\textunderscore}}
+\let\adi@orig@sphinxcode\sphinxcode
+\protected\def\sphinxcode#1{{\let\_\adi@codeunderscore\adi@orig@sphinxcode{#1}}}
+\makeatother
+\setlength{\tymin}{50pt}
+
 % Gray rules
 \arrayrulecolor{adirule}
 \renewcommand{\footnoterule}{\kern-3pt{\color{adirule}\hrule width 0.4\columnwidth height 0.4pt}\kern 2.6pt}
