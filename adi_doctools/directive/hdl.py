@@ -199,7 +199,7 @@ class directive_regmap(directive_base):
 
         content, _ = self.collapsible(section, f"{obj['title']} register map")
         tgroup = nodes.tgroup(cols=7)
-        col_widths = [8, 8, 6, 14, 6, 10, 48]
+        col_widths = [7, 7, 10, 18, 6, 13, 39]
         for w in col_widths:
             colspec = nodes.colspec(colwidth=w)
             tgroup.append(colspec)
@@ -337,10 +337,10 @@ class directive_parameters(directive_base):
             return self.generic_table(description)
 
         tgroup = nodes.tgroup(cols=4)
-        for _ in range(4):
-            colspec = nodes.colspec(colwidth=1)
+        for w in [24, 50, 12, 14]:
+            colspec = nodes.colspec(colwidth=w)
             tgroup.append(colspec)
-        table = nodes.table()
+        table = nodes.table(classes=['colwidths-given'])
         table += tgroup
 
         self.table_header(tgroup, ["Name", "Description", "Default Value", "Choices/Range"])
@@ -375,6 +375,9 @@ class directive_parameters(directive_base):
         tbody = nodes.tbody()
         tbody.extend(rows)
         tgroup += tbody
+
+        for entry in table.findall(nodes.entry):
+            entry.insert(0, nodes.raw('', r'\raggedright', format='latex'))
 
         for tag in description:
             if tag not in parameter:
