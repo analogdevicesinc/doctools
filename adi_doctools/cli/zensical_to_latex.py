@@ -315,11 +315,11 @@ class PageConverter:
             subprocess.run(['rsvg-convert', '-f', 'pdf', '-o', str(output), str(source)], check=True)
         else:
             try:
-                from cairosvg import svg2pdf
+                from ..tool.svg import svg_to_pdf
+                svg_to_pdf(source, output)
             except ImportError:
                 logger.warning('Install rsvg-convert or adi-doctools[pdf] to include SVG images: %s', source.name)
                 return None
-            svg2pdf(url=str(source), write_to=str(output))
         return asset
 
     def _ids_and_links(self, root, page, page_id):

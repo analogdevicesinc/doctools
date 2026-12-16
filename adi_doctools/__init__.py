@@ -1,5 +1,4 @@
 import importlib.util
-import sys
 from os import getenv, path
 from typing import ClassVar
 
@@ -26,10 +25,8 @@ from .theme import (
 )
 from .theme import names as theme_names
 from .theme import setup as theme_setup
+from .tool.svg import svg_to_pdf
 from .transforms import setup as transforms_setup
-
-if importlib.util.find_spec('cairosvg'):
-    import cairosvg
 
 __version__ = "0.5.7"
 
@@ -42,7 +39,7 @@ class CairoSvgConverter(ImageConverter):
     ]
 
     def is_available(self):
-        if self.app.builder.name == 'latex' and 'cairosvg' not in sys.modules:
+        if self.app.builder.name == 'latex' and not importlib.util.find_spec('cairosvg'):
             logger.warning("'cairosvg' is not installed, svg to pdf conversion disabled.")
             return False
         return True
@@ -57,7 +54,7 @@ class CairoSvgConverter(ImageConverter):
 
     def convert(self, _from, _to):
         try:
-            cairosvg.svg2pdf(url=str(_from), write_to=str(_to))
+            svg_to_pdf(_from, _to)
             return True
         except Exception as exc:  # noqa: BLE001
             logger.warning('convert exited with error: \n[stderr]\n%r\n[stdout]\n%r', _from, exc)
