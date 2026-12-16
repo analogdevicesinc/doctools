@@ -1,0 +1,392 @@
+{
+  "text": [
+    "> **Attention**\n>\n> Work-in-progress, not all content available at the\n> wiki\n> has been imported yet.\n\n\nSoftware, documentation and reference designs for Analog Devices\nproducts.\n\nThe System Level documentation provides developers using Analog Devices\nproducts with software and documentation, inclu",
+    "Reference Designs\n\nReference designs combining mixed signal hardware, software and\nalgorithms.\n\nProducts\n\nEvaluation boards, embedded processors and lab tools for hardware\ndevelopment.\n\nTools\n\nActive learning modules and debug adapters, with drivers and\nfirmware.\n\nADC Platforms\n\nIntegrated evaluatio",
+    "Kuiper\n\nDebian-based Linux distribution with tools and drivers for evaluation\nhardware.\n\nKernel and devicetrees\n\nBuild guides for the Linux kernel and devicetrees across supported\nplatforms.\n\nSoftware\n\nLibraries, toolboxes and applications for device control and data\nacquisition.\n",
+    "Tutorials & Workshops\n\nHands-on tutorials and workshops covering mixed signal basics and\nsystem design.\n\nUniversity Program\n\nLearning tools and practical courses for the next generation of design\nengineers.\n",
+    "The Quick start guides provide simple step by step instructions on how to do\nan initial system setup for the EVAL-ADRV9026/ADRV9029\nboards on various FPGA development boards. In these guides, we will discuss how\nto program the bitstream, run a no-OS program or boot a Linux distribution.\n\n- On ZCU102",
+    "The EVAL-ADRV9026/ADRV9029, is, by definition a \u201cFPGA\nmezzanine card\u201d (FMC); that means it needs a carrier to plug into.\n\nThe carriers we support are listed below, as well as the FMC port where to\nconnect the evaluation board:\n|FPGA board|EVAL-ADRV9026|EVAL-ADRV9029|\n|Arria 10 SoC|FMCA|FMCA|\n|VCU118",
+    "The supported OS are:\n|FPGA board|HDL|Linux software|No-OS software|\n|Arria 10 SoC|Yes|Yes|\u2014|\n|VCU118|Yes|Yes|Yes|\n|ZCU102|Yes|Yes|Yes|\n",
+    "On most carriers, the EVAL-ADRV9026/ADRV9029 boards\nconnects to the HPC1 connector (unless otherwise noted). The carrier setup\nrequires power, UART (115200), Ethernet (Linux), HDMI (if available) and/or\nJTAG (no-OS) connections. A few typical setups are shown below.\n",
+    "TO BE ADDED\n",
+    "TO BE ADDED\n",
+    "Detailed unboxing guide\n",
+    "> **Note**\n>\n> We are in the process of moving the reference design documentation from\n> wiki.analog.com to ADI Documentation repository.\n> We apologize for any inconvenience that may occur due to this migration.\n\n\nAnalog Devices has developed hundreds of reference designs to help solve our\ncustomer",
+    "Main receivers RX1, RX2, RX3, and RX4 are handled by the axi-adrv9025-rx-hpc IIO\ndevice.\n\nChannels:\n||Receiver Inputs||||\n|IIO Device Channels|voltage0_i voltage0_q|voltage1_i voltage1_q|voltage2_i voltage2_q|voltage3_i voltage3_q|\n|axi-adrv9009-rx-hpc|RX1|RX2|RX3|RX4|\n",
+    "What you need, depends on what you are trying to do. As a minimum, you need to\nstart out with:\n",
+    "1. The ADRV9026/ADRV9029-based evaluation board:\n  EVAL-ADRV9026/ADRV9029\n2. An FPGA carrier platform. Our recommended ones can be found\n  here.\n  There are a few more boards, which do work, but are currently not\n  supported by us. The experience with the fabric-only solutions is very\n  close to the",
+    "Normally, for basic functionalities regarding visualizing the data received\nfrom the FPGA, we use the following:\n\n1. Scopy v2.0 or later (must contain the IIO plugin)\n\n\n> **Note**\n>\n> ADI does not offer FPGA carrier platforms for sale or loan; getting\n> one yourself is the normal part of development",
+    "The complete user guide of the evaluation board can be found at\nADRV9026/ADRV9029 System Development User Guide (Rev. 0).\n",
+    "The power supply comes from the FMC connector, given by the FPGA.\n\nThe VADJ values can be checked out in the README.md file of each combination\nwith an FPGA, at: projects/adrv9026.\n",
+    "The archive\nadrv9026-adrv9029-design-file-package.zip\ncontains the following:\n\n- Schematics\n- PCB Layout\n- Bill of Materials\n- Allegro Project\n- LTspice Simulation File\n",
+    "The evaluation board is supported with the Libiio library. This library is\ncross-platform (Windows, Linux, Mac) with language bindings for C, C#, Python,\nMATLAB, and others. One easy to example that can be used with it is:\n",
+    "The IIO Oscilloscope is a cross-platform application for interfacing\nwith IIO devices, enabling you to configure device parameters and visualize\ndata.\n\n> **Important**\n>\n> Make sure to download/update to the latest version of\n> IIO Oscilloscope.\n",
+    "The IIO Oscilloscope application can be used to connect to another\nplatform that has a connected device, to configure the device and read data\nfrom it. This application is not for performance testing, but rather\nshowcasing the basic features.\n\nPlease see IIO Oscilloscope documentation for\ninstallati",
+    "For connecting IIO Oscilloscope to no-OS applications, they need to be built\nwith the IIOD=y flag. This way, the no-OS applications will run an IIO daemon\nthat is awaiting connections from the IIO Oscilloscope.\n\nAs indicated in the boot log, the board runs an IIOD server over the serial\n(UART) conne",
+    "Main receivers RX1, RX2, RX3, and RX4 are handled by the axi-adrv9025-rx-hpc IIO device.\n\nChannels:\n\n- IIO device channel: `axi-adrv9025-rx-hpc`\n- Receiver inputs:\n  {`voltage0_i`, `voltage0_q`}: RX1\n  {`voltage1_i`, `voltage1_q`}: RX2\n  {`voltage2_i`, `voltage2_q`}: RX3\n  {`voltage3_i`, `voltage3_q",
+    "Scopy is a cross-platform software toolbox for\ninterfacing with ADI devices, enabling you to configure device parameters,\nvisualize data, and perform advanced signal analysis.\n",
+    "Integrated, Quad RF Transceiver with Observation Path.\n",
+    "The EVAL-ADRV9022/ADRV9026/ADRV9029, are FMC radio\ncards designed to showcase the ADRV9022, ADRV9026 and\nADRV9029, highly integrated, radio frequency (RF) agile transceivers\noffering 4 independently controlled transmitters, dedicated observation\nreceiver inputs for monitoring each transmitter channe",
+    "People who follow the flow that is outlined, have a much better experience with\nthings. However, like many things, documentation is never as complete as it\nshould be. If you have any questions, feel free to ask on our\nEngineerZone forums, but before that, please make\nsure you read our documentation ",
+    "1. Using the evaluation board/full stack reference design that we offer:\n  Prerequisites - what you need to get started\n  Quick start guides:\n  Using the ZCU102/Zynq UltraScale+ MP SoC\n  Configure an SD Card with Kuiper\n  Linux Applications\n  IIO Oscilloscope\n\n  1. Prerequisites - what you need to g",
+    "> **Video**\n>\n> Video\n",
+    "Four Quick Steps to Production: Using Model-Based Design for Software-Defined\nRadio:\n\n1. Part 1 - The Analog Devices/Xilinx SDR Rapid Prototyping Platform: Its Capabilities, Benefits, and Tools\n2. Part 2 - Mode S Detection and Decoding Using MATLAB and Simulink\n3. Part 3 - Mode S Signals Decoding Al",
+    "1. Modelling and Simulating Analog Devices\u2019 RF Transceivers with MATLAB and SimRF\n2. Getting Started with Software-Defined Radio using MATLAB and Simulink\n",
+    "Digital Pre-Distortion (DPD) user guide\nwith the ADRV9029:\n\n- ADRV9029 DPD introduction\n  ADRV9029 Digital Front End system overview\n  ADRV9029 DPD system overview\n  ADRV9029 DPD specifications\n  Typical high level DPD development flow with the ADRV9029 transceiver\n\n  - ADRV9029 Digital Front End sy",
+    "> **Warning**\n>\n> All the products described on this page include ESD (electrostatic discharge) sensitive devices. Electrostatic charges as high as 4000V readily accumulate on the human body or test equipment and can discharge without detection.\n> Although the boards feature ESD protection circuitry",
+    "> **Warning**\n>\n> All the products described on this page include ESD (electrostatic discharge) sensitive devices. Electrostatic charges as high as 4000V readily accumulate on the human body or test equipment and can discharge without detection.\n> Although the boards feature ESD protection circuitry",
+    "> **Note**\n>\n> The SD card includes several folders in the root directory of the BOOT\n> partition. In order to configure the SD card to work with a specific FPGA\n> board and ADI hardware, several files must be copied onto the root directory.\n> Using the host PC, drag and drop the required files onto",
+    "- SD Card 16GB imaged with Kuiper\n  (check out that guide on how to do it, then come back to this section)\n- A UART terminal (Putty/Tera Term/Minicom, etc.) with baud rate 115200 (8N1)\n",
+    "- AMD Xilinx ZCU102 Rev 1.0 or later FPGA board and its power supply\n- EVAL-ADRV9026/ADRV9029 FMC evaluation board\n- SD card with at least 16GB of memory\n- Micro-USB cable (UART)\n- LAN cable (Ethernet)\n- (Optional) USB keyboard & mouse and a HDMI compatible monitor\n\n\nMore details as to why you need ",
+    "Follow the steps in this order, to avoid damaging the components:\n\n1. Connect the EVAL-ADRV9026/ADRV9029 FMC board to the\n  ZCU102 **HPC1** FMC1 socket\n2. Insert SD card into the SD card socket on the FPGA\n3. Configure ZCU102 for SD card boot mode (mode SW6[4:1] switch in\n  the position **OFF,OFF,OF",
+    "The following is what is printed in the serial console, after you have\nconnected to the proper ttyUSB or COM port:\n\nComplete boot log\n\n```default\nU-Boot 2018.01-21442-gf06dec3cab (Nov 10 2023 - 16:08:56 +0200) Xilinx ZynqMP ZCU102 revA, Build: jenkins-development-build_uboot-6\n\nI2C:   ready\nDRAM:  4",
+    "The below commands are to be run in the serial terminal connected to the FPGA.\n\nTo find out the IP of the FPGA board, run the following command and take the\nIP specified at \u201ceth0 inet\u201d:\n\n```bash\n~$ ifconfig\n```\n\n\nTo see the IIO devices detected, run:\n\n```bash\n~$ iio_info | grep iio:device\niio:device",
+    "The following files are needed for the system to boot:\n\n- HDL boot file: `system_top.xsa`\n- no-OS project: projects/adrv902x\n\n\nInstructions on how to build the boot files from source can be found here:\n\n- adrv902x no-OS Example Project. More no-OS build\n  details at No-OS Build Guide.\n- ADRV9026 HDL",
+    "- AMD Xilinx Vivado and Vitis (downloading Vitis from\n  here\n  will include Vivado as well)\n- An UART terminal (Putty/Tera Term/Minicom, etc.), Baud rate 115200 (8N1)\n",
+    "- AMD Xilinx ZCU102 Rev 1.0 FPGA board and its power supply\n- EVAL-ADRV9026/ADRV9029 FMC evaluation board\n- 2x Micro-USB cables, one for UART and one for JTAG\n- (Optional) USB keyboard & mouse and a HDMI-compatible monitor\n\n\nMore details as to why you need these, can be found at\nPrerequisites.\n",
+    "Follow the steps in this order, to avoid damaging the components:\n\n1. Connect the EVAL-ADRV9026/ADRV9029 FMC board to the\n  ZCU102 **HPC1** FMC1 socket\n2. Configure ZCU102 for JTAG boot mode (mode SW6[4:1] switch in\n  the position **ON,ON,ON,ON**)\n3. Connect USB UART J83 (Micro-USB) to your host PC\n",
+    "The following is what is printed in the serial console, after you have\nconnected to the proper ttyUSB or COM port:\n\nComplete boot log\n\n```default\nXilinx Zynq MP First Stage Boot Loader\n```\n"
+  ],
+  "url": [
+    "",
+    "#apps-solutions",
+    "#firmware-software",
+    "#learning",
+    "solutions/reference-designs/eval-adrv902x/quickstart",
+    "solutions/reference-designs/eval-adrv902x/quickstart#supported-carriers",
+    "solutions/reference-designs/eval-adrv902x/quickstart#supported-environments",
+    "solutions/reference-designs/eval-adrv902x/quickstart#hardware-setup",
+    "solutions/reference-designs/eval-adrv902x/quickstart#a10soc-eval-adrv9026-adrv9029",
+    "solutions/reference-designs/eval-adrv902x/quickstart#vcu118-eval-adrv9026-adrv9029",
+    "solutions/reference-designs/eval-adrv902x/quickstart#unboxing-guide",
+    "solutions/reference-designs",
+    "solutions/reference-designs/eval-adrv902x/adrv9026_osc_main#introduction",
+    "solutions/reference-designs/eval-adrv902x/prerequisites",
+    "solutions/reference-designs/eval-adrv902x/prerequisites#hardware-prerequisites",
+    "solutions/reference-designs/eval-adrv902x/prerequisites#software-prerequisites",
+    "solutions/reference-designs/eval-adrv902x/user-guide",
+    "solutions/reference-designs/eval-adrv902x/user-guide#power-supply",
+    "solutions/reference-designs/eval-adrv902x/user-guide#schematic-pcb-layout-bill-of-materials",
+    "solutions/reference-designs/eval-adrv902x/user-guide#software-guide",
+    "solutions/reference-designs/eval-adrv902x/user-guide#adi-iio-oscilloscope",
+    "solutions/reference-designs/eval-adrv902x/user-guide#remote-run-on-host",
+    "solutions/reference-designs/eval-adrv902x/user-guide#for-no-os",
+    "solutions/reference-designs/eval-adrv902x/user-guide#about-the-iio-devices",
+    "solutions/reference-designs/eval-adrv902x/user-guide#scopy",
+    "solutions/reference-designs/eval-adrv902x",
+    "solutions/reference-designs/eval-adrv902x#overview",
+    "solutions/reference-designs/eval-adrv902x#recommendations",
+    "solutions/reference-designs/eval-adrv902x#table-of-contents",
+    "solutions/reference-designs/eval-adrv902x#software-defined-radio-using-the-linux-iio-framework",
+    "solutions/reference-designs/eval-adrv902x#adi-articles",
+    "solutions/reference-designs/eval-adrv902x#mathworks-webinars",
+    "solutions/reference-designs/eval-adrv902x#additional-information",
+    "solutions/reference-designs/eval-adrv902x#warning",
+    "solutions/reference-designs/eval-adrv902x/quickstart/zcu102",
+    "solutions/reference-designs/eval-adrv902x/quickstart/zcu102#necessary-files",
+    "solutions/reference-designs/eval-adrv902x/quickstart/zcu102#required-software",
+    "solutions/reference-designs/eval-adrv902x/quickstart/zcu102#required-hardware",
+    "solutions/reference-designs/eval-adrv902x/quickstart/zcu102#creating-the-setup",
+    "solutions/reference-designs/eval-adrv902x/quickstart/zcu102#boot-messages",
+    "solutions/reference-designs/eval-adrv902x/quickstart/zcu102#useful-commands-for-the-serial-terminal",
+    "solutions/reference-designs/eval-adrv902x/quickstart/zcu102#id1",
+    "solutions/reference-designs/eval-adrv902x/quickstart/zcu102#id2",
+    "solutions/reference-designs/eval-adrv902x/quickstart/zcu102#id3",
+    "solutions/reference-designs/eval-adrv902x/quickstart/zcu102#id5",
+    "solutions/reference-designs/eval-adrv902x/quickstart/zcu102#console-output"
+  ],
+  "hierarchy": [
+    [
+      "System Level Documentation"
+    ],
+    [
+      "System Level Documentation",
+      "Apps & Solutions"
+    ],
+    [
+      "System Level Documentation",
+      "Firmware & Software"
+    ],
+    [
+      "System Level Documentation",
+      "Learning"
+    ],
+    [
+      "Reference Designs",
+      "EVAL-ADRV902X",
+      "Quick start"
+    ],
+    [
+      "Reference Designs",
+      "EVAL-ADRV902X",
+      "Quick start",
+      "Supported carriers"
+    ],
+    [
+      "Reference Designs",
+      "EVAL-ADRV902X",
+      "Quick start",
+      "Supported Environments"
+    ],
+    [
+      "Reference Designs",
+      "EVAL-ADRV902X",
+      "Quick start",
+      "Hardware Setup"
+    ],
+    [
+      "Reference Designs",
+      "EVAL-ADRV902X",
+      "Quick start",
+      "Hardware Setup",
+      "A10SoC + EVAL-ADRV9026/ADRV9029"
+    ],
+    [
+      "Reference Designs",
+      "EVAL-ADRV902X",
+      "Quick start",
+      "Hardware Setup",
+      "VCU118 + EVAL-ADRV9026/ADRV9029"
+    ],
+    [
+      "Reference Designs",
+      "EVAL-ADRV902X",
+      "Quick start",
+      "Unboxing guide"
+    ],
+    [
+      "Reference Designs"
+    ],
+    [
+      "Reference Designs",
+      "EVAL-ADRV902X",
+      "IIO OSC ADRV9026/ADRV9029 Capture Window",
+      "Introduction"
+    ],
+    [
+      "Reference Designs",
+      "EVAL-ADRV902X",
+      "Prerequisites"
+    ],
+    [
+      "Reference Designs",
+      "EVAL-ADRV902X",
+      "Prerequisites",
+      "Hardware prerequisites"
+    ],
+    [
+      "Reference Designs",
+      "EVAL-ADRV902X",
+      "Prerequisites",
+      "Software prerequisites"
+    ],
+    [
+      "Reference Designs",
+      "EVAL-ADRV902X",
+      "User guide"
+    ],
+    [
+      "Reference Designs",
+      "EVAL-ADRV902X",
+      "User guide",
+      "Hardware guide",
+      "Power supply"
+    ],
+    [
+      "Reference Designs",
+      "EVAL-ADRV902X",
+      "User guide",
+      "Hardware guide",
+      "Schematic, PCB Layout, Bill of Materials"
+    ],
+    [
+      "Reference Designs",
+      "EVAL-ADRV902X",
+      "User guide",
+      "Software guide"
+    ],
+    [
+      "Reference Designs",
+      "EVAL-ADRV902X",
+      "User guide",
+      "Software guide",
+      "ADI IIO Oscilloscope"
+    ],
+    [
+      "Reference Designs",
+      "EVAL-ADRV902X",
+      "User guide",
+      "Software guide",
+      "ADI IIO Oscilloscope",
+      "For Linux",
+      "Remote run on host"
+    ],
+    [
+      "Reference Designs",
+      "EVAL-ADRV902X",
+      "User guide",
+      "Software guide",
+      "ADI IIO Oscilloscope",
+      "For no-OS"
+    ],
+    [
+      "Reference Designs",
+      "EVAL-ADRV902X",
+      "User guide",
+      "Software guide",
+      "ADI IIO Oscilloscope",
+      "About the IIO devices"
+    ],
+    [
+      "Reference Designs",
+      "EVAL-ADRV902X",
+      "User guide",
+      "Software guide",
+      "Scopy"
+    ],
+    [
+      "Reference Designs",
+      "EVAL-ADRV902X"
+    ],
+    [
+      "Reference Designs",
+      "EVAL-ADRV902X",
+      "Overview"
+    ],
+    [
+      "Reference Designs",
+      "EVAL-ADRV902X",
+      "Recommendations"
+    ],
+    [
+      "Reference Designs",
+      "EVAL-ADRV902X",
+      "Table of contents"
+    ],
+    [
+      "Reference Designs",
+      "EVAL-ADRV902X",
+      "Videos",
+      "Software Defined Radio using the Linux IIO Framework"
+    ],
+    [
+      "Reference Designs",
+      "EVAL-ADRV902X",
+      "ADI articles"
+    ],
+    [
+      "Reference Designs",
+      "EVAL-ADRV902X",
+      "MathWorks webinars"
+    ],
+    [
+      "Reference Designs",
+      "EVAL-ADRV902X",
+      "Additional information"
+    ],
+    [
+      "Reference Designs",
+      "EVAL-ADRV902X",
+      "Warning"
+    ],
+    [
+      "Reference Designs",
+      "EVAL-ADRV902X",
+      "Quick start",
+      "ZCU102 Quick start"
+    ],
+    [
+      "Reference Designs",
+      "EVAL-ADRV902X",
+      "Quick start",
+      "ZCU102 Quick start",
+      "Using Linux as software",
+      "Necessary files"
+    ],
+    [
+      "Reference Designs",
+      "EVAL-ADRV902X",
+      "Quick start",
+      "ZCU102 Quick start",
+      "Using Linux as software",
+      "Required Software"
+    ],
+    [
+      "Reference Designs",
+      "EVAL-ADRV902X",
+      "Quick start",
+      "ZCU102 Quick start",
+      "Using Linux as software",
+      "Required Hardware"
+    ],
+    [
+      "Reference Designs",
+      "EVAL-ADRV902X",
+      "Quick start",
+      "ZCU102 Quick start",
+      "Using Linux as software",
+      "Testing",
+      "Creating the setup"
+    ],
+    [
+      "Reference Designs",
+      "EVAL-ADRV902X",
+      "Quick start",
+      "ZCU102 Quick start",
+      "Using Linux as software",
+      "Testing",
+      "Boot messages"
+    ],
+    [
+      "Reference Designs",
+      "EVAL-ADRV902X",
+      "Quick start",
+      "ZCU102 Quick start",
+      "Using Linux as software",
+      "Testing",
+      "Useful commands for the serial terminal"
+    ],
+    [
+      "Reference Designs",
+      "EVAL-ADRV902X",
+      "Quick start",
+      "ZCU102 Quick start",
+      "Using no-OS as software",
+      "Necessary files"
+    ],
+    [
+      "Reference Designs",
+      "EVAL-ADRV902X",
+      "Quick start",
+      "ZCU102 Quick start",
+      "Using no-OS as software",
+      "Required Software"
+    ],
+    [
+      "Reference Designs",
+      "EVAL-ADRV902X",
+      "Quick start",
+      "ZCU102 Quick start",
+      "Using no-OS as software",
+      "Required Hardware"
+    ],
+    [
+      "Reference Designs",
+      "EVAL-ADRV902X",
+      "Quick start",
+      "ZCU102 Quick start",
+      "Using no-OS as software",
+      "Testing",
+      "Creating the setup"
+    ],
+    [
+      "Reference Designs",
+      "EVAL-ADRV902X",
+      "Quick start",
+      "ZCU102 Quick start",
+      "Using no-OS as software",
+      "Testing",
+      "Console output"
+    ]
+  ]
+}
